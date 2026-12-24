@@ -50,7 +50,7 @@ def crear(uni: dict, *, titulo: str, url: str, origen: str, fuente: str, texto: 
         "fuente": fuente,
         "url": url,
         "imagen": imagen,
-        "resumen": texto[:500],
+        "resumen": texto if len(texto) <= 1200 else texto[:1200].rsplit(" ", 1)[0] + "…",
         "publicada": publicada.isoformat() if publicada else None,
         "fecha_limite": limite.isoformat() if limite else None,
     }

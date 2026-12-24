@@ -1,10 +1,12 @@
+import io
 import json
+import shutil
 import unittest
 from datetime import date, datetime, timedelta
 
 from bs4 import BeautifulSoup
 
-from convocatorias import combinar, facebook, modelo, web
+from convocatorias import combinar, documentos, facebook, modelo, web
 from convocatorias.texto import (BOLIVIA, categoria, es_convocatoria, es_firme, es_vago, es_vieja, fecha_limite, hoy, titulo_desde)
 
 UNI = {"sigla": "UX", "nombre": "Universidad X", "departamento": "La Paz", "tipo": "publica",
@@ -83,6 +85,42 @@ class Web(unittest.TestCase):
         items = web.noticias_rss(UNI, xml, ["Universidad X"])
         self.assertEqual([i["titulo"] for i in items], ["Universidad X lanza convocatoria de becas"])
         self.assertEqual(items[0]["publicada"], "2026-12-22")
+
+
+class RespuestaFalsa:
+    def __init__(self, content, tipo, url="https://ux.edu.bo/n"):
+        self.content, self.headers, self.url = content, {"content-type": tipo}, url
+
+
+@unittest.skipUnless(shutil.which("tesseract") and shutil.which("pdftoppm"), "falta tesseract o poppler")
+class Documentos(unittest.TestCase):
+    def afiche(self, formato):
+        from PIL import Image, ImageDraw, ImageFont
+        im = Image.new("RGB", (1000, 700), "#fff3c4")
+        d, f = ImageDraw.Draw(im), ImageFont.load_default(44)
+        for i, t in enumerate(("CONVOCATORIA 92", "Se convoca a concurso de meritos", "para docentes de Medicina.",
+                               "Recepcion de documentos", "hasta el 15 de enero de 2027")):
+            d.text((50, 60 + i * 110), t, fill="#17212b", font=f)
+        b = io.BytesIO()
+        im.save(b, formato)
+        return b.getvalue()
+
+    def test_afiche_y_pdf_escaneado(self):
+        for formato in ("PNG", "PDF"):
+            t = documentos.texto_de(self.afiche(formato))
+            self.assertIn("docentes de Medicina", t, formato)
+            self.assertEqual(fecha_limite(t, date(2026, 12, 20)), date(2027, 1, 15), formato)
+
+    def test_pagina_con_afiche_dentro(self):
+        paginas = {"https://ux.edu.bo/n": RespuestaFalsa(
+                       b'<header><img src="/logo.png"></header><main><h1>Aviso</h1><img src="/a/92.png"></main>', "text/html"),
+                   "https://ux.edu.bo/a/92.png": RespuestaFalsa(self.afiche("PNG"), "image/png")}
+
+        class Falsa:
+            get = staticmethod(paginas.__getitem__)
+        texto, afiche = web.leer_detalle(Falsa, {"url": "https://ux.edu.bo/n", "publicada": None})
+        self.assertIn("docentes de Medicina", texto)
+        self.assertEqual(afiche, "https://ux.edu.bo/a/92.png")
 
 
 class Facebook(unittest.TestCase):

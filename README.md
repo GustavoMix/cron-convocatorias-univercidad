@@ -13,7 +13,8 @@ GitHub puede atrasar los crons algunos minutos. Para correrlo a mano: **Actions 
 
 ## Partes
 
-1. **Web** (`convocatorias/web.py`): recorre cada sitio oficial, abre los PDF nuevos para hallar la fecha límite,
+1. **Web** (`convocatorias/web.py`): recorre cada sitio oficial, abre las notas, PDF y afiches nuevos para hallar de qué tratan
+   y cuándo cierran (con OCR si son imágenes o escaneos, `convocatorias/documentos.py`),
    lee Google Noticias y descubre qué páginas de Facebook enlaza cada universidad.
 2. **Facebook** (`convocatorias/facebook.py`): lee las publicaciones públicas con el recuadro oficial de Facebook para
    webs, incluido el texto que Facebook transcribe de los afiches. Sin login ni camuflaje: cuando Facebook empieza a
@@ -37,6 +38,7 @@ alguna, se usan solo esas.
 ## Probar en la computadora
 
 ```bash
+# El OCR necesita además: tesseract-ocr, tesseract-ocr-spa y poppler-utils
 pip install -r requirements.txt -r requirements-facebook.txt && playwright install chromium
 python -m unittest discover -s tests
 python -m convocatorias.web --solo UMSA

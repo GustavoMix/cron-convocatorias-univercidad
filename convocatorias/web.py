@@ -5,7 +5,6 @@
 from __future__ import annotations
 
 import argparse
-import io
 import re
 import time
 import warnings
@@ -17,17 +16,18 @@ from urllib.parse import unquote, urldefrag, urljoin, urlparse
 import requests
 from bs4 import BeautifulSoup, XMLParsedAsHTMLWarning
 
-from . import modelo
-from .texto import (a_fecha, es_convocatoria, es_firme, es_vago, es_vieja, fecha_en_url, limpiar, norm,
+from . import documentos, modelo
+from .texto import (a_fecha, es_convocatoria, es_firme, es_vago, es_vieja, fecha_en_url, fecha_limite, limpiar, norm,
                     titulo_desde)
 
 warnings.filterwarnings("ignore", category=XMLParsedAsHTMLWarning)
 
 MAX_BYTES = 12_000_000
 MAX_PAGINAS = 10      # secciones por universidad
-MAX_DETALLES = 25     # PDF/notas nuevas que se abren por corrida para hallar la fecha límite
+LECTURA = 2           # subirlo hace releer todo lo guardado con el lector mejorado
+MAX_DETALLES = 60     # PDF/notas nuevas que se abren por corrida para hallar la fecha límite
 PAUSA = 0.7
-PLAZO = 240           # segundos por universidad
+PLAZO = 600           # segundos por universidad
 
 SECCION = re.compile(r"convocatoria|\bbecas?\b|admision|postula|concurso|preuniversitario|prefacultativo|"
                      r"comunicados?|avisos|noticias")
@@ -173,17 +173,59 @@ def leer_wordpress(web: Web, uni: dict, raiz: str) -> list[dict]:
     return items
 
 
-def leer_detalle(web: Web, item: dict) -> str:
+def adjuntos(sopa: BeautifulSoup, base: str) -> list[str]:
+    """PDF y afiches puestos dentro de la nota; muchas páginas no traen más que eso."""
+    pdfs, fotos = [], []
+    for x in sopa.select("a[href], iframe[src], embed[src], object[data], img[src]"):
+        dir_ = x.get("href") or x.get("data-src") or x.get("data-lazy-src") or x.get("src") or x.get("data") or ""
+        # Los visores llevan el PDF adentro: viewer.html?file=https://…/x.pdf
+        m = re.search(r"[?&](?:file|url|src)=([^&]+\.pdf)", dir_, re.I)
+        url = urljoin(base, unquote(m[1]) if m else dir_)
+        if not url.startswith("http"):
+            continue
+        ruta = urlparse(url).path.lower()
+        if ".pdf" in ruta:
+            pdfs.append(url)
+        elif re.search(r"\.(?:png|jpe?g|webp)$", ruta) and not re.search(r"logo|icon|banner|avatar|escudo", ruta):
+            fotos.append(url)
+    return list(dict.fromkeys(pdfs))[:1] + list(dict.fromkeys(fotos))[:1]
+
+
+def cuerpo_de(sopa: BeautifulSoup):
+    for x in sopa.select("script, style, noscript, nav, header, footer, aside, form"):
+        x.decompose()
+    return (sopa.find("article") or sopa.find("main")
+            or sopa.select_one(".entry-content, .post-content, .elementor-location-single, #content, .content")
+            or sopa.body)
+
+
+def leer_detalle(web: Web, item: dict) -> tuple[str, str | None]:
+    """Devuelve (texto, afiche)."""
     r = web.get(item["url"])
-    if r.content[:5] == b"%PDF-":
-        from pypdf import PdfReader
-        lector = PdfReader(io.BytesIO(r.content))
-        return limpiar(" ".join((p.extract_text() or "") for p in lector.pages[:6]))
+    texto = documentos.texto_de(r.content, r.headers.get("content-type", ""))
+    if texto is not None:
+        return texto, None
     if "html" not in r.headers.get("content-type", ""):
-        return ""
-    sopa = BeautifulSoup(r.content, "html.parser")
-    cuerpo = sopa.find("article") or sopa.find("main")
-    return limpiar(cuerpo.get_text(" ")) if cuerpo else ""
+        return "", None
+    cuerpo = cuerpo_de(BeautifulSoup(r.content, "html.parser"))
+    if cuerpo is None:
+        return "", None
+    texto, afiche = limpiar(cuerpo.get_text(" ")), None
+    # Sin <article> el texto puede ser una portada entera: no sirve para fechas ni resumen.
+    if cuerpo.name == "body" and len(texto) > 4000:
+        texto = ""
+    if fecha_limite(texto, a_fecha(item["publicada"])) is None:
+        for url in adjuntos(cuerpo, r.url):
+            try:
+                a = web.get(url)
+                extra = documentos.texto_de(a.content, a.headers.get("content-type", "")) or ""
+            except Exception:
+                continue
+            if len(extra) > 60:
+                texto = f"{texto} {extra}"
+                if ".pdf" not in url.lower():
+                    afiche = url
+    return texto, afiche
 
 
 def leer_noticias(web: Web, uni: dict) -> list[dict]:
@@ -268,21 +310,22 @@ def revisar(uni: dict, conocidas: dict[str, dict]) -> dict:
     for i in list(hallados.values()):
         if i["origen"] != "web" or (i["fecha_limite"] and not es_vago(i["titulo"])):
             continue
-        if conocidas.get(i["id"], {}).get("detalle_leido"):
-            i["detalle_leido"] = True
+        if conocidas.get(i["id"], {}).get("detalle_leido") == LECTURA:
+            i["detalle_leido"] = LECTURA
             i["titulo"] = conocidas[i["id"]]["titulo"]
             continue
         if abiertos >= MAX_DETALLES or time.monotonic() - inicio > PLAZO:
             break
         abiertos += 1
         try:
-            texto = leer_detalle(web, i)
+            texto, afiche = leer_detalle(web, i)
         except Exception:  # PDF dañado, enlace caído...: queda sin fecha límite
-            texto = ""
+            texto, afiche = "", None
         titulo = es_vago(i["titulo"]) and titulo_desde(texto) or i["titulo"]
         nuevo = modelo.crear(uni, titulo=titulo, url=i["url"], origen="web", fuente=i["fuente"],
-                             texto=texto or i["resumen"], publicada=a_fecha(i["publicada"]))
-        hallados[i["id"]] = {**nuevo, "detalle_leido": True}
+                             texto=texto or i["resumen"], publicada=a_fecha(i["publicada"]),
+                             imagen=afiche)
+        hallados[i["id"]] = {**nuevo, "detalle_leido": LECTURA}
 
     # «convocatorias (1)» sin número propio ni texto legible no le sirve a nadie.
     hallados = {k: i for k, i in hallados.items()

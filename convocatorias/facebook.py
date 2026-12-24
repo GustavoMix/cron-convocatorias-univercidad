@@ -18,7 +18,7 @@ from urllib.parse import quote
 
 from bs4 import BeautifulSoup, NavigableString
 
-from . import modelo
+from . import documentos, modelo
 from .texto import BOLIVIA, es_convocatoria, es_vieja, hoy, limpiar, norm
 
 PAUSA = 5
@@ -168,6 +168,17 @@ def a_convocatoria(uni: dict, pagina: str, p: dict) -> dict | None:
     return None if es_vieja(titulo, p["publicada"], limite) else item
 
 
+def leer_afiche(page, p: dict) -> None:
+    """Facebook no siempre transcribe la imagen; si el texto no alcanza, se lee aquí."""
+    if not p["imagen"] or p["ocr"] or (len(p["texto"]) > 250 and not es_convocatoria(p["texto"][:1200])):
+        return
+    try:
+        r = page.request.get(p["imagen"], timeout=20000)
+        p["ocr"] = documentos.texto_de(r.body(), r.headers.get("content-type", "")) or ""
+    except Exception:
+        pass
+
+
 class Bloqueado(Exception):
     pass
 
@@ -249,6 +260,8 @@ def main() -> None:
                 try:
                     posts = visitar(page, pagina)
                     muros = 0
+                    for x in posts:
+                        leer_afiche(page, x)
                     nuevas = [c for c in (a_convocatoria(uni, pagina, x) for x in posts) if c]
                     items.update({c["id"]: c for c in nuevas})
                     salud.append(modelo.salud(uni, pagina, "facebook", True, len(nuevas)))

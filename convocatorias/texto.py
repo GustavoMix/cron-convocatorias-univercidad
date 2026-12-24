@@ -120,7 +120,8 @@ FECHA = re.compile(
     r"\b(?P<d>\d{1,2})\s*(?:de\s+)?(?P<mes>" + "|".join(MESES) + r")\b(?:\s*(?:del?|,)?\s*(?:ano\s+)?(?P<a>20\d\d))?"
     r"|\b(?P<d2>\d{1,2})[/.\-](?P<m2>\d{1,2})[/.\-](?P<a2>20\d\d|\d\d)\b"
 )
-CLAVE_FUERTE = re.compile(r"\bhasta\b|\blimite\b|\bcierre\b|\bplazo\b|\bvence|\bvencimiento\b|\bultimo dia\b|\bfinaliza")
+CLAVE_FUERTE = re.compile(r"\bhasta\b|\blimite\b|\bcierre\b|\bplazo\b|\bvence|\bvencimiento\b|\bultimo dia\b|\bfinaliza|"
+                          r"\b(?:recepcion|presentacion|entrega) de (?:documentos|documentacion|postulaciones|carpetas|requisitos|file)")
 CLAVE_DEBIL = re.compile(r"(?:\bal|\ba)\s+(?:\w+\s+)?$")
 
 

@@ -20,7 +20,7 @@ jobs:
   # Un solo job a propósito: pasar datos entre jobs exige artefactos, y la cuota de la cuenta se agota.
   actualizar:
     runs-on: ubuntu-latest
-    timeout-minutes: 40
+    timeout-minutes: 60
     steps:
       - uses: actions/checkout@v6
       - uses: actions/setup-python@v6
@@ -29,18 +29,20 @@ jobs:
           cache: pip
           cache-dependency-path: requirements*.txt
       - run: pip install -q -r requirements.txt -r requirements-facebook.txt
+      - name: Instalar lector de imágenes (OCR)
+        run: sudo apt-get update -q && sudo apt-get install -y -q tesseract-ocr tesseract-ocr-spa poppler-utils
       - run: python -m unittest discover -s tests
 
       - name: Parte 1 · Sitios web, PDF y noticias
         id: web
         continue-on-error: true
-        timeout-minutes: 12
+        timeout-minutes: 25
         run: python -m convocatorias.web
 
       - name: Parte 2 · Facebook
         id: facebook
         continue-on-error: true
-        timeout-minutes: 20
+        timeout-minutes: 25
         run: |
           python -m playwright install --with-deps --only-shell chromium
           python -m convocatorias.facebook
