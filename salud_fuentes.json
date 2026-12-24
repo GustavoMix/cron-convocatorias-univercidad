@@ -6,8 +6,8 @@
     "ok": false,
     "encontradas": 0,
     "error": "Facebook pide iniciar sesión",
-    "revisado_en": "2026-12-24T07:07:09-04:00",
-    "fallas_seguidas": 2,
+    "revisado_en": "2026-12-24T07:17:26-04:00",
+    "fallas_seguidas": 3,
     "ultima_vez_ok": null
   },
   {
@@ -17,8 +17,8 @@
     "ok": false,
     "encontradas": 0,
     "error": "Facebook pide iniciar sesión",
-    "revisado_en": "2026-12-24T07:06:23-04:00",
-    "fallas_seguidas": 2,
+    "revisado_en": "2026-12-24T07:16:41-04:00",
+    "fallas_seguidas": 3,
     "ultima_vez_ok": null
   },
   {
@@ -28,9 +28,9 @@
     "ok": true,
     "encontradas": 1,
     "error": null,
-    "revisado_en": "2026-12-24T07:05:53-04:00",
+    "revisado_en": "2026-12-24T07:16:11-04:00",
     "fallas_seguidas": 0,
-    "ultima_vez_ok": "2026-12-24T07:05:53-04:00"
+    "ultima_vez_ok": "2026-12-24T07:16:11-04:00"
   },
   {
     "sigla": "UTO",
@@ -39,8 +39,8 @@
     "ok": false,
     "encontradas": 0,
     "error": "Facebook pide iniciar sesión",
-    "revisado_en": "2026-12-24T07:06:06-04:00",
-    "fallas_seguidas": 2,
+    "revisado_en": "2026-12-24T07:16:24-04:00",
+    "fallas_seguidas": 3,
     "ultima_vez_ok": null
   },
   {
@@ -50,9 +50,9 @@
     "ok": true,
     "encontradas": 0,
     "error": null,
-    "revisado_en": "2026-12-24T07:06:51-04:00",
+    "revisado_en": "2026-12-24T07:17:08-04:00",
     "fallas_seguidas": 0,
-    "ultima_vez_ok": "2026-12-24T07:06:51-04:00"
+    "ultima_vez_ok": "2026-12-24T07:17:08-04:00"
   },
   {
     "sigla": "UMSA",
@@ -61,9 +61,9 @@
     "ok": true,
     "encontradas": 1,
     "error": null,
-    "revisado_en": "2026-12-24T07:05:22-04:00",
+    "revisado_en": "2026-12-24T07:15:41-04:00",
     "fallas_seguidas": 0,
-    "ultima_vez_ok": "2026-12-24T07:05:22-04:00"
+    "ultima_vez_ok": "2026-12-24T07:15:41-04:00"
   },
   {
     "sigla": "UPB",
@@ -72,9 +72,9 @@
     "ok": true,
     "encontradas": 1,
     "error": null,
-    "revisado_en": "2026-12-24T07:07:37-04:00",
+    "revisado_en": "2026-12-24T07:17:54-04:00",
     "fallas_seguidas": 0,
-    "ultima_vez_ok": "2026-12-24T07:07:37-04:00"
+    "ultima_vez_ok": "2026-12-24T07:17:54-04:00"
   },
   {
     "sigla": "USALESIANA",
@@ -83,9 +83,9 @@
     "ok": true,
     "encontradas": 0,
     "error": null,
-    "revisado_en": "2026-12-24T07:07:28-04:00",
+    "revisado_en": "2026-12-24T07:17:44-04:00",
     "fallas_seguidas": 0,
-    "ultima_vez_ok": "2026-12-24T07:07:28-04:00"
+    "ultima_vez_ok": "2026-12-24T07:17:44-04:00"
   },
   {
     "sigla": "UMSS",
@@ -94,9 +94,9 @@
     "ok": true,
     "encontradas": 0,
     "error": null,
-    "revisado_en": "2026-12-24T07:05:31-04:00",
+    "revisado_en": "2026-12-24T07:15:50-04:00",
     "fallas_seguidas": 0,
-    "ultima_vez_ok": "2026-12-24T07:05:31-04:00"
+    "ultima_vez_ok": "2026-12-24T07:15:50-04:00"
   },
   {
     "sigla": "USALESIANA",
@@ -105,8 +105,8 @@
     "ok": false,
     "encontradas": 0,
     "error": "Facebook pide iniciar sesión",
-    "revisado_en": "2026-12-24T07:07:18-04:00",
-    "fallas_seguidas": 2,
+    "revisado_en": "2026-12-24T07:17:35-04:00",
+    "fallas_seguidas": 3,
     "ultima_vez_ok": null
   },
   {
@@ -116,9 +116,9 @@
     "ok": true,
     "encontradas": 0,
     "error": null,
-    "revisado_en": "2026-12-24T07:07:46-04:00",
+    "revisado_en": "2026-12-24T07:18:03-04:00",
     "fallas_seguidas": 0,
-    "ultima_vez_ok": "2026-12-24T07:07:46-04:00"
+    "ultima_vez_ok": "2026-12-24T07:18:03-04:00"
   },
   {
     "sigla": "CEUB",
@@ -127,8 +127,8 @@
     "ok": false,
     "encontradas": 0,
     "error": "Facebook pide iniciar sesión",
-    "revisado_en": "2026-12-24T07:08:04-04:00",
-    "fallas_seguidas": 2,
+    "revisado_en": "2026-12-24T07:18:20-04:00",
+    "fallas_seguidas": 3,
     "ultima_vez_ok": null
   },
   {
@@ -138,9 +138,9 @@
     "ok": true,
     "encontradas": 0,
     "error": null,
-    "revisado_en": "2026-12-24T07:06:15-04:00",
+    "revisado_en": "2026-12-24T07:16:33-04:00",
     "fallas_seguidas": 0,
-    "ultima_vez_ok": "2026-12-24T07:06:15-04:00"
+    "ultima_vez_ok": "2026-12-24T07:16:33-04:00"
   },
   {
     "sigla": "UAGRM",
@@ -149,8 +149,8 @@
     "ok": false,
     "encontradas": 0,
     "error": "Facebook pide iniciar sesión",
-    "revisado_en": "2026-12-24T07:05:44-04:00",
-    "fallas_seguidas": 2,
+    "revisado_en": "2026-12-24T07:16:02-04:00",
+    "fallas_seguidas": 3,
     "ultima_vez_ok": null
   },
   {
@@ -160,9 +160,9 @@
     "ok": true,
     "encontradas": 0,
     "error": null,
-    "revisado_en": "2026-12-24T07:07:00-04:00",
+    "revisado_en": "2026-12-24T07:17:17-04:00",
     "fallas_seguidas": 0,
-    "ultima_vez_ok": "2026-12-24T07:07:00-04:00"
+    "ultima_vez_ok": "2026-12-24T07:17:17-04:00"
   },
   {
     "sigla": "UNIFRANZ",
@@ -171,9 +171,9 @@
     "ok": true,
     "encontradas": 0,
     "error": null,
-    "revisado_en": "2026-12-24T07:07:55-04:00",
+    "revisado_en": "2026-12-24T07:18:11-04:00",
     "fallas_seguidas": 0,
-    "ultima_vez_ok": "2026-12-24T07:07:55-04:00"
+    "ultima_vez_ok": "2026-12-24T07:18:11-04:00"
   },
   {
     "sigla": "UASB",
@@ -182,8 +182,8 @@
     "ok": false,
     "encontradas": 0,
     "error": "Facebook pide iniciar sesión",
-    "revisado_en": "2026-12-24T07:06:41-04:00",
-    "fallas_seguidas": 2,
+    "revisado_en": "2026-12-24T07:16:59-04:00",
+    "fallas_seguidas": 3,
     "ultima_vez_ok": null
   },
   {
@@ -193,8 +193,8 @@
     "ok": false,
     "encontradas": 0,
     "error": "Facebook pide iniciar sesión",
-    "revisado_en": "2026-12-24T07:06:32-04:00",
-    "fallas_seguidas": 2,
+    "revisado_en": "2026-12-24T07:16:50-04:00",
+    "fallas_seguidas": 3,
     "ultima_vez_ok": null
   },
   {
@@ -204,9 +204,9 @@
     "ok": true,
     "encontradas": 0,
     "error": null,
-    "revisado_en": "2026-12-24T06:56:52-04:00",
+    "revisado_en": "2026-12-24T07:12:17-04:00",
     "fallas_seguidas": 0,
-    "ultima_vez_ok": "2026-12-24T06:56:52-04:00"
+    "ultima_vez_ok": "2026-12-24T07:12:17-04:00"
   },
   {
     "sigla": "EMI",
@@ -215,9 +215,9 @@
     "ok": true,
     "encontradas": 0,
     "error": null,
-    "revisado_en": "2026-12-24T06:55:47-04:00",
+    "revisado_en": "2026-12-24T07:11:00-04:00",
     "fallas_seguidas": 0,
-    "ultima_vez_ok": "2026-12-24T06:55:47-04:00"
+    "ultima_vez_ok": "2026-12-24T07:11:00-04:00"
   },
   {
     "sigla": "MINEDU",
@@ -226,9 +226,9 @@
     "ok": true,
     "encontradas": 1,
     "error": null,
-    "revisado_en": "2026-12-24T06:57:04-04:00",
+    "revisado_en": "2026-12-24T07:12:27-04:00",
     "fallas_seguidas": 0,
-    "ultima_vez_ok": "2026-12-24T06:57:04-04:00"
+    "ultima_vez_ok": "2026-12-24T07:12:27-04:00"
   },
   {
     "sigla": "UABJB",
@@ -237,9 +237,9 @@
     "ok": true,
     "encontradas": 0,
     "error": null,
-    "revisado_en": "2026-12-24T06:55:32-04:00",
+    "revisado_en": "2026-12-24T07:10:46-04:00",
     "fallas_seguidas": 0,
-    "ultima_vez_ok": "2026-12-24T06:55:32-04:00"
+    "ultima_vez_ok": "2026-12-24T07:10:46-04:00"
   },
   {
     "sigla": "UAGRM",
@@ -248,9 +248,9 @@
     "ok": true,
     "encontradas": 1,
     "error": null,
-    "revisado_en": "2026-12-24T06:57:10-04:00",
+    "revisado_en": "2026-12-24T07:12:29-04:00",
     "fallas_seguidas": 0,
-    "ultima_vez_ok": "2026-12-24T06:57:10-04:00"
+    "ultima_vez_ok": "2026-12-24T07:12:29-04:00"
   },
   {
     "sigla": "UAJMS",
@@ -259,9 +259,9 @@
     "ok": true,
     "encontradas": 3,
     "error": null,
-    "revisado_en": "2026-12-24T06:55:44-04:00",
+    "revisado_en": "2026-12-24T07:10:59-04:00",
     "fallas_seguidas": 0,
-    "ultima_vez_ok": "2026-12-24T06:55:44-04:00"
+    "ultima_vez_ok": "2026-12-24T07:10:59-04:00"
   },
   {
     "sigla": "UAP",
@@ -270,9 +270,9 @@
     "ok": true,
     "encontradas": 0,
     "error": null,
-    "revisado_en": "2026-12-24T06:55:37-04:00",
+    "revisado_en": "2026-12-24T07:10:49-04:00",
     "fallas_seguidas": 0,
-    "ultima_vez_ok": "2026-12-24T06:55:37-04:00"
+    "ultima_vez_ok": "2026-12-24T07:10:49-04:00"
   },
   {
     "sigla": "UASB",
@@ -281,9 +281,9 @@
     "ok": true,
     "encontradas": 0,
     "error": null,
-    "revisado_en": "2026-12-24T06:56:03-04:00",
+    "revisado_en": "2026-12-24T07:11:25-04:00",
     "fallas_seguidas": 0,
-    "ultima_vez_ok": "2026-12-24T06:56:03-04:00"
+    "ultima_vez_ok": "2026-12-24T07:11:25-04:00"
   },
   {
     "sigla": "UATF",
@@ -292,9 +292,9 @@
     "ok": true,
     "encontradas": 2,
     "error": null,
-    "revisado_en": "2026-12-24T06:55:25-04:00",
+    "revisado_en": "2026-12-24T07:10:45-04:00",
     "fallas_seguidas": 0,
-    "ultima_vez_ok": "2026-12-24T06:55:25-04:00"
+    "ultima_vez_ok": "2026-12-24T07:10:45-04:00"
   },
   {
     "sigla": "UCB",
@@ -303,9 +303,9 @@
     "ok": true,
     "encontradas": 0,
     "error": null,
-    "revisado_en": "2026-12-24T06:56:27-04:00",
+    "revisado_en": "2026-12-24T07:11:30-04:00",
     "fallas_seguidas": 0,
-    "ultima_vez_ok": "2026-12-24T06:56:27-04:00"
+    "ultima_vez_ok": "2026-12-24T07:11:30-04:00"
   },
   {
     "sigla": "UMSA",
@@ -314,9 +314,9 @@
     "ok": true,
     "encontradas": 1,
     "error": null,
-    "revisado_en": "2026-12-24T06:55:53-04:00",
+    "revisado_en": "2026-12-24T07:12:05-04:00",
     "fallas_seguidas": 0,
-    "ultima_vez_ok": "2026-12-24T06:55:53-04:00"
+    "ultima_vez_ok": "2026-12-24T07:12:05-04:00"
   },
   {
     "sigla": "UMSS",
@@ -325,9 +325,9 @@
     "ok": true,
     "encontradas": 0,
     "error": null,
-    "revisado_en": "2026-12-24T06:55:47-04:00",
+    "revisado_en": "2026-12-24T07:11:29-04:00",
     "fallas_seguidas": 0,
-    "ultima_vez_ok": "2026-12-24T06:55:47-04:00"
+    "ultima_vez_ok": "2026-12-24T07:11:29-04:00"
   },
   {
     "sigla": "UNIFRANZ",
@@ -336,9 +336,9 @@
     "ok": true,
     "encontradas": 0,
     "error": null,
-    "revisado_en": "2026-12-24T06:56:56-04:00",
+    "revisado_en": "2026-12-24T07:12:22-04:00",
     "fallas_seguidas": 0,
-    "ultima_vez_ok": "2026-12-24T06:56:56-04:00"
+    "ultima_vez_ok": "2026-12-24T07:12:22-04:00"
   },
   {
     "sigla": "UNIVALLE",
@@ -347,9 +347,9 @@
     "ok": true,
     "encontradas": 0,
     "error": null,
-    "revisado_en": "2026-12-24T06:56:19-04:00",
+    "revisado_en": "2026-12-24T07:12:02-04:00",
     "fallas_seguidas": 0,
-    "ultima_vez_ok": "2026-12-24T06:56:19-04:00"
+    "ultima_vez_ok": "2026-12-24T07:12:02-04:00"
   },
   {
     "sigla": "UNSXX",
@@ -358,9 +358,9 @@
     "ok": true,
     "encontradas": 0,
     "error": null,
-    "revisado_en": "2026-12-24T06:55:23-04:00",
+    "revisado_en": "2026-12-24T07:10:44-04:00",
     "fallas_seguidas": 0,
-    "ultima_vez_ok": "2026-12-24T06:55:23-04:00"
+    "ultima_vez_ok": "2026-12-24T07:10:44-04:00"
   },
   {
     "sigla": "UPB",
@@ -369,9 +369,9 @@
     "ok": true,
     "encontradas": 0,
     "error": null,
-    "revisado_en": "2026-12-24T06:56:42-04:00",
+    "revisado_en": "2026-12-24T07:12:18-04:00",
     "fallas_seguidas": 0,
-    "ultima_vez_ok": "2026-12-24T06:56:42-04:00"
+    "ultima_vez_ok": "2026-12-24T07:12:18-04:00"
   },
   {
     "sigla": "UPEA",
@@ -380,19 +380,19 @@
     "ok": true,
     "encontradas": 0,
     "error": null,
-    "revisado_en": "2026-12-24T06:55:37-04:00",
+    "revisado_en": "2026-12-24T07:10:57-04:00",
     "fallas_seguidas": 0,
-    "ultima_vez_ok": "2026-12-24T06:55:37-04:00"
+    "ultima_vez_ok": "2026-12-24T07:10:57-04:00"
   },
   {
     "sigla": "UPEDAGOGICA",
     "fuente": "Google Noticias",
     "tipo": "noticias",
-    "ok": true,
+    "ok": false,
     "encontradas": 0,
-    "error": null,
-    "revisado_en": "2026-12-24T06:55:41-04:00",
-    "fallas_seguidas": 0,
+    "error": "HTTP 429",
+    "revisado_en": "2026-12-24T07:11:01-04:00",
+    "fallas_seguidas": 1,
     "ultima_vez_ok": "2026-12-24T06:55:41-04:00"
   },
   {
@@ -402,9 +402,9 @@
     "ok": true,
     "encontradas": 0,
     "error": null,
-    "revisado_en": "2026-12-24T06:57:16-04:00",
+    "revisado_en": "2026-12-24T07:12:44-04:00",
     "fallas_seguidas": 0,
-    "ultima_vez_ok": "2026-12-24T06:57:16-04:00"
+    "ultima_vez_ok": "2026-12-24T07:12:44-04:00"
   },
   {
     "sigla": "USALESIANA",
@@ -413,9 +413,9 @@
     "ok": true,
     "encontradas": 0,
     "error": null,
-    "revisado_en": "2026-12-24T06:56:13-04:00",
+    "revisado_en": "2026-12-24T07:12:06-04:00",
     "fallas_seguidas": 0,
-    "ultima_vez_ok": "2026-12-24T06:56:13-04:00"
+    "ultima_vez_ok": "2026-12-24T07:12:06-04:00"
   },
   {
     "sigla": "USFX",
@@ -424,9 +424,9 @@
     "ok": true,
     "encontradas": 0,
     "error": null,
-    "revisado_en": "2026-12-24T06:55:53-04:00",
+    "revisado_en": "2026-12-24T07:11:17-04:00",
     "fallas_seguidas": 0,
-    "ultima_vez_ok": "2026-12-24T06:55:53-04:00"
+    "ultima_vez_ok": "2026-12-24T07:11:17-04:00"
   },
   {
     "sigla": "UTO",
@@ -435,41 +435,41 @@
     "ok": true,
     "encontradas": 0,
     "error": null,
-    "revisado_en": "2026-12-24T06:55:48-04:00",
+    "revisado_en": "2026-12-24T07:11:06-04:00",
     "fallas_seguidas": 0,
-    "ultima_vez_ok": "2026-12-24T06:55:48-04:00"
+    "ultima_vez_ok": "2026-12-24T07:11:06-04:00"
   },
   {
     "sigla": "UCB",
     "fuente": "https://cba.ucb.edu.bo/",
     "tipo": "web",
     "ok": true,
-    "encontradas": 20,
+    "encontradas": 0,
     "error": null,
-    "revisado_en": "2026-12-24T06:56:05-04:00",
+    "revisado_en": "2026-12-24T07:11:10-04:00",
     "fallas_seguidas": 0,
-    "ultima_vez_ok": "2026-12-24T06:56:05-04:00"
+    "ultima_vez_ok": "2026-12-24T07:11:10-04:00"
   },
   {
     "sigla": "UMSA",
     "fuente": "https://convocatorias.umsa.bo/",
     "tipo": "web",
-    "ok": true,
-    "encontradas": 11,
-    "error": null,
-    "revisado_en": "2026-12-24T06:55:26-04:00",
-    "fallas_seguidas": 0,
+    "ok": false,
+    "encontradas": 0,
+    "error": "ConnectionError: HTTPConnectionPool(host='convocatorias.umsa.bo', port=80): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPConnection(host=",
+    "revisado_en": "2026-12-24T07:11:33-04:00",
+    "fallas_seguidas": 1,
     "ultima_vez_ok": "2026-12-24T06:55:26-04:00"
   },
   {
     "sigla": "UMSA",
     "fuente": "https://dipgis.umsa.bo/",
     "tipo": "web",
-    "ok": true,
-    "encontradas": 2,
-    "error": null,
-    "revisado_en": "2026-12-24T06:55:29-04:00",
-    "fallas_seguidas": 0,
+    "ok": false,
+    "encontradas": 0,
+    "error": "ConnectTimeout: HTTPConnectionPool(host='dipgis.umsa.bo', port=80): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPConnection(host='dipgis",
+    "revisado_en": "2026-12-24T07:11:58-04:00",
+    "fallas_seguidas": 1,
     "ultima_vez_ok": "2026-12-24T06:55:29-04:00"
   },
   {
@@ -479,9 +479,9 @@
     "ok": true,
     "encontradas": 12,
     "error": null,
-    "revisado_en": "2026-12-24T06:55:56-04:00",
+    "revisado_en": "2026-12-24T07:11:09-04:00",
     "fallas_seguidas": 0,
-    "ultima_vez_ok": "2026-12-24T06:55:56-04:00"
+    "ultima_vez_ok": "2026-12-24T07:11:09-04:00"
   },
   {
     "sigla": "UMSA",
@@ -490,9 +490,9 @@
     "ok": true,
     "encontradas": 7,
     "error": null,
-    "revisado_en": "2026-12-24T06:55:33-04:00",
+    "revisado_en": "2026-12-24T07:12:01-04:00",
     "fallas_seguidas": 0,
-    "ultima_vez_ok": "2026-12-24T06:55:33-04:00"
+    "ultima_vez_ok": "2026-12-24T07:12:01-04:00"
   },
   {
     "sigla": "UCB",
@@ -501,9 +501,9 @@
     "ok": true,
     "encontradas": 23,
     "error": null,
-    "revisado_en": "2026-12-24T06:56:10-04:00",
+    "revisado_en": "2026-12-24T07:11:15-04:00",
     "fallas_seguidas": 0,
-    "ultima_vez_ok": "2026-12-24T06:56:10-04:00"
+    "ultima_vez_ok": "2026-12-24T07:11:15-04:00"
   },
   {
     "sigla": "UNIFRANZ",
@@ -512,9 +512,9 @@
     "ok": true,
     "encontradas": 3,
     "error": null,
-    "revisado_en": "2026-12-24T06:56:47-04:00",
+    "revisado_en": "2026-12-24T07:12:13-04:00",
     "fallas_seguidas": 0,
-    "ultima_vez_ok": "2026-12-24T06:56:47-04:00"
+    "ultima_vez_ok": "2026-12-24T07:12:13-04:00"
   },
   {
     "sigla": "UPEDAGOGICA",
@@ -523,9 +523,9 @@
     "ok": true,
     "encontradas": 0,
     "error": null,
-    "revisado_en": "2026-12-24T06:55:38-04:00",
+    "revisado_en": "2026-12-24T07:10:58-04:00",
     "fallas_seguidas": 0,
-    "ultima_vez_ok": "2026-12-24T06:55:38-04:00"
+    "ultima_vez_ok": "2026-12-24T07:10:58-04:00"
   },
   {
     "sigla": "USFX",
@@ -534,9 +534,9 @@
     "ok": true,
     "encontradas": 11,
     "error": null,
-    "revisado_en": "2026-12-24T06:55:29-04:00",
+    "revisado_en": "2026-12-24T07:10:52-04:00",
     "fallas_seguidas": 0,
-    "ultima_vez_ok": "2026-12-24T06:55:29-04:00"
+    "ultima_vez_ok": "2026-12-24T07:10:52-04:00"
   },
   {
     "sigla": "CEUB",
@@ -545,9 +545,9 @@
     "ok": true,
     "encontradas": 1,
     "error": null,
-    "revisado_en": "2026-12-24T06:56:47-04:00",
+    "revisado_en": "2026-12-24T07:12:13-04:00",
     "fallas_seguidas": 0,
-    "ultima_vez_ok": "2026-12-24T06:56:47-04:00"
+    "ultima_vez_ok": "2026-12-24T07:12:13-04:00"
   },
   {
     "sigla": "EMI",
@@ -556,9 +556,9 @@
     "ok": true,
     "encontradas": 0,
     "error": null,
-    "revisado_en": "2026-12-24T06:55:38-04:00",
+    "revisado_en": "2026-12-24T07:10:50-04:00",
     "fallas_seguidas": 0,
-    "ultima_vez_ok": "2026-12-24T06:55:38-04:00"
+    "ultima_vez_ok": "2026-12-24T07:10:50-04:00"
   },
   {
     "sigla": "MINEDU",
@@ -567,9 +567,9 @@
     "ok": true,
     "encontradas": 5,
     "error": null,
-    "revisado_en": "2026-12-24T06:56:58-04:00",
+    "revisado_en": "2026-12-24T07:12:21-04:00",
     "fallas_seguidas": 0,
-    "ultima_vez_ok": "2026-12-24T06:56:58-04:00"
+    "ultima_vez_ok": "2026-12-24T07:12:21-04:00"
   },
   {
     "sigla": "UABJB",
@@ -578,9 +578,9 @@
     "ok": true,
     "encontradas": 0,
     "error": null,
-    "revisado_en": "2026-12-24T06:55:26-04:00",
+    "revisado_en": "2026-12-24T07:10:45-04:00",
     "fallas_seguidas": 0,
-    "ultima_vez_ok": "2026-12-24T06:55:26-04:00"
+    "ultima_vez_ok": "2026-12-24T07:10:45-04:00"
   },
   {
     "sigla": "UAGRM",
@@ -589,9 +589,9 @@
     "ok": true,
     "encontradas": 0,
     "error": null,
-    "revisado_en": "2026-12-24T06:55:22-04:00",
+    "revisado_en": "2026-12-24T07:10:43-04:00",
     "fallas_seguidas": 0,
-    "ultima_vez_ok": "2026-12-24T06:55:22-04:00"
+    "ultima_vez_ok": "2026-12-24T07:10:43-04:00"
   },
   {
     "sigla": "UAJMS",
@@ -600,9 +600,9 @@
     "ok": true,
     "encontradas": 14,
     "error": null,
-    "revisado_en": "2026-12-24T06:55:32-04:00",
+    "revisado_en": "2026-12-24T07:10:51-04:00",
     "fallas_seguidas": 0,
-    "ultima_vez_ok": "2026-12-24T06:55:32-04:00"
+    "ultima_vez_ok": "2026-12-24T07:10:51-04:00"
   },
   {
     "sigla": "UAP",
@@ -611,9 +611,9 @@
     "ok": true,
     "encontradas": 0,
     "error": null,
-    "revisado_en": "2026-12-24T06:55:36-04:00",
+    "revisado_en": "2026-12-24T07:10:48-04:00",
     "fallas_seguidas": 0,
-    "ultima_vez_ok": "2026-12-24T06:55:36-04:00"
+    "ultima_vez_ok": "2026-12-24T07:10:48-04:00"
   },
   {
     "sigla": "UASB",
@@ -622,9 +622,9 @@
     "ok": true,
     "encontradas": 3,
     "error": null,
-    "revisado_en": "2026-12-24T06:55:47-04:00",
+    "revisado_en": "2026-12-24T07:11:07-04:00",
     "fallas_seguidas": 0,
-    "ultima_vez_ok": "2026-12-24T06:55:47-04:00"
+    "ultima_vez_ok": "2026-12-24T07:11:07-04:00"
   },
   {
     "sigla": "UATF",
@@ -633,8 +633,8 @@
     "ok": false,
     "encontradas": 0,
     "error": "ConnectionError: HTTPConnectionPool(host='www.uatf.edu.bo', port=80): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPConnection(host='www.u",
-    "revisado_en": "2026-12-24T06:55:24-04:00",
-    "fallas_seguidas": 2,
+    "revisado_en": "2026-12-24T07:10:44-04:00",
+    "fallas_seguidas": 3,
     "ultima_vez_ok": null
   },
   {
@@ -644,31 +644,31 @@
     "ok": true,
     "encontradas": 0,
     "error": null,
-    "revisado_en": "2026-12-24T06:55:51-04:00",
+    "revisado_en": "2026-12-24T07:11:05-04:00",
     "fallas_seguidas": 0,
-    "ultima_vez_ok": "2026-12-24T06:55:51-04:00"
+    "ultima_vez_ok": "2026-12-24T07:11:05-04:00"
   },
   {
     "sigla": "UMSA",
     "fuente": "https://www.umsa.bo/",
     "tipo": "web",
-    "ok": true,
-    "encontradas": 9,
-    "error": null,
-    "revisado_en": "2026-12-24T06:55:23-04:00",
-    "fallas_seguidas": 0,
+    "ok": false,
+    "encontradas": 0,
+    "error": "ConnectionError: HTTPConnectionPool(host='www.umsa.bo', port=80): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPConnection(host='www.umsa.",
+    "revisado_en": "2026-12-24T07:11:07-04:00",
+    "fallas_seguidas": 1,
     "ultima_vez_ok": "2026-12-24T06:55:23-04:00"
   },
   {
     "sigla": "UMSS",
     "fuente": "https://www.umss.edu.bo/",
     "tipo": "web",
-    "ok": false,
-    "encontradas": 0,
-    "error": "ReadTimeout: HTTPSConnectionPool(host='www.umss.edu.bo', port=443): Read timed out. (read timeout=25)",
-    "revisado_en": "2026-12-24T06:55:46-04:00",
-    "fallas_seguidas": 2,
-    "ultima_vez_ok": null
+    "ok": true,
+    "encontradas": 2,
+    "error": null,
+    "revisado_en": "2026-12-24T07:11:20-04:00",
+    "fallas_seguidas": 0,
+    "ultima_vez_ok": "2026-12-24T07:11:20-04:00"
   },
   {
     "sigla": "UNIVALLE",
@@ -677,9 +677,9 @@
     "ok": true,
     "encontradas": 0,
     "error": null,
-    "revisado_en": "2026-12-24T06:56:18-04:00",
+    "revisado_en": "2026-12-24T07:12:01-04:00",
     "fallas_seguidas": 0,
-    "ultima_vez_ok": "2026-12-24T06:56:18-04:00"
+    "ultima_vez_ok": "2026-12-24T07:12:01-04:00"
   },
   {
     "sigla": "UNSXX",
@@ -688,8 +688,8 @@
     "ok": false,
     "encontradas": 0,
     "error": "ConnectionError: HTTPConnectionPool(host='www.unsxx.edu.bo', port=80): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPConnection(host='www.",
-    "revisado_en": "2026-12-24T06:55:22-04:00",
-    "fallas_seguidas": 2,
+    "revisado_en": "2026-12-24T07:10:43-04:00",
+    "fallas_seguidas": 3,
     "ultima_vez_ok": null
   },
   {
@@ -699,9 +699,9 @@
     "ok": true,
     "encontradas": 0,
     "error": null,
-    "revisado_en": "2026-12-24T06:56:22-04:00",
+    "revisado_en": "2026-12-24T07:12:02-04:00",
     "fallas_seguidas": 0,
-    "ultima_vez_ok": "2026-12-24T06:56:22-04:00"
+    "ultima_vez_ok": "2026-12-24T07:12:02-04:00"
   },
   {
     "sigla": "UPEA",
@@ -710,8 +710,8 @@
     "ok": false,
     "encontradas": 0,
     "error": "ConnectTimeout: HTTPConnectionPool(host='www.upea.bo', port=80): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPConnection(host='www.upea.",
-    "revisado_en": "2026-12-24T06:55:36-04:00",
-    "fallas_seguidas": 2,
+    "revisado_en": "2026-12-24T07:10:56-04:00",
+    "fallas_seguidas": 3,
     "ultima_vez_ok": null
   },
   {
@@ -721,9 +721,9 @@
     "ok": true,
     "encontradas": 0,
     "error": null,
-    "revisado_en": "2026-12-24T06:56:49-04:00",
+    "revisado_en": "2026-12-24T07:12:16-04:00",
     "fallas_seguidas": 0,
-    "ultima_vez_ok": "2026-12-24T06:56:49-04:00"
+    "ultima_vez_ok": "2026-12-24T07:12:16-04:00"
   },
   {
     "sigla": "USALESIANA",
@@ -732,9 +732,9 @@
     "ok": true,
     "encontradas": 0,
     "error": null,
-    "revisado_en": "2026-12-24T06:55:52-04:00",
+    "revisado_en": "2026-12-24T07:11:50-04:00",
     "fallas_seguidas": 0,
-    "ultima_vez_ok": "2026-12-24T06:55:52-04:00"
+    "ultima_vez_ok": "2026-12-24T07:11:50-04:00"
   },
   {
     "sigla": "USALESIANA",
@@ -743,9 +743,9 @@
     "ok": true,
     "encontradas": 0,
     "error": null,
-    "revisado_en": "2026-12-24T06:55:53-04:00",
+    "revisado_en": "2026-12-24T07:11:52-04:00",
     "fallas_seguidas": 0,
-    "ultima_vez_ok": "2026-12-24T06:55:53-04:00"
+    "ultima_vez_ok": "2026-12-24T07:11:52-04:00"
   },
   {
     "sigla": "UTO",
@@ -754,8 +754,8 @@
     "ok": true,
     "encontradas": 38,
     "error": null,
-    "revisado_en": "2026-12-24T06:55:31-04:00",
+    "revisado_en": "2026-12-24T07:10:50-04:00",
     "fallas_seguidas": 0,
-    "ultima_vez_ok": "2026-12-24T06:55:31-04:00"
+    "ultima_vez_ok": "2026-12-24T07:10:50-04:00"
   }
 ]

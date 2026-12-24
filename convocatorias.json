@@ -1,86 +1,41 @@
 {
   "version": 1,
-  "actualizado": "2026-12-24T07:08:04-04:00",
-  "total": 182,
-  "nuevas": 182,
+  "actualizado": "2026-12-24T07:18:20-04:00",
+  "total": 180,
+  "nuevas": 180,
   "por_estado": {
-    "abierta": 30,
-    "sin_fecha": 106,
-    "cerrada": 46
+    "abierta": 27,
+    "sin_fecha": 105,
+    "cerrada": 48
   },
   "por_categoria": {
-    "becas": 18,
     "admision": 82,
+    "becas": 18,
     "posgrado": 8,
-    "otras": 33,
-    "docentes": 27,
+    "otras": 32,
+    "docentes": 26,
     "elecciones": 3,
     "investigacion": 7,
     "personal": 4
   },
   "por_universidad": {
-    "UAJMS": 15,
     "UAGRM": 2,
     "UCB": 30,
-    "USFX": 12,
-    "UTO": 78,
-    "UMSA": 25,
+    "USFX": 11,
+    "UTO": 77,
+    "UMSA": 24,
+    "UAJMS": 14,
     "UNIFRANZ": 3,
     "UASB": 5,
     "MINEDU": 6,
     "UPSA": 1,
     "UABJB": 1,
+    "UMSS": 2,
     "UPB": 1,
     "UATF": 2,
     "CEUB": 1
   },
   "convocatorias": [
-    {
-      "id": "11e02c7bf5586213",
-      "titulo": "ADENDA CONVOCATORIA 02-2026 BECAS TRABAJO",
-      "universidad": "Universidad Autónoma Juan Misael Saracho",
-      "sigla": "UAJMS",
-      "departamento": "Tarija",
-      "tipo_universidad": "publica",
-      "categoria": "becas",
-      "origen": "web",
-      "fuente": "www.uajms.edu.bo",
-      "url": "https://www.uajms.edu.bo/blog/adenda-convocatoria-02-2026-becas-trabajo/",
-      "imagen": null,
-      "resumen": "ADENDA CONVOCATORIA BECAS TRABAJO Descarga Compártelo en otras redes: Enviar un enlace a un amigo por correo electrónico (Se abre en una ventana nueva) Correo electrónico Comparte en Facebook (Se abre en una ventana nueva) Facebook Compartir en X (Se abre en una ventana nueva) X Imprimir (Se abre en una ventana nueva) Imprimir Compartir en Telegram (Se abre en una ventana nueva) Telegram Compartir en WhatsApp (Se abre en una ventana nueva) WhatsApp UNIVERSIDAD “JUAN MISAEL SARACHO” DIRECCION DE EXTENSION UNIVERSITARIA 1DH- ESTUDIANTIL “Con Etica y Responsabilidad Social” ADENDA A CONVOCATORIA N? 02/2026 BECA TRABAJO UNIVERSIDAD AUTONOMA JUAN MISAEL SARACHO En referencia a la convocatoria N%02/2026 de fecha 21 de octubre 2026 se emite la presente adenda a solicitud de la Federación Universitaria Local (por existir imprevistos con la emisión de cierta documentación requerida), con la finalidad de modificar dos puntos de la convocatoria referente a la adjudicación y el plazo de la siguiente manera. ADJUDICACION: Aquellos estudiantes que se adjudiquen a la Beca Trabajo deberán cumplir con las tareas y funciones en las unidades requirentes, con sus servicios a medio tiempo en la labor…",
-      "publicada": "2026-10-26",
-      "fecha_limite": "2026-12-24",
-      "detalle_leido": 2,
-      "primera_vez": "2026-12-24T00:21:04-04:00",
-      "ultima_vez": "2026-12-24T07:08:04-04:00",
-      "tambien_en": [],
-      "estado": "abierta",
-      "dias_restantes": 0,
-      "nueva": true
-    },
-    {
-      "id": "71cd538fb9d23aa4",
-      "titulo": "Convocatoria N%02/2026 de fecha 21 de octubre 2026 se emite la presente adenda a solicitud de la Federación Universitaria Local...",
-      "universidad": "Universidad Autónoma Juan Misael Saracho",
-      "sigla": "UAJMS",
-      "departamento": "Tarija",
-      "tipo_universidad": "publica",
-      "categoria": "becas",
-      "origen": "web",
-      "fuente": "www.uajms.edu.bo",
-      "url": "https://www.uajms.edu.bo/wp-content/uploads/2026/10/Adenda-convocatoria-02.2026.pdf",
-      "imagen": null,
-      "resumen": "UNIVERSIDAD “JUAN MISAEL SARACHO” DIRECCION DE EXTENSION UNIVERSITARIA 1DH- ESTUDIANTIL “Con Etica y Responsabilidad Social” ADENDA A CONVOCATORIA N? 02/2026 BECA TRABAJO UNIVERSIDAD AUTONOMA JUAN MISAEL SARACHO En referencia a la convocatoria N%02/2026 de fecha 21 de octubre 2026 se emite la presente adenda a solicitud de la Federación Universitaria Local (por existir imprevistos con la emisión de cierta documentación requerida), con la finalidad de modificar dos puntos de la convocatoria referente a la adjudicación y el plazo de la siguiente manera. ADJUDICACION: Aquellos estudiantes que se adjudiquen a la Beca Trabajo deberán cumplir con las tareas y funciones en las unidades requirentes, con sus servicios a medio tiempo en la labor desde su designación hasta el 24 de diciembre de la presente gestión y estará bajo la supervisión del Encargado del área. PLAZO: El plazo de la presentación de los documentos se amplía hasta el 26 de octubre del 2026 hasta horas 19:00 pm, en la Secretaría de Gestión Administrativa y Financiera. $ Tarija 26 de octubre del 2026 dd Pron rr rro rero. M.Sc. Lic. Paul Bejarano Carrasco Ph.D. Javier Blades Pacheco SECRETARIO GESTION ADM. Y SECRETARIO DE…",
-      "publicada": "2026-10-26",
-      "fecha_limite": "2026-12-24",
-      "detalle_leido": 2,
-      "primera_vez": "2026-12-24T00:21:04-04:00",
-      "ultima_vez": "2026-12-24T07:08:04-04:00",
-      "tambien_en": [],
-      "estado": "abierta",
-      "dias_restantes": 0,
-      "nueva": true
-    },
     {
       "id": "8e587bb9ba15146e",
       "titulo": "LA FICCT INFORMA: INSCRIPCIONES AL CUP I-2027 Y CANAL OFICIAL DE COMUNICACIÓN ESTUDIANTIL",
@@ -96,13 +51,14 @@
       "resumen": "Académico LA FICCT INFORMA: INSCRIPCIONES AL CUP I-2027 Y CANAL OFICIAL DE COMUNICACIÓN ESTUDIANTIL LA FICCT INFORMA: INSCRIPCIONES AL CUP I-2027 Y CANAL OFICIAL DE COMUNICACIÓN ESTUDIANTIL La Facultad de Ingeniería en Ciencias de la Computación y Telecomunicaciones (FICCT – UAGRM) comunica a los estudiantes y futuros universitarios que se encuentra habilitado el proceso de inscripción al Curso Preuniversitario (CUP I-2027). Periodo de inscripción: Del 11 de diciembre de 2026 al 7 de enero de 2027. Costo de inscripción: Bs 700. Pasos para inscribirse: Realizar la preinscripción en: https://admision.uagrm.edu.bo/convocatoria/982 Completar el formulario de registro. Efectuar el pago en las ventanillas de la FICCT, módulo 236, planta baja. Presentarse en las oficinas del CUP I-2027 para registrar el pago. Agendar una cita en: https://atencion.uagrm.edu.bo/reservas Presentar la documentación requerida para finalizar la inscripción. Asimismo, se invita a toda la comunidad estudiantil a unirse al Canal Oficial de Comunicación Estudiantil de la FICCT, mediante el código QR de la publicación, para recibir noticias, avisos y disposiciones académicas de manera oportuna. ¡Infórmate por los…",
       "publicada": null,
       "fecha_limite": "2027-01-07",
-      "detalle_leido": 2,
+      "detalle_leido": 3,
       "primera_vez": "2026-12-24T00:21:04-04:00",
-      "ultima_vez": "2026-12-24T07:08:04-04:00",
+      "ultima_vez": "2026-12-24T07:18:20-04:00",
       "tambien_en": [],
       "estado": "abierta",
       "dias_restantes": 14,
-      "nueva": true
+      "nueva": true,
+      "plazo_texto": "…inscripción al Curso Preuniversitario (CUP I-2027). Periodo de inscripción: Del 11 de diciembre de 2026 al 7 de enero de 2027"
     },
     {
       "id": "d091c0ebc2589438",
@@ -142,13 +98,14 @@
       "resumen": "Dhuiversidad Mayor, Real y Pontificia de San Prancióco Havier de Chuquisaca SECRETARIA GENERAL DE VICERRECTORADO ÓN da TT CONVOCATORIA ADMISIÓN MEJORES BACHILLERES - GESTIÓN 2027 El Vicerrector de la Universidad, hace conocer la Convocatoria de admisión especial Mejores Bachilleres gestión 2027, en el marco del Reglamento vigente, por el cual se otorga el ingreso directo, exento del Examen de Admisión a los cinco (5) mejores bachilleres de la gestión 2026, de cada establecimiento educativo del Departamento de Chuquisaca y del interior del país, que hayan cursado los últimos cuatro años de estudio secundario ininterrumpido y obtenido un promedio mínimo de 95 puntos para la Carrera de Medicina y 80 puntos para las demás Carreras. I. POSTULACIÓN: del 21 de diciembre de 2026 al 15 de enero de 2027 II. PUBLICACION DE RESULTADOS: 21 de enero de 2027 III. REQUISITOS: a. Promedio mínimo 95 puntos para la Carrera de Medicina; disponiéndose cinco (5) plazas por colegio para bachilleres del Departamento de Chuquisaca y cuarenta (40) plazas para bachilleres del resto del país, cinco (5) por departamento, de acuerdo con los mejores promedios. b. Promedio mínimo de 80 puntos para las demás…",
       "publicada": "2026-12-09",
       "fecha_limite": "2027-01-15",
-      "detalle_leido": 2,
+      "detalle_leido": 3,
       "primera_vez": "2026-12-24T00:21:04-04:00",
-      "ultima_vez": "2026-12-24T07:08:04-04:00",
+      "ultima_vez": "2026-12-24T07:18:20-04:00",
       "tambien_en": [],
       "estado": "abierta",
       "dias_restantes": 22,
-      "nueva": true
+      "nueva": true,
+      "plazo_texto": "…la Carrera de Medicina y 80 puntos para las demás Carreras. I. POSTULACIÓN: del 21 de diciembre de 2026 al 15 de enero de 2027"
     },
     {
       "id": "dc71d30adf47d3e6",
@@ -165,36 +122,14 @@
       "resumen": "CONV-BACHILLERES-EXCELENCIA-2027 CONV-BACHILLERES-MERITO-ACADEMICO-2027 CONVOCATORIA INGRESO POR EXCELENCIA ACADÉMICA – GESTIÓN 2027 La Universidad Técnica de Oruro, en aplicación a determinaciones de las Autoridades Superiores, convoca a los bachilleres con excelente rendimiento académico alcanzado en todos los establecimientos educativos (colegios fiscales, privados y de convenio), a solicitar el ingreso directo a la Universidad Técnica de Oruro. Para el efecto, los estudiantes postulantes que hayan obtenido un promedio general de 90 puntos (sin redondeo) o mayor sobre la escala de 1 - 100 puntos en el último curso del nivel secundario (sexto de secundaria) y culminando estudios en la gestión académica 2026, deben presentar los siguientes documentos: 1. Solicitud de ingreso a la gestión académica 202 7 dirigida al Rector de la Universidad (MSc.Ing. Augusto Medinaceli Ortiz) especificando claramente la Facultad/Carrera/Programa de profesionalizaci ón elegido para estudiar en la Universidad Técnica de Oruro; nombre completo del postulante y el promedio general obtenido en el sexto curso de secundaria en Trámite Especial “B” (Adquirir del Tesoro Universitario, ubicado en la calle 6…",
       "publicada": "2026-11-25",
       "fecha_limite": "2027-01-19",
-      "detalle_leido": 2,
+      "detalle_leido": 3,
       "primera_vez": "2026-12-24T00:21:04-04:00",
-      "ultima_vez": "2026-12-24T07:08:04-04:00",
+      "ultima_vez": "2026-12-24T07:18:20-04:00",
       "tambien_en": [],
       "estado": "abierta",
       "dias_restantes": 26,
-      "nueva": true
-    },
-    {
-      "id": "a3d10f34b59c1d51",
-      "titulo": "CONV. CURSO PREUNIVERSITARIO SEGUNDO TURNO – FAU 2027",
-      "universidad": "Universidad Técnica de Oruro",
-      "sigla": "UTO",
-      "departamento": "Oruro",
-      "tipo_universidad": "publica",
-      "categoria": "admision",
-      "origen": "web",
-      "fuente": "www.uto.edu.bo",
-      "url": "https://www.uto.edu.bo/convocatoria-90/",
-      "imagen": null,
-      "resumen": "CONV90 + UNIVERSIDAD TECNICA DE ORURO Acreditado al Facultad de Arquitectura y Urbanismo 0 CURSO PRE-UNIVERSITARIO SEGUNDO TURNO GESTION 2027 La Facultad de Arquitectura y Urbanismo dependiente de la Universidad Técnica de Oruro, | convoca a Inscripciones de Estudiantes Nuevos al Curso PRE- UNIVERSITARIO SEGUNDO TURNO para la Gestión Académica 2027, de acuerdo al siguiente cronograma: INSCRIPCIONES La venta de valores universitarios para la inscripción al Curso Pre Universitario Segundo Turno, se realizará del 07 al 23 de diciembre de 2026, en Tesoro Universitario de la Universidad Técnica La y \",-7/ A UPF py A LAST : de Oruro. N 2. ACTIVIDADES ACADÉMICAS xQ * Inicio del curso: 05 de enero de 2027. | Y + Finalización del curso: 20 de enero de 2027. 1 + Publicación de resultados: De acuerdo a Cronograma Universitario vigente. 4) 3, REQUISITOS DE INSCRIPCIÓN Los postulantes deberán presentar los siguientes documentos: 1. Los bachilleres de la gestión 2025 y anteriores deberán presentar fotocopia simple de su Diploma de Bachiller. S 2. Los bachilleres de la gestión 2026 deberán presentar fotocopia simple de su Diploma de w Bachiller, libreta de calificaciones de sexto de secundaria o…",
-      "publicada": null,
-      "fecha_limite": "2027-01-20",
-      "primera_vez": "2026-12-24T00:21:04-04:00",
-      "ultima_vez": "2026-12-24T07:08:04-04:00",
-      "tambien_en": [],
-      "estado": "abierta",
-      "dias_restantes": 27,
       "nueva": true,
-      "detalle_leido": 2
+      "plazo_texto": "…Caro N° 165 entre Velasco Galvarro y 6 de agosto, tercer piso, a partir de la fecha hasta el día martes 19 de enero"
     },
     {
       "id": "db1babbbd7121964",
@@ -212,12 +147,13 @@
       "publicada": null,
       "fecha_limite": "2027-01-22",
       "primera_vez": "2026-12-24T00:21:04-04:00",
-      "ultima_vez": "2026-12-24T07:08:04-04:00",
+      "ultima_vez": "2026-12-24T07:18:20-04:00",
       "tambien_en": [],
       "estado": "abierta",
       "dias_restantes": 29,
       "nueva": true,
-      "detalle_leido": 2
+      "detalle_leido": 3,
+      "plazo_texto": "…ante la Unidad de Registro y Kardex Estudiantil de la Facultad de Arquitectura y Urbanismo, del 18 al 22 de enero de 2027"
     },
     {
       "id": "75b27fc3247ac069",
@@ -235,12 +171,13 @@
       "publicada": null,
       "fecha_limite": "2027-01-26",
       "primera_vez": "2026-12-24T00:21:04-04:00",
-      "ultima_vez": "2026-12-24T07:08:04-04:00",
+      "ultima_vez": "2026-12-24T07:18:20-04:00",
       "tambien_en": [],
       "estado": "abierta",
       "dias_restantes": 33,
       "nueva": true,
-      "detalle_leido": 2
+      "detalle_leido": 3,
+      "plazo_texto": "…del curso de orientación vocacional: 18:30 a 21:30. CRONOGRAMA Inscripciones: A partir de la fecha hasta el 26 de enero 2027"
     },
     {
       "id": "826f1cdbd381847f",
@@ -258,12 +195,37 @@
       "publicada": null,
       "fecha_limite": "2027-01-26",
       "primera_vez": "2026-12-24T00:21:04-04:00",
-      "ultima_vez": "2026-12-24T07:08:04-04:00",
+      "ultima_vez": "2026-12-24T07:18:20-04:00",
       "tambien_en": [],
       "estado": "abierta",
       "dias_restantes": 33,
       "nueva": true,
-      "detalle_leido": 2
+      "detalle_leido": 3,
+      "plazo_texto": "…del curso de orientación vocacional: 18:30 a 21:30. CRONOGRAMA Inscripciones: A partir de la fecha hasta el 26 de enero 2027"
+    },
+    {
+      "id": "e3ef04d2b8f078dd",
+      "titulo": "La Facultad Nacional de Ingeniería lanza sus convocatorias de admisión para el semestre 1/2027",
+      "universidad": "Universidad Técnica de Oruro",
+      "sigla": "UTO",
+      "departamento": "Oruro",
+      "tipo_universidad": "publica",
+      "categoria": "admision",
+      "origen": "web",
+      "fuente": "www.uto.edu.bo",
+      "url": "https://www.uto.edu.bo/la-facultad-nacional-de-ingenieria-lanza-sus-convocatorias-de-admision-para-el-semestre-1-2027/",
+      "imagen": null,
+      "resumen": "Oruro, noviembre de 2026. — Con miras a recibir a los nuevos bachilleres en la gestión académica 1/2027 , la Facultad Nacional de Ingeniería (FNI) de la Universidad Técnica de Oruro (UTO) publicó oficialmente sus convocatorias de admisión estudiantil, contemplando tanto la modalidad regular mediante el Curso Vestibular y Examen de Ingreso como la Primera Convocatoria de Admisión Especial por Mérito Académico . Esta doble oferta de ingreso permite a los postulantes acceder a una de las 14 carreras de ingeniería que imparte la prestigiosa facultad: Ingeniería de Minas, Ingeniería Civil, Ingeniería Metalúrgica y de Materiales, Ingeniería Mecánica, Ingeniería Electromecánica, Ingeniería Mecatrónica, Ingeniería Eléctrica, Ingeniería Electrónica, Ingeniería Química, Ingeniería de Alimentos, Ingeniería Geológica , Ingeniería de Sistemas, Ingeni ería Informática e Ingeniería Industrial . PDF CURSO VESTIBULAR PDF CONV. ADMISION ESPECIAL 1. Curso Vestibular y Examen de Ingreso (Semestre 1/2027) Dirigido a todos los bachilleres interesados en prepararse y postular a la FNI, este proceso contempla las siguientes fechas, costos y requisitos: Período de Inscripciones: Del 15 de noviembre de…",
+      "publicada": null,
+      "fecha_limite": "2027-01-26",
+      "detalle_leido": 3,
+      "primera_vez": "2026-12-24T00:21:04-04:00",
+      "ultima_vez": "2026-12-24T07:18:20-04:00",
+      "tambien_en": [],
+      "estado": "abierta",
+      "dias_restantes": 33,
+      "nueva": true,
+      "plazo_texto": "…las siguientes fechas, costos y requisitos: Período de Inscripciones: Del 15 de noviembre de 2026 al 26 de enero de 2027"
     },
     {
       "id": "9d187dfaf1464d80",
@@ -280,13 +242,14 @@
       "resumen": "CONVOCATORIA EXAMEN DE ADMISIÓN GESTIÓN 2027-1/2027 UMRPSFXCH. por pub_usr_rectorado | Dic 9, 2026 | Comunicados Vice Luiversidad Mayor, Real y Pontificia de San Prancioco Nawer de Chuguidaca « y > SECRETARIA GENERAL DE VICERRECTORADO CONVOCATORIA EXAMEN DE ADMISION GESTIÓN 2027 - 1/2027 El Vicerrector de la Universidad, informa a los estudiantes bachilleres gestión 2026 o anteriores, que de acuerdo al Reglamento del Examen de Admisión y el Calendario Académico gestión 2027, ésta prueba se efectuará el 29 de enero de 2027 y la inscripción se realizará con el siguiente Procedimiento: I. CRONOGRAMA DE INSCRIPCIÓN: 07/12/2026 al 26/01/2027 IT. COSTO MATRÍCULA: + POSTULANTES NACIONALES Bs. 350,00 (Incluye acceso a Guía Universitaria) + POSTULANTES EXTRANJEROS Bs. 1600,00 (Incluye acceso a Guía Universitaria) III. COSTO MATRICULA ESTUDIANTES NO ADMITIDOS EN EL CURSO PREUNIVERSITARIO 2026 + POSTULANTES NACIONALES Bs. 160,00 '8 + POSTULANTES EXTRANJEROS Bs. 800 has IV. REQUISITOS: QQ 1. No tener compromisos económicos ni deudas con la Universidad en la gestión PAS 2026 uN; ÁS V. PROCEDIMIENTO: a. Ingresar a la aplicación web admision.usfx.bo y llenar el Formulario de Preinscripción: +…",
       "publicada": "2026-12-09",
       "fecha_limite": "2027-01-26",
-      "detalle_leido": 2,
+      "detalle_leido": 3,
       "primera_vez": "2026-12-24T00:21:04-04:00",
-      "ultima_vez": "2026-12-24T07:08:04-04:00",
+      "ultima_vez": "2026-12-24T07:18:20-04:00",
       "tambien_en": [],
       "estado": "abierta",
       "dias_restantes": 33,
-      "nueva": true
+      "nueva": true,
+      "plazo_texto": "…y la inscripción se realizará con el siguiente Procedimiento: I. CRONOGRAMA DE INSCRIPCIÓN: 07/12/2026 al 26/01/2027"
     },
     {
       "id": "32a7b41294ca501b",
@@ -303,13 +266,40 @@
       "resumen": "CONV-CURSO-VESTIBULAR-2027 CONVOCATORIA CURSO VESTIBULAR Y EXAMEN DE INGRESO FACULTAD NACIONAL DE INGENIERÍA (SEMESTRE 2027/1) La Facultad Nacional de Ingeniería dependiente de la Universidad Técnica de Oruro, Convoca al CURSO VESTIBU- LAR Y EXAMEN DE INGRESO, (SEMESTRE 2027/1), para estudiantes Bachilleres interesados en proseguir sus estu- dios superiores en la Facultad Nacional de Ingeniería, en sus diferentes Carreras y programas. INSCRIPCIONES CURSO VESTIBULAR:  A partir del 15 de noviembre de 2026 al 26 de enero de 2027 (Hrs. 15:00 p.m.) REALIZACION DEL CURSO VESTIBULAR  A partir del 01 de diciembre de 2026 al 22 de enero de 2027 REALIZACIÓN EXAMEN DE INGRESO:  Miércoles 27 de enero de 2027 a Hrs. 08:00 a.m. MONTOS A PAGAR COLEGIOS EN GENERAL Bs. 653.00 o Bs. 600.00 (Derecho a Examen de Ingreso) o Bs. 52.00 (Pago por guía Académica; según Resolución Rectoral No 456/2022) o Bs. 1.00 (Formulario) REQUISITOS PARA LA INSCRIPCIÓN:  Ficha de Inscripción (vía Internet); página: www.uto.edu.bo (Link postulante).  Fotocopia simple Cédula de Identidad o Libreta de Servicio Militar o Pasaporte.  Fotocopia simple de Diploma de Bachiller o certificado de egreso  Pago derecho al…",
       "publicada": "2026-11-25",
       "fecha_limite": "2027-01-26",
-      "detalle_leido": 2,
+      "detalle_leido": 3,
       "primera_vez": "2026-12-24T00:21:04-04:00",
-      "ultima_vez": "2026-12-24T07:08:04-04:00",
+      "ultima_vez": "2026-12-24T07:18:20-04:00",
       "tambien_en": [],
       "estado": "abierta",
       "dias_restantes": 33,
-      "nueva": true
+      "nueva": true,
+      "plazo_texto": "…diferentes Carreras y programas. INSCRIPCIONES CURSO VESTIBULAR:  A partir del 15 de noviembre de 2026 al 26 de enero de 2027"
+    },
+    {
+      "id": "874e2977194fe400",
+      "titulo": "CONVOCATORIA CURSO VESTIBULAR 2027",
+      "universidad": "Universidad Técnica de Oruro",
+      "sigla": "UTO",
+      "departamento": "Oruro",
+      "tipo_universidad": "publica",
+      "categoria": "admision",
+      "origen": "web",
+      "fuente": "www.uto.edu.bo",
+      "url": "https://www.uto.edu.bo/wp-content/uploads/2026/11/CONVOCATORIA-CURSO-VESTIBULAR-2027.docx",
+      "imagen": null,
+      "resumen": "CONVOCATORIA CURSO VESTIBULAR Y EXAMEN DE INGRESO FACULTAD NACIONAL DE INGENIERÍA (SEMESTRE 2027/1) La Facultad Nacional de Ingeniería dependiente de la Universidad Técnica de Oruro, Convoca al CURSO VESTIBULAR Y EXAMEN DE INGRESO, (SEMESTRE 2027/1), para estudiantes Bachilleres interesados en proseguir sus estudios superiores en la Facultad Nacional de Ingeniería, en sus diferentes Carreras y programas. CARRERA PROGRAMA MENCIÓN INGENIERÍA DE MINAS PETRÓLEOS Y GEOTECNIA Ingeniería de Minas INGENIERÍA CIVIL Ingeniería Civil Estructuras Hidráulica Sanitaria y Ambiental Vías de Comunicación INGENIERIA METALÚRGICA Y CIENCIA DE MATERIALES Ingeniería Metalúrgica INGENIERÍA MECÁNICA INGENIERÍA ELECTROMECÁNICA E INGENIERÍA MECATRÓNICA Ingeniería Mecánica Ingeniería Electromecánica Ingeniería Mecatrónica INGENIERÍA ELÉCTRICA E INGENIERÍA ELECTRÓNICA Ingeniería Eléctrica Sistemas Eléctricos de Potencia Sistemas Eléctricos Industriales Ingeniería Electrónica Automática Telecomunicaciones INGENIERÍA QUÍMICA E INGENIERÍA DE ALIMENTOS Ingeniería Química Alimentos Medio Ambiental Petróleo y Gas Natural Ingeniería de Alimentos INGENIERÍA GEOLÓGICA Ingeniería Geológica INGENIERÍA DE SISTEMAS E…",
+      "publicada": "2026-11-25",
+      "fecha_limite": "2027-01-26",
+      "primera_vez": "2026-12-24T00:21:04-04:00",
+      "ultima_vez": "2026-12-24T07:18:20-04:00",
+      "tambien_en": [
+        "https://www.uto.edu.bo/wp-content/uploads/2026/11/CONVOCATORIA-CURSO-VESTIBULAR-2027-1.docx"
+      ],
+      "estado": "abierta",
+      "dias_restantes": 33,
+      "nueva": true,
+      "detalle_leido": 3,
+      "plazo_texto": "…INDUSTRIAL Ingeniería Industrial INSCRIPCIONES CURSO VESTIBULAR: A partir del 15 de noviembre de 2026 al 26 de enero de 2027"
     },
     {
       "id": "24356b1f7b8fa28e",
@@ -327,12 +317,13 @@
       "publicada": null,
       "fecha_limite": "2027-01-28",
       "primera_vez": "2026-12-24T00:21:04-04:00",
-      "ultima_vez": "2026-12-24T07:08:04-04:00",
+      "ultima_vez": "2026-12-24T07:18:20-04:00",
       "tambien_en": [],
       "estado": "abierta",
       "dias_restantes": 35,
       "nueva": true,
-      "detalle_leido": 2
+      "detalle_leido": 3,
+      "plazo_texto": "…> A partir de la fecha (horario de atención MAÑANA 08:30 - 12.00 TARDE 15.00-19:00), hasta el dla JUEVES 28 de enero 2027"
     },
     {
       "id": "58779d0db1fc04b5",
@@ -350,12 +341,13 @@
       "publicada": null,
       "fecha_limite": "2027-01-28",
       "primera_vez": "2026-12-24T00:21:04-04:00",
-      "ultima_vez": "2026-12-24T07:08:04-04:00",
+      "ultima_vez": "2026-12-24T07:18:20-04:00",
       "tambien_en": [],
       "estado": "abierta",
       "dias_restantes": 35,
       "nueva": true,
-      "detalle_leido": 2
+      "detalle_leido": 3,
+      "plazo_texto": "…= A partir de la fecha (horario de atención MAÑANA 08:30 - 12:00 TARDE 15:00-19:00), hasta el día JUEVES 28 de enero 2027"
     },
     {
       "id": "70193ad1328dc8b0",
@@ -373,12 +365,13 @@
       "publicada": null,
       "fecha_limite": "2027-01-28",
       "primera_vez": "2026-12-24T00:21:04-04:00",
-      "ultima_vez": "2026-12-24T07:08:04-04:00",
+      "ultima_vez": "2026-12-24T07:18:20-04:00",
       "tambien_en": [],
       "estado": "abierta",
       "dias_restantes": 35,
       "nueva": true,
-      "detalle_leido": 2
+      "detalle_leido": 3,
+      "plazo_texto": "…= Apartir de la fecha (horario de atención MAÑANA 08:30 - 12:00 TARDE 15:00-19:00), hasta el día JUEVES 28 de enero 2027"
     },
     {
       "id": "76002c64ea3b3ce1",
@@ -396,12 +389,13 @@
       "publicada": null,
       "fecha_limite": "2027-01-28",
       "primera_vez": "2026-12-24T00:21:04-04:00",
-      "ultima_vez": "2026-12-24T07:08:04-04:00",
+      "ultima_vez": "2026-12-24T07:18:20-04:00",
       "tambien_en": [],
       "estado": "abierta",
       "dias_restantes": 35,
       "nueva": true,
-      "detalle_leido": 2
+      "detalle_leido": 3,
+      "plazo_texto": "…ONES; A partir de la fecha (horario de atención MAÑANA 08:30 - 12.00 TARDE 15:00-19:00), hasta el día JUEVES 28 de enero 2027"
     },
     {
       "id": "79b6d0650a9d8332",
@@ -588,29 +582,6 @@
       "nueva": true
     },
     {
-      "id": "6869666d496b78a8",
-      "titulo": "Convocatoria Adm2",
-      "universidad": "Universidad San Francisco Xavier de Chuquisaca",
-      "sigla": "USFX",
-      "departamento": "Chuquisaca",
-      "tipo_universidad": "publica",
-      "categoria": "admision",
-      "origen": "web",
-      "fuente": "usfx.bo",
-      "url": "https://usfx.bo/wp-content/uploads/2026/12/Convocatoria-Adm2.jpeg",
-      "imagen": "https://usfx.bo/wp-content/uploads/2026/12/Convocatoria-Adm2.jpeg",
-      "resumen": "Ciiversidad Mayor, Hral y Houtificia de San FPrancidco Havier de Cruguidaca SECRETARIA GENERAL DE VICERRECTORADO d. SERVICIOS ACADÉMICOS, previa verificación y validación de la documentación digitalizada enviada por el postulante, generará un número de carné universitario. e. EL POSTULANTE. ingresa a la aplicación web admision.usfx.bo y visualiza el número de Carné Universitario asignado. f. EL POSTULANTE una vez asignado su número de Carné Universitario, debe ingresar a la aplicación web: universitarios. usfx.bo, buscar en el menú de la izquierda la opción MATRICULARME, generando el importe a cancelar vía QR o Depósito Bancario (BANCO UNIÓN CUENTA No. 1-33340493), a partir del 25 de enero de 2027 hasta el 12 de febrero de 2027. + En caso de realizar el pago vía QR desde el banco de su preferencia, quedará inmediatamente matriculado. + En caso de realizar el pago vía depósito bancario, «Jebe registrar e' número de depósito para luego generar su matrícula. mm] $ Los que ingresen a la Universidad Mayor, Real y Pontificia de San Francisco Xavier de de q Chuquisaca gestión 2027, por esta modalidad de admisión, no podrán realizar Cambio de pad Carrera. S UM; Ds Sucre, diciembre 04 de…",
-      "publicada": "2026-12-09",
-      "fecha_limite": "2027-02-12",
-      "detalle_leido": 2,
-      "primera_vez": "2026-12-24T00:21:04-04:00",
-      "ultima_vez": "2026-12-24T07:08:04-04:00",
-      "tambien_en": [],
-      "estado": "abierta",
-      "dias_restantes": 50,
-      "nueva": true
-    },
-    {
       "id": "107ddece3a43a266",
       "titulo": "CONVOCATORIA No 03/2026 SELECCIÓN Y CONCURSO DE MÉRITOS PARA POSTULANTES AL PROGRAMA DE POSTGRADO «DOCTORADO EN BIOCENCIAS»",
       "universidad": "Universidad Mayor de San Andrés",
@@ -648,36 +619,16 @@
       "resumen": "CONVOCATORIA BECA COMEDOR 2027 Descarga Compártelo en otras redes: Enviar un enlace a un amigo por correo electrónico (Se abre en una ventana nueva) Correo electrónico Comparte en Facebook (Se abre en una ventana nueva) Facebook Compartir en X (Se abre en una ventana nueva) X Imprimir (Se abre en una ventana nueva) Imprimir Compartir en Telegram (Se abre en una ventana nueva) Telegram Compartir en WhatsApp (Se abre en una ventana nueva) WhatsApp UAJMS GESTIÓN 2027 REQUISITOS A PRESENTAR UNIVERSIDAD AUTÓNOMA “JUAN MISAEL SARACHO” REQUISITO 4 REQUISITO 9 Si el postulante trabaja, debe presentar su certificado de la actividad laboral emitida por la asociación o empresa, con firma y datos personales del empleador (nombre y apellido, dirección del lugar de trabajo, no de celular ). El documento debe especificar la actividad laboral, el ingreso o salario y los horarios de trabajo que tiene. Esta situación no libera al postulante de la presentación del requisito del punto No 4. Los postulantes asistirán a la entrevista social y visita domiciliaria presenciales, con Trabajo Social. Estos 2 documentos deberán ser firmados por el postulante. Presentar el Informe Médico emitido por el SSUE.…",
       "publicada": null,
       "fecha_limite": "2027-02-26",
-      "detalle_leido": 2,
+      "detalle_leido": 3,
       "primera_vez": "2026-12-24T00:21:04-04:00",
-      "ultima_vez": "2026-12-24T07:08:04-04:00",
-      "tambien_en": [],
+      "ultima_vez": "2026-12-24T07:18:20-04:00",
+      "tambien_en": [
+        "https://www.uajms.edu.bo/wp-content/uploads/2026/12/CONVOCATORIA-BECA-COMEDOR-2027.pdf"
+      ],
       "estado": "abierta",
       "dias_restantes": 64,
-      "nueva": true
-    },
-    {
-      "id": "b76e9e1b3dd5aba4",
-      "titulo": "CONVOCATORIA BECA COMEDOR 2027",
-      "universidad": "Universidad Autónoma Juan Misael Saracho",
-      "sigla": "UAJMS",
-      "departamento": "Tarija",
-      "tipo_universidad": "publica",
-      "categoria": "becas",
-      "origen": "web",
-      "fuente": "www.uajms.edu.bo",
-      "url": "https://www.uajms.edu.bo/wp-content/uploads/2026/12/CONVOCATORIA-BECA-COMEDOR-2027.pdf",
-      "imagen": null,
-      "resumen": "UAJMS GESTIÓN 2027 REQUISITOS A PRESENTAR UNIVERSIDAD AUTÓNOMA “JUAN MISAEL SARACHO” REQUISITO 4 REQUISITO 9 Si el postulante trabaja, debe presentar su certificado de la actividad laboral emitida por la asociación o empresa, con firma y datos personales del empleador (nombre y apellido, dirección del lugar de trabajo, no de celular ). El documento debe especificar la actividad laboral, el ingreso o salario y los horarios de trabajo que tiene. Esta situación no libera al postulante de la presentación del requisito del punto No 4. Los postulantes asistirán a la entrevista social y visita domiciliaria presenciales, con Trabajo Social. Estos 2 documentos deberán ser firmados por el postulante. Presentar el Informe Médico emitido por el SSUE. Deben presentar este requisito, los beneficiarios que tienen beca comedor en la ciudad de Tarija, antes de iniciar la atención en el comedor. (se comunicara la fecha de presentación) PRESENTACIÓN EN FOLDER AMARILLO INHABILITACIÓN Y VERACIDAD Los postulantes deben presentar la documentación en las oficinas de Trabajo Social de Bienestar Estudiantil, tomando en cuenta los criterios específicos de cada uno de los requisitos, en un folder color…",
-      "publicada": "2026-12-08",
-      "fecha_limite": "2027-02-26",
-      "detalle_leido": 2,
-      "primera_vez": "2026-12-24T00:21:04-04:00",
-      "ultima_vez": "2026-12-24T07:08:04-04:00",
-      "tambien_en": [],
-      "estado": "abierta",
-      "dias_restantes": 64,
-      "nueva": true
+      "nueva": true,
+      "plazo_texto": "…71198667, 72950027, 73209615 La presente convocatoria está vigente a partir del 25 de Enero hasta el 26 de Febrero"
     },
     {
       "id": "a0e945579875db6d",
@@ -695,11 +646,12 @@
       "publicada": "2026-11-26",
       "fecha_limite": "2027-04-02",
       "primera_vez": "2026-12-24T00:21:04-04:00",
-      "ultima_vez": "2026-12-24T07:08:04-04:00",
+      "ultima_vez": "2026-12-24T07:18:20-04:00",
       "tambien_en": [],
       "estado": "abierta",
       "dias_restantes": 99,
-      "nueva": true
+      "nueva": true,
+      "plazo_texto": "…“Florecer. El poder de llegar a ser”. La participación es gratuita y las postulaciones se recibirán hasta el 2 de abril de 2027"
     },
     {
       "id": "ce1004bc35ca6487",
@@ -740,11 +692,12 @@
       "publicada": null,
       "fecha_limite": null,
       "primera_vez": "2026-12-24T00:21:04-04:00",
-      "ultima_vez": "2026-12-24T07:08:04-04:00",
+      "ultima_vez": "2026-12-24T07:18:20-04:00",
       "tambien_en": [],
       "estado": "sin_fecha",
       "dias_restantes": null,
-      "nueva": true
+      "nueva": true,
+      "plazo_texto": null
     },
     {
       "id": "1175dc54f76df591",
@@ -762,11 +715,12 @@
       "publicada": null,
       "fecha_limite": null,
       "primera_vez": "2026-12-24T00:21:04-04:00",
-      "ultima_vez": "2026-12-24T07:08:04-04:00",
+      "ultima_vez": "2026-12-24T07:18:20-04:00",
       "tambien_en": [],
       "estado": "sin_fecha",
       "dias_restantes": null,
-      "nueva": true
+      "nueva": true,
+      "plazo_texto": null
     },
     {
       "id": "1d493ebf34d9ade4",
@@ -780,16 +734,17 @@
       "fuente": "posgradofment.umsa.bo",
       "url": "https://posgradofment.umsa.bo/wp-content/uploads/conv20264.pdf",
       "imagen": null,
-      "resumen": "UNIVERSIDAD MAYOR DE SAN ANDRÉS FACULTAD DE MEDICINA, ENFERMERÍA, NUTRICIÓN Y TECNOLOGIA MÉDICA UNIDAD DE POSTGRADO CONVOCATORIA INTERNA N' 04/2026 CONCURSO DE MÉRITOS PARA COORDINADOR DEL PROGRAMA DE POSGRADO La Facultad de Medicina, Enfermería, Nutrición y Tecnología Médica, sobre la base del Estatuto Orgánico de la Universidad Boliviana, Reglamento General de Régimen Académico Docente de la Universidad Boliviana aprobado en el XIl Congreso Nacional de Universidades, Reglamento de Postgrado de la UMSA aprobado en H.C.U. con Resolución 196/2002 de fecha 14 de agosto de 2002, RES-HCU 067/2018, conforme a Resolución del Honorable Consejo Facultativo N* 1117/2025, convoca a los docentes titulares de la Facultad de Medicina, Enfermería, Nutrición y Tecnología Médica, al Concurso de Méritos en Áreas afines a Medicina, para ocupar el cargo de Coordinador del Programa de Postgrado, cumpliendo las funciones que están enmarcadas dentro del Capítulo III, Artículo 19.- del Reglamento de Postgrado. ; CARGA , ¡ PROGRAMA | VERSIÓN HORARIA GESTIÓN Solo un (1) coordinador: - MAESTRÍA EN MEDICINA FORENSE XXI!! 80 horas/mes 2026-2027 - DIPLOMADO EN CIENCIAS FORENSES XX 1 REQUISITOS 1. Cédula de…",
+      "resumen": "",
       "publicada": null,
       "fecha_limite": null,
-      "detalle_leido": 2,
+      "detalle_leido": 3,
       "primera_vez": "2026-12-24T00:21:04-04:00",
-      "ultima_vez": "2026-12-24T07:08:04-04:00",
+      "ultima_vez": "2026-12-24T07:18:20-04:00",
       "tambien_en": [],
       "estado": "sin_fecha",
       "dias_restantes": null,
-      "nueva": true
+      "nueva": true,
+      "plazo_texto": null
     },
     {
       "id": "1efa90846f73bbc4",
@@ -806,13 +761,14 @@
       "resumen": "UNIVERSIDAD MAYOR DE SAN ANDRÉS FACULTAD DE MEDICINA, ENFERMERÍA, NUTRICIÓN Y TECNOLOGIA MÉDICA UNIDAD DE POSTGRADO CONVOCATORIA INTERNA N* 01/2026 CONCURSO DE MÉRITOS PARA COORDINADOR DEL PROGRAMA DE POSGRADO La Facultad de Medicina, Enfermería, Nutrición y Tecnología Médica, sobre la base del Estatuto Orgánico de la Universidad Boliviana, Reglamento General de Régimen Académico Docente de la Universidad Boliviana aprobado en el XIl Congreso Nacional de Universidades, Reglamento de Postgrado de la UMSA aprobado en H.C.U. con Resolución 196/2002 de fecha 14 de agosto de 2002, RES-HCU 067/2018, conforme a Resolución del Honorable Consejo Facultativo N* 1120/2025, convoca a los docentes titulares de la Facultad de Medicina, Enfermería, Nutrición y Tecnología Médica, al Concurso de Méritos en Áreas afines a Medicina, para ocupar el cargo de Coordinador del Programa de Postgrado, cumpliendo las funciones que están enmarcadas dentro del Capítulo 1II, Artículo 19.- del Reglamento de Postgrado. p CARGA p PROGRAMA VERSIÓN HORARIA GESTION - Diplomado en Emergencias y Urgencias Médicas xl 80 horas/mes 2026 (6 meses) REQUISITOS 1. Cédula de Identidad o Carnet extranjería. 2. Tener Título…",
       "publicada": null,
       "fecha_limite": null,
-      "detalle_leido": 2,
+      "detalle_leido": 3,
       "primera_vez": "2026-12-24T00:21:04-04:00",
-      "ultima_vez": "2026-12-24T07:08:04-04:00",
+      "ultima_vez": "2026-12-24T07:18:20-04:00",
       "tambien_en": [],
       "estado": "sin_fecha",
       "dias_restantes": null,
-      "nueva": true
+      "nueva": true,
+      "plazo_texto": null
     },
     {
       "id": "2347ed6104c35754",
@@ -830,11 +786,12 @@
       "publicada": null,
       "fecha_limite": null,
       "primera_vez": "2026-12-24T00:21:04-04:00",
-      "ultima_vez": "2026-12-24T07:08:04-04:00",
+      "ultima_vez": "2026-12-24T07:18:20-04:00",
       "tambien_en": [],
       "estado": "sin_fecha",
       "dias_restantes": null,
-      "nueva": true
+      "nueva": true,
+      "plazo_texto": null
     },
     {
       "id": "33f497d6550bb2f9",
@@ -851,13 +808,14 @@
       "resumen": "UNIVERSIDAD MAYOR DE SAN ANDRÉS . FACULTAD DE MEDICINA, ENFERMERÍA, NUTRICIÓN Y TECNOLOGIA MÉDICA UNIDAD DE POSTGRADO CONVOCATORIA INTERNA N? 02/2026 CONCURSO DE MÉRITOS PARA COORDINADOR DEL PROGRAMA DE POSGRADO La Facultad de Medicina, Enfermería, Nutrición y Tecnología Médica, sobre la base del Estatuto Orgánico de la Universidad Boliviana, Reglamento General de Régimen Académico Docente de la Universidad Boliviana aprobado en el XIl Congreso Nacional de Universidades, Reglamento de Postgrado de la UMSA aprobado en H.C.U. con Resolución 196/2002 de fecha 14 de agosto de 2002, RES-HCU 067/2018, conforme a Resolución del Honorable Consejo Facultativo N* 1119/2025, convoca a los docentes titulares de la Facultad de Medicina, Enfermería, Nutrición y Tecnología Médica, al Concurso de Méritos en Áreas afines a Medicina, para ocupar el cargo de Coordinador del Programa de Postgrado, cumpliendo las funciones que están enmarcadas dentro del Capítulo I1!, Artículo 19.- del Reglamento de Postgrado. A CARGA 5 PROGRAMA VERSIÓN HORARIA GESTIÓN Solo un (1) coordinador: - DIPLOMADO EN PSICOPEDAGOGÍA, PLANIFICACIÓN, XXVI EVALUACIÓN Y GESTIÓN DE LA EDUCACIÓN 80 horas/mes 2026 SUPERIOR EN SALUD…",
       "publicada": null,
       "fecha_limite": null,
-      "detalle_leido": 2,
+      "detalle_leido": 3,
       "primera_vez": "2026-12-24T00:21:04-04:00",
-      "ultima_vez": "2026-12-24T07:08:04-04:00",
+      "ultima_vez": "2026-12-24T07:18:20-04:00",
       "tambien_en": [],
       "estado": "sin_fecha",
       "dias_restantes": null,
-      "nueva": true
+      "nueva": true,
+      "plazo_texto": null
     },
     {
       "id": "38a1ea81a437321a",
@@ -874,13 +832,14 @@
       "resumen": "FACULTAD DE MEDICINA, ENFERMERÍA, NUTRICIÓN Y TECNOLOGIA MÉDICA UNIVERSIDAD MAYOR DE SAN ANDRÉS UNIDAD DE POSTGRADO CONVOCATORIA INTERNA N' 06/2026 CONCURSO DE MÉRITOS PARA COORDINADOR DE PROGRAMAS DE POSGRADO DE RESIDENCIA MÉDICA La Facultad de Medicina, Enfermería, Nutrición y Tecnología Médica, sobre la base del Estatuto Orgánico de la Universidad Boliviana, Reglamento General de Régimen Académico Docente de la Universidad Boliviana aprobado en el XIl Congreso Nacional de Universidades, Reglamento de Posgrado de la UMSA aprobado en H.C.U. con resolución 196/2002 de fecha 14 de agosto de 2002, RES-HCU 067/2018, conforme a Resolución del Honorable Consejo Facultativo N* 1115/2025, convoca a los docentes titulares de la Facultad de Medicina, Enfermería, Nutrición y Tecnología Médica, al Concurso de Méritos en el Área afín a RESIDENCIA MÉDICA, para ocupar el cargo de Coordinador Académico de Programas de Posgrado de la Residencia Médica, cumpliendo las funciones que están enmarcadas dentro del Capítulo II, Articulo 19.-, del Reglamento de Posgrado. . CARGA A PROGRAMA VERSIÓN HORARIA GESTIÓN Un (1) coordinador(a) académico (a) área afín de Medicina, Residencia Médica en: 2026 80…",
       "publicada": null,
       "fecha_limite": null,
-      "detalle_leido": 2,
+      "detalle_leido": 3,
       "primera_vez": "2026-12-24T00:21:04-04:00",
-      "ultima_vez": "2026-12-24T07:08:04-04:00",
+      "ultima_vez": "2026-12-24T07:18:20-04:00",
       "tambien_en": [],
       "estado": "sin_fecha",
       "dias_restantes": null,
-      "nueva": true
+      "nueva": true,
+      "plazo_texto": null
     },
     {
       "id": "3acb34ad210ddfb3",
@@ -898,11 +857,12 @@
       "publicada": null,
       "fecha_limite": null,
       "primera_vez": "2026-12-24T00:21:04-04:00",
-      "ultima_vez": "2026-12-24T07:08:04-04:00",
+      "ultima_vez": "2026-12-24T07:18:20-04:00",
       "tambien_en": [],
       "estado": "sin_fecha",
       "dias_restantes": null,
-      "nueva": true
+      "nueva": true,
+      "plazo_texto": null
     },
     {
       "id": "3b8ccbf8180325ad",
@@ -920,11 +880,12 @@
       "publicada": null,
       "fecha_limite": null,
       "primera_vez": "2026-12-24T00:21:04-04:00",
-      "ultima_vez": "2026-12-24T07:08:04-04:00",
+      "ultima_vez": "2026-12-24T07:18:20-04:00",
       "tambien_en": [],
       "estado": "sin_fecha",
       "dias_restantes": null,
-      "nueva": true
+      "nueva": true,
+      "plazo_texto": null
     },
     {
       "id": "3c48b66abac2026d",
@@ -965,11 +926,12 @@
       "publicada": null,
       "fecha_limite": null,
       "primera_vez": "2026-12-24T00:21:04-04:00",
-      "ultima_vez": "2026-12-24T07:08:04-04:00",
+      "ultima_vez": "2026-12-24T07:18:20-04:00",
       "tambien_en": [],
       "estado": "sin_fecha",
       "dias_restantes": null,
-      "nueva": true
+      "nueva": true,
+      "plazo_texto": null
     },
     {
       "id": "4fbb854eb74fd3bc",
@@ -987,11 +949,12 @@
       "publicada": null,
       "fecha_limite": null,
       "primera_vez": "2026-12-24T00:21:04-04:00",
-      "ultima_vez": "2026-12-24T07:08:04-04:00",
+      "ultima_vez": "2026-12-24T07:18:20-04:00",
       "tambien_en": [],
       "estado": "sin_fecha",
       "dias_restantes": null,
-      "nueva": true
+      "nueva": true,
+      "plazo_texto": null
     },
     {
       "id": "54e2bee6dd406441",
@@ -1010,14 +973,15 @@
       "fecha_limite": null,
       "detalle_leido": 2,
       "primera_vez": "2026-12-24T00:21:04-04:00",
-      "ultima_vez": "2026-12-24T07:08:04-04:00",
+      "ultima_vez": "2026-12-24T07:18:20-04:00",
       "tambien_en": [
         "https://uasb.edu.bo/wp-content/uploads/2026/08/RESOLUCION-CS-N%C2%B0-06-2026-Convocatoria-a-la-CONSULTA-PREVIA-a-la-designacion-de-Rector-de-la-Sede-Central-de-la-UASB-_AntiCopy.pdf",
         "https://uasb.edu.bo/noticias/resolucion-cs-n-06-2026-convocatoria-a-la-consulta-previa-a-la-designacion-de-rector-de-la-sede-central-de-la-uasb-periodo-2026-2031/"
       ],
       "estado": "sin_fecha",
       "dias_restantes": null,
-      "nueva": true
+      "nueva": true,
+      "plazo_texto": null
     },
     {
       "id": "575e90ebd6102af4",
@@ -1034,13 +998,14 @@
       "resumen": "Convocatoria para Revista Andina de investigaciones en Ciencias Jurídicas Convocatoria para Revista Andina de investigaciones en Ciencias Pedagógicas Convocatoria para Revista Andina de investigaciones en Ciencias Económicas y Empresariales Revista Andina de investigaciones en Ciencias de la Salud Convocatoria para Revista Andina de investigaciones en Ciencias Ambientales y Desarrollo Sostenible",
       "publicada": null,
       "fecha_limite": null,
-      "detalle_leido": 2,
+      "detalle_leido": 3,
       "primera_vez": "2026-12-24T00:21:04-04:00",
-      "ultima_vez": "2026-12-24T07:08:04-04:00",
+      "ultima_vez": "2026-12-24T07:18:20-04:00",
       "tambien_en": [],
       "estado": "sin_fecha",
       "dias_restantes": null,
-      "nueva": true
+      "nueva": true,
+      "plazo_texto": null
     },
     {
       "id": "6392eba19082ea3b",
@@ -1057,13 +1022,14 @@
       "resumen": "PRIMERA CONVOCATORIA DOCENCIA 2027 La UNIVERSIDAD MAYOR, REAL Y PONTIFICIA DE SAN FRANCISCO XAVIER DE CHUQUISACA, con la facultad conferida por el Art. 92 de la Constitución Política del Estado y con el objeto de jerarquizar y transparentar los procesos de selección de DOCENTES EXTRAORDINARIOS EN LA CATEGORÍA DE CONTRATO A PLAZO FIJO y EN SUPLENCIA , emite la presente PRIMERA CONVOCATORIA A CONCURSO DE MÉRITOS QUE ESTÁ DIRIGIDA A PROFESIONALES EN CADA ÁREA , para la gestión académica 2027. Para acceder a la convocatoria completa, ingrese el siguiente enlace: Descargar Convocatoria Para poder acceder al formato de la carta de solicitud dirigida al Decano de la Facultad ingrese al siguiente enlace, una vez impresa la solicitud diríjase a la unidad de caja de la Universidad para adquirir el timbre correspondiente. Descargar Carta de Solicitud Puede descargar estos ejemplos del llenado de la nota para evitar errores y confusiones comunes: Ejemplo 1 Ejemplo 2 UNIVERSIDAD MAYOR REAL Y PONTIFICIA DE SAN FRANCISCO XAVIER DE CHUQUISACA RECURSOS HUMANOS UNIVERSIDAD MAYOR, REAL Y PONTIFICIA DE SAN FRANCISCO XAVIER DE CHUQUISACA CONVOCATORIA PERSONAL DOCENTE EXTRAORDINARIO U.M.R.P.S.F.X.CH.…",
       "publicada": null,
       "fecha_limite": null,
-      "detalle_leido": 2,
+      "detalle_leido": 3,
       "primera_vez": "2026-12-24T00:21:04-04:00",
-      "ultima_vez": "2026-12-24T07:08:04-04:00",
+      "ultima_vez": "2026-12-24T07:18:20-04:00",
       "tambien_en": [],
       "estado": "sin_fecha",
       "dias_restantes": null,
-      "nueva": true
+      "nueva": true,
+      "plazo_texto": null
     },
     {
       "id": "68ca6a1b471dae36",
@@ -1081,11 +1047,12 @@
       "publicada": null,
       "fecha_limite": null,
       "primera_vez": "2026-12-24T00:21:04-04:00",
-      "ultima_vez": "2026-12-24T07:08:04-04:00",
+      "ultima_vez": "2026-12-24T07:18:20-04:00",
       "tambien_en": [],
       "estado": "sin_fecha",
       "dias_restantes": null,
-      "nueva": true
+      "nueva": true,
+      "plazo_texto": null
     },
     {
       "id": "6a11d20f520a7da0",
@@ -1102,13 +1069,14 @@
       "resumen": "1 UNIVERSIDAD MAYOR DE SAN ANDRÉS FACULTAD DE MEDICINA, ENFERMERÍA, NUTRICIÓN Y TECNOLOGIA MÉDICA UNIDAD DE POSTGRADO CONVOCATORIA INTERNA No 07/2026 CONCURSO DE MÉRITOS PARA DOCENTES DE PROGRAMAS DE POSGRADO La Unidad de Posgrado de la Facultad de Medicina, Enfermería, Nutrición y Tecnología Médica, sobre la base del Estatuto Orgánico de la Universidad Boliviana, Reglamento General de Régimen Académico Docente de la Universidad Boliviana aprobado por el XII Co ngreso Nacional de Universidades, Reglamento de Posgrado de la UMSA aprobado en H.C.U. con resolución 196/2002 de fecha 14 de agosto de 2002, Resolución Honorable Consejo Universitario 067/2018 , conforme Resolución del Honorable Consejo Facultativo N° 1114/2025, convoca a los docentes titulares de la Facultad de Medicina, Enfermería, Nutrición y Tecnología Médica, con el grado de Especialista, Magister o superior en el área a postula r, al CONCURSO DE MÉRITOS para ocupar el cargo de Docente de Módulo, gestión 2026, en los siguientes Programas: • Maestría en Salud Pública mención Epidemiología – Versión XXV • Maestría en Salud Pública mención Gerencia en Salud – Versión XXIV • Maestría en Enfermería en Medicina Crítica y…",
       "publicada": null,
       "fecha_limite": null,
-      "detalle_leido": 2,
+      "detalle_leido": 3,
       "primera_vez": "2026-12-24T00:21:04-04:00",
-      "ultima_vez": "2026-12-24T07:08:04-04:00",
+      "ultima_vez": "2026-12-24T07:18:20-04:00",
       "tambien_en": [],
       "estado": "sin_fecha",
       "dias_restantes": null,
-      "nueva": true
+      "nueva": true,
+      "plazo_texto": null
     },
     {
       "id": "6f2179790ce70dc1",
@@ -1125,13 +1093,14 @@
       "resumen": "El II Congreso Nacional de GeoGebra convoca a los profesores de matemática y física a inscribirse para participar y ampliar sus conocimientos e innovar en educación. A gestión de la Universidad Andina Simón Bolívar (UASB) y la senadora Nélida Sifuentes, la segunda versión de GeoGebra se realizará el 26 de junio en la Villa Bolivariana, entre las 8:00 y las 19:00, y contará con la presencia del docente español Agustín Carrillo, informó uno de los capacitadores Emerson Flores. La plataforma digital ya está disponible en el Centro de Capacitación Tecnológica de la UASB, de la plazuela Cochabamba, para ser instalada en los equipos de los interesados. Las inscripciones se reciben en el mismo lugar. GeoGebra ofrece un compendio de matemática con software interactivo que reúne geometría, álgebra y cálculo, por lo que puede ser usado también en física, proyecciones comerciales, estimaciones de decisión estratégica y otras disciplinas. Fuente: http://correodelsur.com/local/20180613_convocan-a-ii-congreso-nacional-de-geogebra.html",
       "publicada": null,
       "fecha_limite": null,
-      "detalle_leido": 2,
+      "detalle_leido": 3,
       "primera_vez": "2026-12-24T00:21:04-04:00",
-      "ultima_vez": "2026-12-24T07:08:04-04:00",
+      "ultima_vez": "2026-12-24T07:18:20-04:00",
       "tambien_en": [],
       "estado": "sin_fecha",
       "dias_restantes": null,
-      "nueva": true
+      "nueva": true,
+      "plazo_texto": null
     },
     {
       "id": "6f3ce907fc7f97d7",
@@ -1148,13 +1117,14 @@
       "resumen": "UNIVERSIDAD MAYOR DE SAN ANDRÉS ] FACULTAD DE MEDICINA, ENFERMERÍA, NUTRICIÓN Y TECNOLOGIA MÉDICA UNIDAD DE POSTGRADO CONVOCATORIA INTERNA N* 05/2026 CONCURSO DE MÉRITOS PARA COORDINADOR DEL PROGRAMA DE POSGRADO La Facultad de Medicina, Enfermería, Nutrición y Tecnología Médica, sobre la base del Estatuto Orgánico de la Universidad Boliviana, Reglamento General de Régimen Académico Docente de la Universidad Boliviana aprobado en el XIl Congreso Nacional de Universidades, Reglamento de Postgrado de la UMSA aprobado en H.C.U. con Resolución 196/2002 de fecha 14 de agosto de 2002, RES-HCU 067/2018, conforme a Resolución del Honorable Consejo Facultativo N* 1116/2025 convoca a los docentes titulares de la Facultad de Medicina, Enfermería, Nutrición y Tecnología Médica, al Concurso de Méritos en el Área afín a Enfermería, para ocupar el cargo de Coordinador del Programa de Postgrado, cumpliendo las funciones que están enmarcadas dentro del Capítulo III, Artículo 19.- del Reglamento de Postgrado. CARGA PROGRAMA VERSIÓN HORARIA GESTIÓN Solo un (1) coordinador: - Maestría en Enfermería en Medicina Crítica y XIV Terapia Intensiva - Maestría en Medicina Crítica y Terapia Intensiva en l…",
       "publicada": null,
       "fecha_limite": null,
-      "detalle_leido": 2,
+      "detalle_leido": 3,
       "primera_vez": "2026-12-24T00:21:04-04:00",
-      "ultima_vez": "2026-12-24T07:08:04-04:00",
+      "ultima_vez": "2026-12-24T07:18:20-04:00",
       "tambien_en": [],
       "estado": "sin_fecha",
       "dias_restantes": null,
-      "nueva": true
+      "nueva": true,
+      "plazo_texto": null
     },
     {
       "id": "7cabd0ce591af6f7",
@@ -1171,13 +1141,14 @@
       "resumen": "INST/DM/UIE Nro. 46 Instructivo oficial Descargar documento ↓ MINISTERIO DE EDUCACIÓN AE INSTRUCTIVO HR: 1-66671/2026 CITE: INST/DM/UIE Nro. 46 De: Luz Jiménez Quispe VICEMINISTRA DE EDUCACIÓN REGULAR Alejandra Bonifaz Beller : VICEMINISTRA DE EDUCACION ALTERNATIVA, ESPECIAL Y DESARROLLO DEL TALENTO HUMANO Ana Yudenka Cárdenas Angulo VICEMINISTRA DE EDUCACIÓN SUPERIOR DE FORMACIÓN PROFESIONAL, CIENCIA, TECNOLOGÍA E INNOVACIÓN A: DIRECTORES DEPARTAMENTALES DE EDUCACIÓN Chuquisaca, La Paz, Cochabamba, Oruro, Potosí, Tarija, Santa Cruz, Beni y Pando Ref.: PUBLICACIÓN DE RESULTADOS FINALES DEL PROCESO DE INSTITUCIONALIZACIÓN DE CARGOS, GESTIONES EDUCATIVAS 2027, 2028 Y 2029 Fecha: La Paz, 21 de diciembre de 2026 De nuestra consideración: En el marco de la Resolución Ministerial No. 0604/2026, de 4 de diciembre de 2026, que establece que los Viceministerios podrán emitir instructivos para adecuar las fechas y horarios de ejecución de las actividades comprendidas en el Proceso de Institucionalización de Cargos del Sistema Educativo Plurinacional, gestiones educativas 2027, 2028 y 2029. Los resultados finales del Proceso de Institucionalización de Cargos del Sistema Educativo…",
       "publicada": null,
       "fecha_limite": null,
-      "detalle_leido": 2,
+      "detalle_leido": 3,
       "primera_vez": "2026-12-24T00:21:04-04:00",
-      "ultima_vez": "2026-12-24T07:08:04-04:00",
+      "ultima_vez": "2026-12-24T07:18:20-04:00",
       "tambien_en": [],
       "estado": "sin_fecha",
       "dias_restantes": null,
-      "nueva": true
+      "nueva": true,
+      "plazo_texto": null
     },
     {
       "id": "818f92f6e6e6b48d",
@@ -1195,12 +1166,13 @@
       "publicada": null,
       "fecha_limite": null,
       "primera_vez": "2026-12-24T00:21:04-04:00",
-      "ultima_vez": "2026-12-24T07:08:04-04:00",
+      "ultima_vez": "2026-12-24T07:18:20-04:00",
       "tambien_en": [],
       "estado": "sin_fecha",
       "dias_restantes": null,
       "nueva": true,
-      "detalle_leido": 2
+      "detalle_leido": 3,
+      "plazo_texto": null
     },
     {
       "id": "83f1ff54d85b59ae",
@@ -1218,11 +1190,12 @@
       "publicada": null,
       "fecha_limite": null,
       "primera_vez": "2026-12-24T00:21:04-04:00",
-      "ultima_vez": "2026-12-24T07:08:04-04:00",
+      "ultima_vez": "2026-12-24T07:18:20-04:00",
       "tambien_en": [],
       "estado": "sin_fecha",
       "dias_restantes": null,
-      "nueva": true
+      "nueva": true,
+      "plazo_texto": null
     },
     {
       "id": "8e0e95cde143d115",
@@ -1240,11 +1213,12 @@
       "publicada": null,
       "fecha_limite": null,
       "primera_vez": "2026-12-24T00:21:04-04:00",
-      "ultima_vez": "2026-12-24T07:08:04-04:00",
+      "ultima_vez": "2026-12-24T07:18:20-04:00",
       "tambien_en": [],
       "estado": "sin_fecha",
       "dias_restantes": null,
-      "nueva": true
+      "nueva": true,
+      "plazo_texto": null
     },
     {
       "id": "908a7da189b29310",
@@ -1261,13 +1235,14 @@
       "resumen": "UNIVERSIDAD MAYOR DE SAN ANDRÉS FACULTAD DE MEDICINA, ENFERMERÍA, NUTRICIÓN Y TECNOLOGIA MÉDICA UNIDAD DE POSTGRADO CONVOCATORIA INTERNA N* 03/2026 CONCURSO DE MÉRITOS PARA COORDINADOR DEL PROGRAMA DE POSGRADO La Facultad de Medicina, Enfermería, Nutrición y Tecnología Médica, sobre la base del Estatuto Orgánico de la Universidad Boliviana, Reglamento General de Régimen Académico Docente de la Universidad Boliviana aprobado en el XIl Congreso Nacional de Universidades, Reglamento de Postgrado de la UMSA aprobado en H.C.U. con Resolución 196/2002 de fecha 14 de agosto de 2002, RES-HCU 067/2018, conforme a Resolución del Honorable Consejo Facultativo N* 1118/2025, convoca a los docentes titulares de la Facultad de Medicina, Enfermería, Nutrición y Tecnología Médica, al Concurso de Méritos en Áreas afines a Medicina, para ocupar el cargo de Coordinador del Programa de Postgrado cumpliendo las funciones que están enmarcadas dentro del Capítulo III, Articulo 19.- del Reglamento de Postgrado. 6 CARGA A PROGRAMA VERSIÓN HORARIA GESTIÓN Solo un (1) coordinador: - MAESTRÍA EN SALUD PÚBLICA MENCIÓN XxXV EPIDEMIOLOGÍA - MAESTRÍA EN SALUD PÚBLICA MENCIÓN XXIV 80 horas/mes 2026 - 2027 GERENCIA…",
       "publicada": null,
       "fecha_limite": null,
-      "detalle_leido": 2,
+      "detalle_leido": 3,
       "primera_vez": "2026-12-24T00:21:04-04:00",
-      "ultima_vez": "2026-12-24T07:08:04-04:00",
+      "ultima_vez": "2026-12-24T07:18:20-04:00",
       "tambien_en": [],
       "estado": "sin_fecha",
       "dias_restantes": null,
-      "nueva": true
+      "nueva": true,
+      "plazo_texto": null
     },
     {
       "id": "932cca4020ca73b1",
@@ -1285,11 +1260,12 @@
       "publicada": null,
       "fecha_limite": null,
       "primera_vez": "2026-12-24T00:21:04-04:00",
-      "ultima_vez": "2026-12-24T07:08:04-04:00",
+      "ultima_vez": "2026-12-24T07:18:20-04:00",
       "tambien_en": [],
       "estado": "sin_fecha",
       "dias_restantes": null,
-      "nueva": true
+      "nueva": true,
+      "plazo_texto": null
     },
     {
       "id": "a1adf7847fb5daf1",
@@ -1307,12 +1283,13 @@
       "publicada": null,
       "fecha_limite": null,
       "primera_vez": "2026-12-24T00:21:04-04:00",
-      "ultima_vez": "2026-12-24T07:08:04-04:00",
+      "ultima_vez": "2026-12-24T07:18:20-04:00",
       "tambien_en": [],
       "estado": "sin_fecha",
       "dias_restantes": null,
       "nueva": true,
-      "detalle_leido": 2
+      "detalle_leido": 3,
+      "plazo_texto": null
     },
     {
       "id": "a9419114065afba2",
@@ -1352,13 +1329,14 @@
       "resumen": "¿Eres bachiller de la gestión 2026? Obtén tu diploma digital ingresando al siguiente enlace: MINISTERIO DE EDUCACIÓN https://diplomas.portal.minedu.gob.bo/ Puedes acceder con tu Ciudadanía Digital o ingresando estos datos: + Cédula de identidad + Código RUDE + Fecha de nacimiento ¡Obtener tu diploma nunca fue tan fácil, rápido y seguro! En cunetaiento delo estatico e liso 1 dela Coraptucitn Funica del Est to Tapntno e S7SR 0 cxalce elpornt 9 Diplama de Bai” A:",
       "publicada": null,
       "fecha_limite": null,
-      "detalle_leido": 2,
+      "detalle_leido": 3,
       "primera_vez": "2026-12-24T00:21:04-04:00",
-      "ultima_vez": "2026-12-24T07:08:04-04:00",
+      "ultima_vez": "2026-12-24T07:18:20-04:00",
       "tambien_en": [],
       "estado": "sin_fecha",
       "dias_restantes": null,
-      "nueva": true
+      "nueva": true,
+      "plazo_texto": null
     },
     {
       "id": "b47f25ad8c12b3a5",
@@ -1376,11 +1354,12 @@
       "publicada": null,
       "fecha_limite": null,
       "primera_vez": "2026-12-24T00:21:04-04:00",
-      "ultima_vez": "2026-12-24T07:08:04-04:00",
+      "ultima_vez": "2026-12-24T07:18:20-04:00",
       "tambien_en": [],
       "estado": "sin_fecha",
       "dias_restantes": null,
-      "nueva": true
+      "nueva": true,
+      "plazo_texto": null
     },
     {
       "id": "b4c01f3bf81ee414",
@@ -1397,13 +1376,14 @@
       "resumen": "¿Eres bachiller de la gestión 2026? Obtén tu diploma digital ingresando al siguiente enlace: MINISTERIO DE EDUCACIÓN https://diplomas.portal.minedu.gob.bo/ Puedes acceder con tu Ciudadanía Digital o ingresando estos datos: + Cédula de identidad + Código RUDE + Fecha de nacimiento ¡Obtener tu diploma nunca fue tan fácil, rápido y seguro! En cunetaiento delo estatico e liso 1 dela Coraptucitn Funica del Est to Tapntno e S7SR 0 cxalce elpornt 9 Diplama de Bai” A:",
       "publicada": null,
       "fecha_limite": null,
-      "detalle_leido": 2,
+      "detalle_leido": 3,
       "primera_vez": "2026-12-24T00:21:04-04:00",
-      "ultima_vez": "2026-12-24T07:08:04-04:00",
+      "ultima_vez": "2026-12-24T07:18:20-04:00",
       "tambien_en": [],
       "estado": "sin_fecha",
       "dias_restantes": null,
-      "nueva": true
+      "nueva": true,
+      "plazo_texto": null
     },
     {
       "id": "b63b7862e420a3c1",
@@ -1421,11 +1401,12 @@
       "publicada": null,
       "fecha_limite": null,
       "primera_vez": "2026-12-24T00:21:04-04:00",
-      "ultima_vez": "2026-12-24T07:08:04-04:00",
+      "ultima_vez": "2026-12-24T07:18:20-04:00",
       "tambien_en": [],
       "estado": "sin_fecha",
       "dias_restantes": null,
-      "nueva": true
+      "nueva": true,
+      "plazo_texto": null
     },
     {
       "id": "be00efd2385f05eb",
@@ -1443,12 +1424,13 @@
       "publicada": null,
       "fecha_limite": null,
       "primera_vez": "2026-12-24T00:21:04-04:00",
-      "ultima_vez": "2026-12-24T07:08:04-04:00",
+      "ultima_vez": "2026-12-24T07:18:20-04:00",
       "tambien_en": [],
       "estado": "sin_fecha",
       "dias_restantes": null,
       "nueva": true,
-      "detalle_leido": 2
+      "detalle_leido": 3,
+      "plazo_texto": null
     },
     {
       "id": "bf05d5d0dbc24a04",
@@ -1466,11 +1448,12 @@
       "publicada": null,
       "fecha_limite": null,
       "primera_vez": "2026-12-24T00:21:04-04:00",
-      "ultima_vez": "2026-12-24T07:08:04-04:00",
+      "ultima_vez": "2026-12-24T07:18:20-04:00",
       "tambien_en": [],
       "estado": "sin_fecha",
       "dias_restantes": null,
-      "nueva": true
+      "nueva": true,
+      "plazo_texto": null
     },
     {
       "id": "cbc860c9236aa1f2",
@@ -1488,11 +1471,12 @@
       "publicada": null,
       "fecha_limite": null,
       "primera_vez": "2026-12-24T00:21:04-04:00",
-      "ultima_vez": "2026-12-24T07:08:04-04:00",
+      "ultima_vez": "2026-12-24T07:18:20-04:00",
       "tambien_en": [],
       "estado": "sin_fecha",
       "dias_restantes": null,
-      "nueva": true
+      "nueva": true,
+      "plazo_texto": null
     },
     {
       "id": "ced8f38576b4c537",
@@ -1509,36 +1493,14 @@
       "resumen": "UPSA entrega la Beca Honor a 24 bachilleres destacados de colegios de Santa Cruz octubre 15, 2026 Noticias UPSA Por segundo año consecutivo, la Universidad reconoció la excelencia académica entregando media beca para que los estudiantes puedan cursar la totalidad de la carrera universitaria de su elección en la UPSA. La Universidad Privada de Santa Cruz de la Sierra (UPSA) entregó la Beca Honor 2026 a 24 bachilleres de colegios de Santa Cruz que se destacaron por su desempeño académico, su capacidad y su compromiso con la formación, en una ceremonia que se realizó el 14 de octubre en el Aula Magna de la Universidad, con la participación de autoridades institucionales, directores y representantes de las unidades educativas, familiares y estudiantes reconocidos. El beneficio consiste en una media beca para cursar la carrera universitaria de su elección en la UPSA a partir de 2027. La Beca Honor se entregó por segundo año consecutivo, a partir de una iniciativa del Presidente del Directorio de la UPSA, Federico Stelzer Castedo , orientada a brindar una oportunidad de formación universitaria a jóvenes que han demostrado esfuerzo, capacidad y deseos de superación. Durante su…",
       "publicada": null,
       "fecha_limite": null,
-      "detalle_leido": 2,
+      "detalle_leido": 3,
       "primera_vez": "2026-12-24T00:21:04-04:00",
-      "ultima_vez": "2026-12-24T07:08:04-04:00",
+      "ultima_vez": "2026-12-24T07:18:20-04:00",
       "tambien_en": [],
       "estado": "sin_fecha",
       "dias_restantes": null,
-      "nueva": true
-    },
-    {
-      "id": "d8cfd9f49151f287",
-      "titulo": "Sin convocatorias Por el momento no hay ninguna convocatoria disponible Espera a más información. Cuando se publiquen nuevas convocatorias, aparecerán aquí automáticamente.",
-      "universidad": "Universidad Mayor de San Andrés",
-      "sigla": "UMSA",
-      "departamento": "La Paz",
-      "tipo_universidad": "publica",
-      "categoria": "otras",
-      "origen": "web",
-      "fuente": "convocatorias.umsa.bo",
-      "url": "https://convocatorias.umsa.bo/$article_url",
-      "imagen": null,
-      "resumen": null,
-      "publicada": null,
-      "fecha_limite": null,
-      "detalle_leido": 2,
-      "primera_vez": "2026-12-24T00:21:04-04:00",
-      "ultima_vez": "2026-12-24T07:08:04-04:00",
-      "tambien_en": [],
-      "estado": "sin_fecha",
-      "dias_restantes": null,
-      "nueva": true
+      "nueva": true,
+      "plazo_texto": null
     },
     {
       "id": "da2888e4be30b035",
@@ -1578,13 +1540,14 @@
       "resumen": "¿Eres bachiller de la gestión 2026? Obtén tu diploma digital ingresando al siguiente enlace: MINISTERIO DE EDUCACIÓN https://diplomas.portal.minedu.gob.bo/ Puedes acceder con tu Ciudadanía Digital o ingresando estos datos: + Cédula de identidad + Código RUDE + Fecha de nacimiento ¡Obtener tu diploma nunca fue tan fácil, rápido y seguro! En cunetaiento delo estatico e liso 1 dela Coraptucitn Funica del Est to Tapntno e S7SR 0 cxalce elpornt 9 Diplama de Bai” A:",
       "publicada": null,
       "fecha_limite": null,
-      "detalle_leido": 2,
+      "detalle_leido": 3,
       "primera_vez": "2026-12-24T00:21:04-04:00",
-      "ultima_vez": "2026-12-24T07:08:04-04:00",
+      "ultima_vez": "2026-12-24T07:18:20-04:00",
       "tambien_en": [],
       "estado": "sin_fecha",
       "dias_restantes": null,
-      "nueva": true
+      "nueva": true,
+      "plazo_texto": null
     },
     {
       "id": "e4333fbfb65b4927",
@@ -1602,11 +1565,12 @@
       "publicada": null,
       "fecha_limite": null,
       "primera_vez": "2026-12-24T00:21:04-04:00",
-      "ultima_vez": "2026-12-24T07:08:04-04:00",
+      "ultima_vez": "2026-12-24T07:18:20-04:00",
       "tambien_en": [],
       "estado": "sin_fecha",
       "dias_restantes": null,
-      "nueva": true
+      "nueva": true,
+      "plazo_texto": null
     },
     {
       "id": "e4a9117f6c0e15f7",
@@ -1647,11 +1611,12 @@
       "publicada": null,
       "fecha_limite": null,
       "primera_vez": "2026-12-24T00:21:04-04:00",
-      "ultima_vez": "2026-12-24T07:08:04-04:00",
+      "ultima_vez": "2026-12-24T07:18:20-04:00",
       "tambien_en": [],
       "estado": "sin_fecha",
       "dias_restantes": null,
-      "nueva": true
+      "nueva": true,
+      "plazo_texto": null
     },
     {
       "id": "f645e02fc95d408d",
@@ -1669,12 +1634,13 @@
       "publicada": null,
       "fecha_limite": null,
       "primera_vez": "2026-12-24T00:21:04-04:00",
-      "ultima_vez": "2026-12-24T07:08:04-04:00",
+      "ultima_vez": "2026-12-24T07:18:20-04:00",
       "tambien_en": [],
       "estado": "sin_fecha",
       "dias_restantes": null,
       "nueva": true,
-      "detalle_leido": 2
+      "detalle_leido": 3,
+      "plazo_texto": null
     },
     {
       "id": "f947f6588c94ec2a",
@@ -1691,9 +1657,58 @@
       "resumen": "¿Eres bachiller de la gestión 2026? Obtén tu diploma digital ingresando al siguiente enlace: MINISTERIO DE EDUCACIÓN https://diplomas.portal.minedu.gob.bo/ Puedes acceder con tu Ciudadanía Digital o ingresando estos datos: + Cédula de identidad + Código RUDE + Fecha de nacimiento ¡Obtener tu diploma nunca fue tan fácil, rápido y seguro! En cunetaiento delo estatico e liso 1 dela Coraptucitn Funica del Est to Tapntno e S7SR 0 cxalce elpornt 9 Diplama de Bai” A:",
       "publicada": null,
       "fecha_limite": null,
-      "detalle_leido": 2,
+      "detalle_leido": 3,
       "primera_vez": "2026-12-24T00:21:04-04:00",
-      "ultima_vez": "2026-12-24T07:08:04-04:00",
+      "ultima_vez": "2026-12-24T07:18:20-04:00",
+      "tambien_en": [],
+      "estado": "sin_fecha",
+      "dias_restantes": null,
+      "nueva": true,
+      "plazo_texto": null
+    },
+    {
+      "id": "90e5d41c2a0c4c73",
+      "titulo": "Consultar la Convocatoria de Inicio de Trámite",
+      "universidad": "Universidad Mayor de San Simón",
+      "sigla": "UMSS",
+      "departamento": "Cochabamba",
+      "tipo_universidad": "publica",
+      "categoria": "admision",
+      "origen": "web",
+      "fuente": "www.umss.edu.bo",
+      "url": "https://disu.umss.edu.bo/",
+      "imagen": null,
+      "resumen": "Descargar PDF DISU - UMSS Descargar PDF DISU - UMSS Accesos Directos Feria Profesiográfica Admisión Directa Bachilleres de Excelencia 2027 Feria Profesiográfica Admisión Directa Mejores Bachilleres 2027 UMSS Digital Ballet Folklórico UMSS Digital Ballet Folklórico  Teléfono (591) 4 4251878  Correo disu@umss.edu.bo  Dirección Av. Oquendo prolongación C. Jordán Edif. Multiacadémico planta baja (lado este)",
+      "publicada": null,
+      "fecha_limite": null,
+      "plazo_texto": null,
+      "detalle_leido": 3,
+      "primera_vez": "2026-12-24T07:18:20-04:00",
+      "ultima_vez": "2026-12-24T07:18:20-04:00",
+      "tambien_en": [],
+      "estado": "sin_fecha",
+      "dias_restantes": null,
+      "nueva": true
+    },
+    {
+      "id": "d3e3a07f1e8cf521",
+      "titulo": "Convocatoria Abierta 2026 – Becas Google Career Launchpad",
+      "universidad": "Universidad Mayor de San Simón",
+      "sigla": "UMSS",
+      "departamento": "Cochabamba",
+      "tipo_universidad": "publica",
+      "categoria": "becas",
+      "origen": "web",
+      "fuente": "www.umss.edu.bo",
+      "url": "https://www.umss.edu.bo/convocatoria-abierta-2026-becas-google-career-launchpad/",
+      "imagen": null,
+      "resumen": "",
+      "publicada": null,
+      "fecha_limite": null,
+      "plazo_texto": null,
+      "detalle_leido": 3,
+      "primera_vez": "2026-12-24T07:18:20-04:00",
+      "ultima_vez": "2026-12-24T07:18:20-04:00",
       "tambien_en": [],
       "estado": "sin_fecha",
       "dias_restantes": null,
@@ -1710,16 +1725,17 @@
       "origen": "facebook",
       "fuente": "https://www.facebook.com/UMSAinformacion",
       "url": "https://www.facebook.com/UMSAinformacion",
-      "imagen": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/930503545_1204338191983365_4839847347271742429_n.jpg?stp=dst-jpg_p394x394_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=GoOzD8lBnBkQ7kNvwG6DdfH&_nc_oc=AdqikAJrfYYu2IrsPgW0Cym4ufh8XRKHdxdmn0arHCN9nWVXntlGOzRTBIO6mEWBaIw&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=ADwHzz8EAAAA&_nc_gid=GjhK6BnvVk27FrP_q57Uyg&oh=00_AQUdvOvONivj9MS-ea02Hr7puSSGHmAbg-joGsbbtelXXQ&oe=6B32D6D3",
+      "imagen": "https://scontent-sea5-2.xx.fbcdn.net/v/t39.30808-6/930503545_1204338191983365_4839847347271742429_n.jpg?stp=dst-jpg_p394x394_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=GoOzD8lBnBkQ7kNvwFJrKt-&_nc_oc=AdqVsCHat5CUaNTDEqmJDJziaAkxgNydKy3o1oTxlNMu7I64wPbD0plBn8cr7e53Wwk&_nc_zt=23&_nc_ht=scontent-sea5-2.xx&edm=ADwHzz8EAAAA&_nc_gid=4a9jx4zzrnX3poIbx6JiCg&oh=00_AQWU4P86E--N4CSEkQreOGuvQrPgirPiAzadOBUiXkLXog&oe=6B32D6D3",
       "resumen": "Gobierno Autónomo Municipal de Palca 📢 La UMSA llega a 1ra. Sección de la provincia Murillo: educación superior para el municipio de Palca 🎓 La Universidad Mayor de San Andrés firmó un convenio con el Gobierno Autónomo Municipal de Palca para llevar la educación superior al municipio de Palca y fortalecer el desarrollo local. 🌾 🔹 Se iniciará con la carrera de Ingeniería Agronómica y programas de formación de \"obrero experto\", con la posibilidad de abrir más carreras según la demanda. 🔹 El Instituto Tecnológico Integral Productivo de Palca servirá como base logística: cuenta con 17 aulas y un total de 49 ambientes. 🔹 Se prevé arrancar el curso prefacultativo en febrero y consolidar la carrera en el segundo semestre. La rectora Dra. María Eugenia García Moreno destacó que llevar la educación al municipio de Palca, permite unir los saberes locales y ancestrales con el conocimiento académico: \"Un pueblo mejora y crece cuando se apuesta a la educación, a la ciencia, a la tecnología y a la innovación\". El alcalde H. David Luna Mamani subrayó que esta inversión busca que los hijos y nietos de los comunarios se formen profesionalmente sin necesidad de migrar a la ciudad. Las…",
       "publicada": "2026-12-23",
       "fecha_limite": null,
       "primera_vez": "2026-12-24T00:21:04-04:00",
-      "ultima_vez": "2026-12-24T07:08:04-04:00",
+      "ultima_vez": "2026-12-24T07:18:20-04:00",
       "tambien_en": [],
       "estado": "sin_fecha",
       "dias_restantes": null,
-      "nueva": true
+      "nueva": true,
+      "plazo_texto": null
     },
     {
       "id": "fc5e8453b0b37b15",
@@ -1732,16 +1748,17 @@
       "origen": "facebook",
       "fuente": "https://www.facebook.com/FranciscoXavierCh",
       "url": "https://www.facebook.com/FranciscoXavierCh",
-      "imagen": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/964297605_1667718938724266_1880966589423328837_n.jpg?stp=dst-jpg_s261x260_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=s8JT-5b-PeoQ7kNvwHTGZkm&_nc_oc=AdoGswS7gFsVw_I3hhaWuUkV3yiem1AK0ZBvK4U8QQvVd3YlT1WDxwrAuU-LL9K84G4&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=ADwHzz8EAAAA&_nc_gid=JBI-xBLxpZgFC2Bzf9VjHA&oh=00_AQUPJ_UO34uXe0Q2ssfHxPIbb8uDpmC9OqjMWHihdeebmA&oe=6B32DB46",
+      "imagen": "https://scontent-sea5-2.xx.fbcdn.net/v/t39.30808-6/964297605_1667718938724266_1880966589423328837_n.jpg?stp=dst-jpg_s261x260_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=s8JT-5b-PeoQ7kNvwGn08Z8&_nc_oc=Adpbj453OmA0E7BKGpIzlxOG0y_-qoVjceT5K-bZL5krSvpVND5A5k7U-hvSjhTNNd8&_nc_zt=23&_nc_ht=scontent-sea5-2.xx&edm=ADwHzz8EAAAA&_nc_gid=8y7l3FmDjpxUjWx-t-z01w&oh=00_AQW0bv8JfADhuW9bXqSqPnPn-J0Z4RcutUA8QPn-2wiQxg&oe=6B32DB46",
       "resumen": "📢 ¡CONVOCATORIA DOCENTE EXTRAORDINARIO 2027! La Universidad Mayor, Real y Pontificia de San Francisco Xavier de Chuquisaca invita a profesionales de las diferentes áreas del conocimiento a participar en la Primera Convocatoria a Concurso de Méritos para la selección de Personal Docente Extraordinario, en las categorías de Contrato a Plazo Fijo y en Suplencia, correspondiente a la gestión académica 2027. Este proceso tiene como propósito jerarquizar y transparentar la selección de profesionales que formarán parte de nuestra comunidad académica, fortaleciendo la calidad de la enseñanza y el desarrollo de la educación superior. 📄 Convocatoria: U.M.R.P.S.F.X.CH. N.o 01/2027. 🔗 https://usfx.bo/primera-convocatoria-docencia-2027/ Invitamos a los profesionales interesados a revisar la convocatoria y conocer los requisitos, condiciones y procedimientos establecidos para participar en este proceso de selección. ¡En la USFX seguimos fortaleciendo la excelencia académica con profesionales comprometidos con la formación de nuevas generaciones! ¡SOMOS USFX LA PRIMERA! #USFXLaPrimera #ErickMitaRector #FranzVillalpandoVicerrector #USFX #OrgulloUSFX #ExcelenciaAcadémica…",
       "publicada": "2026-12-22",
       "fecha_limite": null,
       "primera_vez": "2026-12-24T00:21:04-04:00",
-      "ultima_vez": "2026-12-24T07:08:04-04:00",
+      "ultima_vez": "2026-12-24T07:18:20-04:00",
       "tambien_en": [],
       "estado": "sin_fecha",
       "dias_restantes": null,
-      "nueva": true
+      "nueva": true,
+      "plazo_texto": null
     },
     {
       "id": "79bea2fb595567f5",
@@ -1754,16 +1771,17 @@
       "origen": "facebook",
       "fuente": "https://www.facebook.com/UPBoficial",
       "url": "https://www.facebook.com/UPBoficial",
-      "imagen": "https://scontent-iad3-1.xx.fbcdn.net/v/t51.82787-15/958137582_18406821559205480_1731016261523346368_n.jpg?stp=dst-jpg_s640x640_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=_Fh0XN4s7BcQ7kNvwGWtjSR&_nc_oc=AdrSANYwLurE_9J5YVI3wpMbJT1-1xgNtIaP5YwHMOdOL2Vglx15U_5j4AWPrRKaBqY&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=ADwHzz8EAAAA&_nc_gid=nF8p3UCZKxuO1AjxPsZcIg&oh=00_AQV2jeSAZPBPPgEgBin9Xox1gg6oUGR61rX7j9z8DeAwpQ&oe=6B32C398",
+      "imagen": "https://scontent-sea5-1.xx.fbcdn.net/v/t51.82787-15/958137582_18406821559205480_1731016261523346368_n.jpg?stp=dst-jpg_s640x640_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=_Fh0XN4s7BcQ7kNvwF878xa&_nc_oc=AdpVoiptCnr7K7ODh3-B3oFEjW-9qkJWzcD3oR7-puKxOoO5b1RsriQ6BHmcIOsSIQw&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&edm=ADwHzz8EAAAA&_nc_gid=9YKXd0GKS3Toc80rPm_sPg&oh=00_AQV6zxDAI1DakwOVWNznGIZO0_B3HK6SgxJG0EL81IuVEA&oe=6B32C398",
       "resumen": "¡Tu esfuerzo puede abrirte grandes oportunidades! Con la Beca Julio León Prado, la UPB ofrece becas completas a estudiantes destacados de colegios fiscales y de convenio de toda Bolivia, con la posibilidad de acceder a una beca complementaria para vivienda y alimentación. Construye tu futuro en la mejor universidad privada de Bolivia. 📍 Cochabamba, La Paz y Santa Cruz. 📲 ¡Postula ahora escaneando el código QR! #UPB #BecaJulioLeónPrado #AquíEstudianLosMejores #BecasUPB JULIO LEÓN JUPB | uote BECA COMPLETA para estudiantes destacados de colegios fiscales y de convenio de toda Bolivia. Con posibilidad de acceder a una beca complementaria para vivienda y alimentación Estudia en la mejor universidad privada de Bolivia Cochabamba : La Paz : Santa Cruz 0 ¡POSTULA AHORA!",
       "publicada": "2026-12-16",
       "fecha_limite": null,
       "primera_vez": "2026-12-24T00:21:04-04:00",
-      "ultima_vez": "2026-12-24T07:08:04-04:00",
+      "ultima_vez": "2026-12-24T07:18:20-04:00",
       "tambien_en": [],
       "estado": "sin_fecha",
       "dias_restantes": null,
-      "nueva": true
+      "nueva": true,
+      "plazo_texto": null
     },
     {
       "id": "cd17722f22b7b805",
@@ -1781,11 +1799,12 @@
       "publicada": "2026-12-15",
       "fecha_limite": null,
       "primera_vez": "2026-12-24T00:21:04-04:00",
-      "ultima_vez": "2026-12-24T07:08:04-04:00",
+      "ultima_vez": "2026-12-24T07:18:20-04:00",
       "tambien_en": [],
       "estado": "sin_fecha",
       "dias_restantes": null,
-      "nueva": true
+      "nueva": true,
+      "plazo_texto": null
     },
     {
       "id": "4801aa8d307b1444",
@@ -1799,16 +1818,17 @@
       "fuente": "www.uto.edu.bo",
       "url": "https://www.uto.edu.bo/wp-content/uploads/2026/12/convocatoria-92.png",
       "imagen": "https://www.uto.edu.bo/wp-content/uploads/2026/12/convocatoria-92.png",
-      "resumen": null,
+      "resumen": "",
       "publicada": "2026-12-10",
       "fecha_limite": null,
-      "detalle_leido": 2,
+      "detalle_leido": 3,
       "primera_vez": "2026-12-24T00:21:04-04:00",
-      "ultima_vez": "2026-12-24T07:08:04-04:00",
+      "ultima_vez": "2026-12-24T07:18:20-04:00",
       "tambien_en": [],
       "estado": "sin_fecha",
       "dias_restantes": null,
-      "nueva": true
+      "nueva": true,
+      "plazo_texto": null
     },
     {
       "id": "52da7f8191d60267",
@@ -1822,39 +1842,17 @@
       "fuente": "www.uto.edu.bo",
       "url": "https://www.uto.edu.bo/wp-content/uploads/2026/12/convocatoria-91.png",
       "imagen": "https://www.uto.edu.bo/wp-content/uploads/2026/12/convocatoria-91.png",
-      "resumen": null,
+      "resumen": "",
       "publicada": "2026-12-10",
       "fecha_limite": null,
-      "detalle_leido": 2,
+      "detalle_leido": 3,
       "primera_vez": "2026-12-24T00:21:04-04:00",
-      "ultima_vez": "2026-12-24T07:08:04-04:00",
+      "ultima_vez": "2026-12-24T07:18:20-04:00",
       "tambien_en": [],
       "estado": "sin_fecha",
       "dias_restantes": null,
-      "nueva": true
-    },
-    {
-      "id": "23fbdac85fa9cff7",
-      "titulo": "Convocatoria de postulación para los profesionales universitarios del Sistema de la Universidad Boliviana, Profesores de Estado,...",
-      "universidad": "Universidad San Francisco Xavier de Chuquisaca",
-      "sigla": "USFX",
-      "departamento": "Chuquisaca",
-      "tipo_universidad": "publica",
-      "categoria": "docentes",
-      "origen": "web",
-      "fuente": "usfx.bo",
-      "url": "https://usfx.bo/wp-content/uploads/2026/12/Convocatoria-Adm1.jpeg",
-      "imagen": "https://usfx.bo/wp-content/uploads/2026/12/Convocatoria-Adm1.jpeg",
-      "resumen": "SIGLOS A ¿Y | $ o My quis o 270€ e acIó Hiversidad Mayor, Real y Pontificia San Francisco Navier de Chuquisaca CONVOCATORIA ADMISIÓN ESPECIAL (PROFESIONALES) GESTION 2027 El Vicerrector de la Universidad, hace conocer la Convocatoria de postulación para los profesionales universitarios del Sistema de la Universidad Boliviana, Profesores de Estado, Graduados de la Academia Nacional de la Policía, Colegio Militar del Ejército, Colegio Militar de Aviación, Escuela Naval Militar, con Título en Provisión Nacional, estableciendo que la asignación de la plaza de Admisión por esta modalidad será otorgada de acuerdo a la disponibilidad del número de plazas aprobadas y en función al mejor promedio (mínimo sobre 51 puntos en la escala de 1 a 100 puntos, correspondiente al promedio general según Plan de Estudios de la Carrera de origen). IL. POSTULACIÓN: Inicio: 07/12/2026 Conclusión: 15/01/2027 II. PUBLICACION DE RESULTADOS: 21/01/2027 TIT. REQUISITOS: a) No tener compromisos económicos ni deudas con la Universidad b) Certificado de Calificaciones original que acredite el promedio mínimo sobre 51 puntos en la escala de 1 a 100 puntos, valorizado en Cajas de la Universidad c) Título en…",
-      "publicada": "2026-12-09",
-      "fecha_limite": null,
-      "detalle_leido": 2,
-      "primera_vez": "2026-12-24T00:21:04-04:00",
-      "ultima_vez": "2026-12-24T07:08:04-04:00",
-      "tambien_en": [],
-      "estado": "sin_fecha",
-      "dias_restantes": null,
-      "nueva": true
+      "nueva": true,
+      "plazo_texto": null
     },
     {
       "id": "35d194270fbec5c2",
@@ -1871,13 +1869,38 @@
       "resumen": "CONVOCATORIA ADMISIÓN MERITO DEPORTIVO 2027 CDiniversidad Mat, Hal y HPontificia de San Prancidco Navier de Chuguisaca SECRETARIA GENERAL DE VICERRECTORADO CONVOCATORIA ADMISION MERITO DEPORTIVO GESTIÓN 2027 El Vicerrector de la Universidad, en el marco de la reglamentación vigente, hace conocer la Convocatoria de admisión especial Mérito Deportivo, gestión 2027, estableciendo que la asignación de la plaza es otorgada en función a la prioridad de los mejores promedios: académico con un promedio mínimo de 60 puntos ponderado sobre 100 y promedio: Mérito Deportivo mínimo de 20 y la disponibilidad de plazas, en ese sentido, el postulante deberá elegir una sola Carrera, I. POSTULACIÓN: Inicio: 07/12/2026 Conclusión: 15/01/2027 bad PUBLICACION DE RESULTADOS: 21/01/2027 IT. REQUISITOS: 1. Promedio académico mínimo de 60 puntos ponderado sobre 100 de los últimos cuatro cursos de secundaria y promedio: Mérito Deportivo mínimo de 20 puntos, para bachilleres del Departamento de Chuquisaca y bachilleres del resto del país. 2. No tener tener compromisos económicos ni deudas con la Universidad en la gestión 2026. IV. PROCEDIMIENTO. Bachilleres del departamento de Chuquisaca y del interior del…",
       "publicada": "2026-12-09",
       "fecha_limite": null,
-      "detalle_leido": 2,
+      "detalle_leido": 3,
       "primera_vez": "2026-12-24T00:21:04-04:00",
-      "ultima_vez": "2026-12-24T07:08:04-04:00",
+      "ultima_vez": "2026-12-24T07:18:20-04:00",
       "tambien_en": [],
       "estado": "sin_fecha",
       "dias_restantes": null,
-      "nueva": true
+      "nueva": true,
+      "plazo_texto": null
+    },
+    {
+      "id": "6869666d496b78a8",
+      "titulo": "Convocatoria Adm2",
+      "universidad": "Universidad San Francisco Xavier de Chuquisaca",
+      "sigla": "USFX",
+      "departamento": "Chuquisaca",
+      "tipo_universidad": "publica",
+      "categoria": "admision",
+      "origen": "web",
+      "fuente": "usfx.bo",
+      "url": "https://usfx.bo/wp-content/uploads/2026/12/Convocatoria-Adm2.jpeg",
+      "imagen": "https://usfx.bo/wp-content/uploads/2026/12/Convocatoria-Adm2.jpeg",
+      "resumen": "Ciiversidad Mayor, Hral y Houtificia de San FPrancidco Havier de Cruguidaca SECRETARIA GENERAL DE VICERRECTORADO d. SERVICIOS ACADÉMICOS, previa verificación y validación de la documentación digitalizada enviada por el postulante, generará un número de carné universitario. e. EL POSTULANTE. ingresa a la aplicación web admision.usfx.bo y visualiza el número de Carné Universitario asignado. f. EL POSTULANTE una vez asignado su número de Carné Universitario, debe ingresar a la aplicación web: universitarios. usfx.bo, buscar en el menú de la izquierda la opción MATRICULARME, generando el importe a cancelar vía QR o Depósito Bancario (BANCO UNIÓN CUENTA No. 1-33340493), a partir del 25 de enero de 2027 hasta el 12 de febrero de 2027. + En caso de realizar el pago vía QR desde el banco de su preferencia, quedará inmediatamente matriculado. + En caso de realizar el pago vía depósito bancario, «Jebe registrar e' número de depósito para luego generar su matrícula. mm] $ Los que ingresen a la Universidad Mayor, Real y Pontificia de San Francisco Xavier de de q Chuquisaca gestión 2027, por esta modalidad de admisión, no podrán realizar Cambio de pad Carrera. S UM; Ds Sucre, diciembre 04 de…",
+      "publicada": "2026-12-09",
+      "fecha_limite": null,
+      "detalle_leido": 3,
+      "primera_vez": "2026-12-24T00:21:04-04:00",
+      "ultima_vez": "2026-12-24T07:18:20-04:00",
+      "tambien_en": [],
+      "estado": "sin_fecha",
+      "dias_restantes": null,
+      "nueva": true,
+      "plazo_texto": null
     },
     {
       "id": "7058b3705041148b",
@@ -1894,13 +1917,14 @@
       "resumen": "Dhuwversidad Mayor, Real y Pontificia de SECRETARIA GENERAL DE VICERRECTORADO 2) Procedimiento para bachilleres del interior del país: a. Ingresar a la aplicación web admision.usfx.bo y llenar el Formulario de Preinscripción: . Datos Personales . Identificación del Establecimiento Educativo. . Elegir la Carrera a la cual postula. b. Imprimir el Formulario de Preinscripción generado, c. Realizar el pago a través de QR los valores correspondientes para la Admisión Especial para Mejores Bachilleres. d. Subir en formato digital la cédula de identidad. e. Digitalizar la libreta de notas de los cuatro últimos cursos (ininterrumpidos) del ciclo secundario correspondientes a colegios del interior del país. f. Digitalizar Certificación oficial de la Dirección de Colegio, de promedio general ponderado sobre 100 puntos de los cuatro últimos cursos (ininterrumpidos), legalizada por la Dirección Distrital y Departamental de Educación. Nota 1. Determinar que el bachiller gestión 2026 de colegios del interior del país admitido, debe presentar para su inscripción en la Universidad en la gestión académica 2027 - 1/2027, los Certificados originales con notas de los cuatro últimos cursos…",
       "publicada": "2026-12-09",
       "fecha_limite": null,
-      "detalle_leido": 2,
+      "detalle_leido": 3,
       "primera_vez": "2026-12-24T00:21:04-04:00",
-      "ultima_vez": "2026-12-24T07:08:04-04:00",
+      "ultima_vez": "2026-12-24T07:18:20-04:00",
       "tambien_en": [],
       "estado": "sin_fecha",
       "dias_restantes": null,
-      "nueva": true
+      "nueva": true,
+      "plazo_texto": null
     },
     {
       "id": "94ccb97fb79c82af",
@@ -1917,13 +1941,14 @@
       "resumen": "Facultad de Ingeniería de la UCB La Paz impulsa dos proyectos de investigación seleccionados en la convocatoria FRICA 2026 Dic 9, 2026 Dos proyectos de investigación de la Facultad de Ingeniería de la Universidad Católica Boliviana “San Pablo” (U.C.B.), Sede La Paz, fueron seleccionados en el marco de la 9.a Convocatoria de Fondos FRICA 2026 , impulsada por el Instituto de Investigación Aplicada (IIA) . Ambas propuestas fueron desarrolladas en colaboración con la carrera de Ingeniería Química y otras áreas de la Facultad, promoviendo el trabajo multidisciplinario y la generación de conocimiento en diferentes campos de la ingeniería. Los proyectos seleccionados son: Desarrollo y validación de modelos estocásticos y de inteligencia artificial para el análisis de datos en aplicaciones multidisciplinarias de ingeniería. Responsable: Ph.D. Ing. Marcelo Molina Silva. Desarrollo de un sistema automatizado para el monitoreo continuo de la respuesta bacteriana frente a compuestos con potencial antimicrobiano. Responsable: M.Sc. Ing. Lenny Alejandra Cabrera Aguilar. Estos resultados reconocen el trabajo de los investigadores y el esfuerzo conjunto de docentes, investigadores y estudiantes…",
       "publicada": "2026-12-09",
       "fecha_limite": null,
-      "detalle_leido": 2,
+      "detalle_leido": 3,
       "primera_vez": "2026-12-24T00:21:04-04:00",
-      "ultima_vez": "2026-12-24T07:08:04-04:00",
+      "ultima_vez": "2026-12-24T07:18:20-04:00",
       "tambien_en": [],
       "estado": "sin_fecha",
       "dias_restantes": null,
-      "nueva": true
+      "nueva": true,
+      "plazo_texto": null
     },
     {
       "id": "99fcf4a70aaec97d",
@@ -1940,13 +1965,14 @@
       "resumen": "Convocatoria Admisión Especial (profesionales) Gestión 2027 SIGLOS A ¿Y | $ o My quis o 270€ e acIó Hiversidad Mayor, Real y Pontificia San Francisco Navier de Chuquisaca CONVOCATORIA ADMISIÓN ESPECIAL (PROFESIONALES) GESTION 2027 El Vicerrector de la Universidad, hace conocer la Convocatoria de postulación para los profesionales universitarios del Sistema de la Universidad Boliviana, Profesores de Estado, Graduados de la Academia Nacional de la Policía, Colegio Militar del Ejército, Colegio Militar de Aviación, Escuela Naval Militar, con Título en Provisión Nacional, estableciendo que la asignación de la plaza de Admisión por esta modalidad será otorgada de acuerdo a la disponibilidad del número de plazas aprobadas y en función al mejor promedio (mínimo sobre 51 puntos en la escala de 1 a 100 puntos, correspondiente al promedio general según Plan de Estudios de la Carrera de origen). IL. POSTULACIÓN: Inicio: 07/12/2026 Conclusión: 15/01/2027 II. PUBLICACION DE RESULTADOS: 21/01/2027 TIT. REQUISITOS: a) No tener compromisos económicos ni deudas con la Universidad b) Certificado de Calificaciones original que acredite el promedio mínimo sobre 51 puntos en la escala de 1 a 100…",
       "publicada": "2026-12-09",
       "fecha_limite": null,
-      "detalle_leido": 2,
+      "detalle_leido": 3,
       "primera_vez": "2026-12-24T00:21:04-04:00",
-      "ultima_vez": "2026-12-24T07:08:04-04:00",
+      "ultima_vez": "2026-12-24T07:18:20-04:00",
       "tambien_en": [],
       "estado": "sin_fecha",
       "dias_restantes": null,
-      "nueva": true
+      "nueva": true,
+      "plazo_texto": null
     },
     {
       "id": "e5f9ffe7b4dc23a9",
@@ -1960,16 +1986,17 @@
       "fuente": "www.uto.edu.bo",
       "url": "https://www.uto.edu.bo/wp-content/uploads/2026/12/convocatoria-90.png",
       "imagen": "https://www.uto.edu.bo/wp-content/uploads/2026/12/convocatoria-90.png",
-      "resumen": null,
+      "resumen": "",
       "publicada": "2026-12-09",
       "fecha_limite": null,
-      "detalle_leido": 2,
+      "detalle_leido": 3,
       "primera_vez": "2026-12-24T00:21:04-04:00",
-      "ultima_vez": "2026-12-24T07:08:04-04:00",
+      "ultima_vez": "2026-12-24T07:18:20-04:00",
       "tambien_en": [],
       "estado": "sin_fecha",
       "dias_restantes": null,
-      "nueva": true
+      "nueva": true,
+      "plazo_texto": null
     },
     {
       "id": "495e126da47e4791",
@@ -1987,11 +2014,12 @@
       "publicada": "2026-12-09",
       "fecha_limite": null,
       "primera_vez": "2026-12-24T00:21:04-04:00",
-      "ultima_vez": "2026-12-24T07:08:04-04:00",
+      "ultima_vez": "2026-12-24T07:18:20-04:00",
       "tambien_en": [],
       "estado": "sin_fecha",
       "dias_restantes": null,
-      "nueva": true
+      "nueva": true,
+      "plazo_texto": null
     },
     {
       "id": "320f3c32bc65e81f",
@@ -2008,13 +2036,14 @@
       "resumen": "La experiencia permite comparar conocimientos, conocer otras metodologías y comprender el ejercicio profesional en otros países. Acceder a una experiencia de educación internacional no depende solamente de tener recursos para viajar. Los universitarios bolivianos necesitan conocer las convocatorias, cumplir los requisitos académicos y elegir una institución compatible con su carrera. Informarse a tiempo facilita la postulación y el acceso a oportunidades que fortalecen la formación profesional y amplían las posibilidades laborales. «La internacionalización ayuda a entender cómo funcionan otros contextos, cómo se mueven otras formas de educación, cómo operan otras economías, y otras formas sociales y culturales», explica Alejandra Guzmán, asesora de Movilidad Estudiantil de la Universidad Privada Franz Tamayo (Unifranz) en Cochabamba. Un intercambio académico permite contrastar conocimientos, conocer otras metodologías y comprender cómo se estudia y ejerce una profesión en distintos países. Para acceder a estas experiencias, el primer paso es identificar las oportunidades disponibles y conocer las condiciones de cada programa. Los estudiantes identifican destinos y oportunidades…",
       "publicada": "2026-12-08",
       "fecha_limite": null,
-      "detalle_leido": 2,
+      "detalle_leido": 3,
       "primera_vez": "2026-12-24T00:21:04-04:00",
-      "ultima_vez": "2026-12-24T07:08:04-04:00",
+      "ultima_vez": "2026-12-24T07:18:20-04:00",
       "tambien_en": [],
       "estado": "sin_fecha",
       "dias_restantes": null,
-      "nueva": true
+      "nueva": true,
+      "plazo_texto": null
     },
     {
       "id": "04a57406011adfe7",
@@ -2032,11 +2061,12 @@
       "publicada": "2026-12-03",
       "fecha_limite": null,
       "primera_vez": "2026-12-24T00:21:04-04:00",
-      "ultima_vez": "2026-12-24T07:08:04-04:00",
+      "ultima_vez": "2026-12-24T07:18:20-04:00",
       "tambien_en": [],
       "estado": "sin_fecha",
       "dias_restantes": null,
-      "nueva": true
+      "nueva": true,
+      "plazo_texto": null
     },
     {
       "id": "26d879d984896dd6",
@@ -2053,13 +2083,14 @@
       "resumen": "CONVOCATORIA RRHH No 001/2026, POSESIÓN DE LAS NUEVAS AUTORIDADES ELECTAS UMRPSFXCH PARA LA GESTIÓN 2026-2030, 03/12/2026. por pub_usr_rectorado | Dic 2, 2026 | Comunicados e ¡de Blnivortidad Bego Hraty Fonejteia do AL AE Dirección de Recursos Hiúmanos O TIA Se Merz Do CONVOCATORIA El Rector y Presidente del Comité Electoral de la Universidad San Francisco Xavier Ing. Walter Arizaga Cervantes y el Vicerrector en ejercicio Dr. Jhonny Mezza Barahona, a través de la Dirección de Recursos Humanos, convocan al solemne acto de POSESION DE LAS AUTORIDADES UNIVERSITARIAS ELECTAS Gestión 2026 - 2030, Rector, Vicerrector, Decanas (0s) y Directoras (es) de las Unidades Académicas de nuestra Universidad, acto que se desarrollará el día jueves 03 de diciembre de 2026 a Hrs. 18:00 en el Teatro “Gran Mariscal”. Asimismo, invitan a Decanos, Directores de Carrera y Coordinadores cuyos mandatos concluyen; Directores de las Unidades Administrativas, Jefes de Departamento, de División, de Sección, Directiva de la Federación Universitaria de Docentes, Directiva de la Federación Universitaria Local, Directiva del Sindicato de Trabajadores de la Universidad, Directiva de la Asociación de Profesionales…",
       "publicada": "2026-12-02",
       "fecha_limite": null,
-      "detalle_leido": 2,
+      "detalle_leido": 3,
       "primera_vez": "2026-12-24T00:21:04-04:00",
-      "ultima_vez": "2026-12-24T07:08:04-04:00",
+      "ultima_vez": "2026-12-24T07:18:20-04:00",
       "tambien_en": [],
       "estado": "sin_fecha",
       "dias_restantes": null,
-      "nueva": true
+      "nueva": true,
+      "plazo_texto": null
     },
     {
       "id": "46c0d60e6b713ed1",
@@ -2076,13 +2107,14 @@
       "resumen": "Para nosotros la Patria es América Año XXXVII - Número 4113 Lima, 06 de noviembre de 2020 SUMARIO UNIVERSIDAD ANDINA SIMÓN BOLÍVAR Pág. RESOLUCIÓN CSP-I-01-20 Aprobar las reformas al estatuto de la Universidad Andina Simón Bolívar ........................................................2 UNIVERSIDAD ANDINA SIMON BOLIVAR EL CONSEJO SUPERIOR PROVISIONAL DE LA UNIVERSIDAD ANDINA SIMÓN BOLÍVAR Resolución CSP-I-01-20 Considerando Que el Consejo Andino de Ministros de Relaciones Exteriores, mediante la Decisión 791 ''Grupo de Trabajo de la Reingenieria del Sistema Andino de Integración\" de 15 de junio de 2013 y la Decisión 792 \"Implementación de la Reingeniería del Sistema Andino de Integración\" de 13 de septiembre de 2013, resolvió establecer y constituir, en el marco de la Secretaría General de la CAN, un Grupo de Trabajo sobre la Universidad Andina Simón Bolívar, que realizó reuniones destinadas a fortalecer el desarrollo de la universidad como institución de integración. Que el Grupo de Trabajo, de manera consensuada, presentó un informe al Consejo Andino de Ministros de Relaciones Exteriores sugiriendo que, en vista que era necesario que se reforme el Estatuto de la Universidad…",
       "publicada": "2026-12-01",
       "fecha_limite": null,
-      "detalle_leido": 2,
+      "detalle_leido": 3,
       "primera_vez": "2026-12-24T00:21:04-04:00",
-      "ultima_vez": "2026-12-24T07:08:04-04:00",
+      "ultima_vez": "2026-12-24T07:18:20-04:00",
       "tambien_en": [],
       "estado": "sin_fecha",
       "dias_restantes": null,
-      "nueva": true
+      "nueva": true,
+      "plazo_texto": null
     },
     {
       "id": "bb712ed9eb5837a2",
@@ -2122,13 +2154,14 @@
       "resumen": "ORDEN DE SERVICIO RR.HH. N° 093/2026 DESIGNACIÓN PERSONAL ADMINISTRATIVO APOYO PREUNIVERSITARIO – EXAMEN DIRECTO DE ADMISIÓN por pub_usr_rectorado | Dic 15, 2026 | Comunicados Plrivertidad Bejon Pray Fónjleta do ODirección de Oecursos HUMANOS ORDEN DE SERVICIO RR.HH. N* 093/2026 El Rector y Vicerrector de la Universidad, a través de la Dirección de Recursos Humanos dispone que, en cumplimiento al calendario académico para la gestión 2027 y la proximidad de los exámenes de admisión a la Universidad (Modalidad curso Preuniversitario - Examen de Admisión Directo), las autoridades de las Unidades Facultativas involucradas Decanos y Directores de Carrera, deben tomar las previsiones necesarias para la designación del personal administrativo que apoyará en dicho proceso de acuerdo a detalle adjunto: CURSO PREUNIVERSITARIO - — Primer examen - viernes 18 de diciembre de 2026. - Segundo examen - jueves 21 de enero de 2027. EXAMEN DIRECTO DE ADMISIÓN - Primera vuelta — vienes 29 de enero de 2027. - — Segunda vuelta - jueves 04 de febrero de 2027. Las actividades darán inicio a las 06.30 en el recinto central (Facultad Técnica) y a las 08:00 en los edificios de las Unidades Facultativas…",
       "publicada": "2026-12-01",
       "fecha_limite": null,
-      "detalle_leido": 2,
+      "detalle_leido": 3,
       "primera_vez": "2026-12-24T00:21:04-04:00",
-      "ultima_vez": "2026-12-24T07:08:04-04:00",
+      "ultima_vez": "2026-12-24T07:18:20-04:00",
       "tambien_en": [],
       "estado": "sin_fecha",
       "dias_restantes": null,
-      "nueva": true
+      "nueva": true,
+      "plazo_texto": null
     },
     {
       "id": "1738168597fb6292",
@@ -2142,16 +2175,17 @@
       "fuente": "www.uto.edu.bo",
       "url": "https://www.uto.edu.bo/wp-content/uploads/2026/11/convocatoria-80.png",
       "imagen": "https://www.uto.edu.bo/wp-content/uploads/2026/11/convocatoria-80.png",
-      "resumen": null,
+      "resumen": "",
       "publicada": "2026-11-27",
       "fecha_limite": null,
-      "detalle_leido": 2,
+      "detalle_leido": 3,
       "primera_vez": "2026-12-24T00:21:04-04:00",
-      "ultima_vez": "2026-12-24T07:08:04-04:00",
+      "ultima_vez": "2026-12-24T07:18:20-04:00",
       "tambien_en": [],
       "estado": "sin_fecha",
       "dias_restantes": null,
-      "nueva": true
+      "nueva": true,
+      "plazo_texto": null
     },
     {
       "id": "2693549be22ca3e9",
@@ -2165,16 +2199,17 @@
       "fuente": "www.uto.edu.bo",
       "url": "https://www.uto.edu.bo/wp-content/uploads/2026/11/convocatoria-76.png",
       "imagen": "https://www.uto.edu.bo/wp-content/uploads/2026/11/convocatoria-76.png",
-      "resumen": null,
+      "resumen": "",
       "publicada": "2026-11-27",
       "fecha_limite": null,
-      "detalle_leido": 2,
+      "detalle_leido": 3,
       "primera_vez": "2026-12-24T00:21:04-04:00",
-      "ultima_vez": "2026-12-24T07:08:04-04:00",
+      "ultima_vez": "2026-12-24T07:18:20-04:00",
       "tambien_en": [],
       "estado": "sin_fecha",
       "dias_restantes": null,
-      "nueva": true
+      "nueva": true,
+      "plazo_texto": null
     },
     {
       "id": "3063859ef7d4fe16",
@@ -2188,16 +2223,17 @@
       "fuente": "www.uto.edu.bo",
       "url": "https://www.uto.edu.bo/wp-content/uploads/2026/11/convocatoria-70.png",
       "imagen": "https://www.uto.edu.bo/wp-content/uploads/2026/11/convocatoria-70.png",
-      "resumen": null,
+      "resumen": "",
       "publicada": "2026-11-27",
       "fecha_limite": null,
-      "detalle_leido": 2,
+      "detalle_leido": 3,
       "primera_vez": "2026-12-24T00:21:04-04:00",
-      "ultima_vez": "2026-12-24T07:08:04-04:00",
+      "ultima_vez": "2026-12-24T07:18:20-04:00",
       "tambien_en": [],
       "estado": "sin_fecha",
       "dias_restantes": null,
-      "nueva": true
+      "nueva": true,
+      "plazo_texto": null
     },
     {
       "id": "424b21504df8bfa0",
@@ -2211,16 +2247,17 @@
       "fuente": "www.uto.edu.bo",
       "url": "https://www.uto.edu.bo/wp-content/uploads/2026/11/convocatoria-64.png",
       "imagen": "https://www.uto.edu.bo/wp-content/uploads/2026/11/convocatoria-64.png",
-      "resumen": null,
+      "resumen": "",
       "publicada": "2026-11-27",
       "fecha_limite": null,
       "primera_vez": "2026-12-24T00:21:04-04:00",
-      "ultima_vez": "2026-12-24T07:08:04-04:00",
+      "ultima_vez": "2026-12-24T07:18:20-04:00",
       "tambien_en": [],
       "estado": "sin_fecha",
       "dias_restantes": null,
       "nueva": true,
-      "detalle_leido": 2
+      "detalle_leido": 3,
+      "plazo_texto": null
     },
     {
       "id": "42f78dff9fdfb73b",
@@ -2234,16 +2271,17 @@
       "fuente": "www.uto.edu.bo",
       "url": "https://www.uto.edu.bo/wp-content/uploads/2026/11/convocatoria-65.png",
       "imagen": "https://www.uto.edu.bo/wp-content/uploads/2026/11/convocatoria-65.png",
-      "resumen": null,
+      "resumen": "",
       "publicada": "2026-11-27",
       "fecha_limite": null,
       "primera_vez": "2026-12-24T00:21:04-04:00",
-      "ultima_vez": "2026-12-24T07:08:04-04:00",
+      "ultima_vez": "2026-12-24T07:18:20-04:00",
       "tambien_en": [],
       "estado": "sin_fecha",
       "dias_restantes": null,
       "nueva": true,
-      "detalle_leido": 2
+      "detalle_leido": 3,
+      "plazo_texto": null
     },
     {
       "id": "460397b3ae826731",
@@ -2257,16 +2295,17 @@
       "fuente": "www.uto.edu.bo",
       "url": "https://www.uto.edu.bo/wp-content/uploads/2026/11/convocatoria-74.png",
       "imagen": "https://www.uto.edu.bo/wp-content/uploads/2026/11/convocatoria-74.png",
-      "resumen": null,
+      "resumen": "",
       "publicada": "2026-11-27",
       "fecha_limite": null,
-      "detalle_leido": 2,
+      "detalle_leido": 3,
       "primera_vez": "2026-12-24T00:21:04-04:00",
-      "ultima_vez": "2026-12-24T07:08:04-04:00",
+      "ultima_vez": "2026-12-24T07:18:20-04:00",
       "tambien_en": [],
       "estado": "sin_fecha",
       "dias_restantes": null,
-      "nueva": true
+      "nueva": true,
+      "plazo_texto": null
     },
     {
       "id": "4aa026a6d517901c",
@@ -2280,16 +2319,17 @@
       "fuente": "www.uto.edu.bo",
       "url": "https://www.uto.edu.bo/wp-content/uploads/2026/11/convocatoria-77.png",
       "imagen": "https://www.uto.edu.bo/wp-content/uploads/2026/11/convocatoria-77.png",
-      "resumen": null,
+      "resumen": "",
       "publicada": "2026-11-27",
       "fecha_limite": null,
-      "detalle_leido": 2,
+      "detalle_leido": 3,
       "primera_vez": "2026-12-24T00:21:04-04:00",
-      "ultima_vez": "2026-12-24T07:08:04-04:00",
+      "ultima_vez": "2026-12-24T07:18:20-04:00",
       "tambien_en": [],
       "estado": "sin_fecha",
       "dias_restantes": null,
-      "nueva": true
+      "nueva": true,
+      "plazo_texto": null
     },
     {
       "id": "57989ddf978fabbd",
@@ -2303,16 +2343,17 @@
       "fuente": "www.uto.edu.bo",
       "url": "https://www.uto.edu.bo/wp-content/uploads/2026/11/convocatoria-69.png",
       "imagen": "https://www.uto.edu.bo/wp-content/uploads/2026/11/convocatoria-69.png",
-      "resumen": null,
+      "resumen": "",
       "publicada": "2026-11-27",
       "fecha_limite": null,
       "primera_vez": "2026-12-24T00:21:04-04:00",
-      "ultima_vez": "2026-12-24T07:08:04-04:00",
+      "ultima_vez": "2026-12-24T07:18:20-04:00",
       "tambien_en": [],
       "estado": "sin_fecha",
       "dias_restantes": null,
       "nueva": true,
-      "detalle_leido": 2
+      "detalle_leido": 3,
+      "plazo_texto": null
     },
     {
       "id": "6139ca20dda8f683",
@@ -2326,16 +2367,17 @@
       "fuente": "www.uto.edu.bo",
       "url": "https://www.uto.edu.bo/wp-content/uploads/2026/11/convocatoria-67.png",
       "imagen": "https://www.uto.edu.bo/wp-content/uploads/2026/11/convocatoria-67.png",
-      "resumen": null,
+      "resumen": "",
       "publicada": "2026-11-27",
       "fecha_limite": null,
       "primera_vez": "2026-12-24T00:21:04-04:00",
-      "ultima_vez": "2026-12-24T07:08:04-04:00",
+      "ultima_vez": "2026-12-24T07:18:20-04:00",
       "tambien_en": [],
       "estado": "sin_fecha",
       "dias_restantes": null,
       "nueva": true,
-      "detalle_leido": 2
+      "detalle_leido": 3,
+      "plazo_texto": null
     },
     {
       "id": "7a84a17c6d0e628d",
@@ -2349,16 +2391,17 @@
       "fuente": "www.uto.edu.bo",
       "url": "https://www.uto.edu.bo/wp-content/uploads/2026/11/convocatoria-75.png",
       "imagen": "https://www.uto.edu.bo/wp-content/uploads/2026/11/convocatoria-75.png",
-      "resumen": null,
+      "resumen": "",
       "publicada": "2026-11-27",
       "fecha_limite": null,
-      "detalle_leido": 2,
+      "detalle_leido": 3,
       "primera_vez": "2026-12-24T00:21:04-04:00",
-      "ultima_vez": "2026-12-24T07:08:04-04:00",
+      "ultima_vez": "2026-12-24T07:18:20-04:00",
       "tambien_en": [],
       "estado": "sin_fecha",
       "dias_restantes": null,
-      "nueva": true
+      "nueva": true,
+      "plazo_texto": null
     },
     {
       "id": "7c167fba897be677",
@@ -2372,16 +2415,17 @@
       "fuente": "www.uto.edu.bo",
       "url": "https://www.uto.edu.bo/wp-content/uploads/2026/11/convocatoria-78.png",
       "imagen": "https://www.uto.edu.bo/wp-content/uploads/2026/11/convocatoria-78.png",
-      "resumen": null,
+      "resumen": "",
       "publicada": "2026-11-27",
       "fecha_limite": null,
-      "detalle_leido": 2,
+      "detalle_leido": 3,
       "primera_vez": "2026-12-24T00:21:04-04:00",
-      "ultima_vez": "2026-12-24T07:08:04-04:00",
+      "ultima_vez": "2026-12-24T07:18:20-04:00",
       "tambien_en": [],
       "estado": "sin_fecha",
       "dias_restantes": null,
-      "nueva": true
+      "nueva": true,
+      "plazo_texto": null
     },
     {
       "id": "8a677cb5de4981c8",
@@ -2395,16 +2439,17 @@
       "fuente": "www.uto.edu.bo",
       "url": "https://www.uto.edu.bo/wp-content/uploads/2026/11/convocatoria-66.png",
       "imagen": "https://www.uto.edu.bo/wp-content/uploads/2026/11/convocatoria-66.png",
-      "resumen": null,
+      "resumen": "",
       "publicada": "2026-11-27",
       "fecha_limite": null,
       "primera_vez": "2026-12-24T00:21:04-04:00",
-      "ultima_vez": "2026-12-24T07:08:04-04:00",
+      "ultima_vez": "2026-12-24T07:18:20-04:00",
       "tambien_en": [],
       "estado": "sin_fecha",
       "dias_restantes": null,
       "nueva": true,
-      "detalle_leido": 2
+      "detalle_leido": 3,
+      "plazo_texto": null
     },
     {
       "id": "8e74532598cef0b0",
@@ -2418,16 +2463,17 @@
       "fuente": "www.uto.edu.bo",
       "url": "https://www.uto.edu.bo/wp-content/uploads/2026/11/convocatoria-81.png",
       "imagen": "https://www.uto.edu.bo/wp-content/uploads/2026/11/convocatoria-81.png",
-      "resumen": null,
+      "resumen": "",
       "publicada": "2026-11-27",
       "fecha_limite": null,
-      "detalle_leido": 2,
+      "detalle_leido": 3,
       "primera_vez": "2026-12-24T00:21:04-04:00",
-      "ultima_vez": "2026-12-24T07:08:04-04:00",
+      "ultima_vez": "2026-12-24T07:18:20-04:00",
       "tambien_en": [],
       "estado": "sin_fecha",
       "dias_restantes": null,
-      "nueva": true
+      "nueva": true,
+      "plazo_texto": null
     },
     {
       "id": "9f0168e610d0c5a6",
@@ -2441,16 +2487,17 @@
       "fuente": "www.uto.edu.bo",
       "url": "https://www.uto.edu.bo/wp-content/uploads/2026/11/convocatoria-71.png",
       "imagen": "https://www.uto.edu.bo/wp-content/uploads/2026/11/convocatoria-71.png",
-      "resumen": null,
+      "resumen": "",
       "publicada": "2026-11-27",
       "fecha_limite": null,
-      "detalle_leido": 2,
+      "detalle_leido": 3,
       "primera_vez": "2026-12-24T00:21:04-04:00",
-      "ultima_vez": "2026-12-24T07:08:04-04:00",
+      "ultima_vez": "2026-12-24T07:18:20-04:00",
       "tambien_en": [],
       "estado": "sin_fecha",
       "dias_restantes": null,
-      "nueva": true
+      "nueva": true,
+      "plazo_texto": null
     },
     {
       "id": "d432697dc891ced7",
@@ -2464,16 +2511,17 @@
       "fuente": "www.uto.edu.bo",
       "url": "https://www.uto.edu.bo/wp-content/uploads/2026/11/convocatoria-73.png",
       "imagen": "https://www.uto.edu.bo/wp-content/uploads/2026/11/convocatoria-73.png",
-      "resumen": null,
+      "resumen": "",
       "publicada": "2026-11-27",
       "fecha_limite": null,
       "primera_vez": "2026-12-24T00:21:04-04:00",
-      "ultima_vez": "2026-12-24T07:08:04-04:00",
+      "ultima_vez": "2026-12-24T07:18:20-04:00",
       "tambien_en": [],
       "estado": "sin_fecha",
       "dias_restantes": null,
       "nueva": true,
-      "detalle_leido": 2
+      "detalle_leido": 3,
+      "plazo_texto": null
     },
     {
       "id": "e6ff0e7d29889d75",
@@ -2487,16 +2535,17 @@
       "fuente": "www.uto.edu.bo",
       "url": "https://www.uto.edu.bo/wp-content/uploads/2026/11/convocatoria-68.png",
       "imagen": "https://www.uto.edu.bo/wp-content/uploads/2026/11/convocatoria-68.png",
-      "resumen": null,
+      "resumen": "",
       "publicada": "2026-11-27",
       "fecha_limite": null,
       "primera_vez": "2026-12-24T00:21:04-04:00",
-      "ultima_vez": "2026-12-24T07:08:04-04:00",
+      "ultima_vez": "2026-12-24T07:18:20-04:00",
       "tambien_en": [],
       "estado": "sin_fecha",
       "dias_restantes": null,
       "nueva": true,
-      "detalle_leido": 2
+      "detalle_leido": 3,
+      "plazo_texto": null
     },
     {
       "id": "f0646cca931af60e",
@@ -2510,16 +2559,17 @@
       "fuente": "www.uto.edu.bo",
       "url": "https://www.uto.edu.bo/wp-content/uploads/2026/11/convocatoria-79.png",
       "imagen": "https://www.uto.edu.bo/wp-content/uploads/2026/11/convocatoria-79.png",
-      "resumen": null,
+      "resumen": "",
       "publicada": "2026-11-27",
       "fecha_limite": null,
-      "detalle_leido": 2,
+      "detalle_leido": 3,
       "primera_vez": "2026-12-24T00:21:04-04:00",
-      "ultima_vez": "2026-12-24T07:08:04-04:00",
+      "ultima_vez": "2026-12-24T07:18:20-04:00",
       "tambien_en": [],
       "estado": "sin_fecha",
       "dias_restantes": null,
-      "nueva": true
+      "nueva": true,
+      "plazo_texto": null
     },
     {
       "id": "ff3d741fcc4aaea7",
@@ -2533,16 +2583,17 @@
       "fuente": "www.uto.edu.bo",
       "url": "https://www.uto.edu.bo/wp-content/uploads/2026/11/convocatoria-72.png",
       "imagen": "https://www.uto.edu.bo/wp-content/uploads/2026/11/convocatoria-72.png",
-      "resumen": null,
+      "resumen": "",
       "publicada": "2026-11-27",
       "fecha_limite": null,
-      "detalle_leido": 2,
+      "detalle_leido": 3,
       "primera_vez": "2026-12-24T00:21:04-04:00",
-      "ultima_vez": "2026-12-24T07:08:04-04:00",
+      "ultima_vez": "2026-12-24T07:18:20-04:00",
       "tambien_en": [],
       "estado": "sin_fecha",
       "dias_restantes": null,
-      "nueva": true
+      "nueva": true,
+      "plazo_texto": null
     },
     {
       "id": "3c445be152e277cf",
@@ -2559,13 +2610,14 @@
       "resumen": "A Bienal de Diseño y Cartel Bolivia (BICeBé) 2027 já está em andamento, e terá a Suíça como país convidado. Esta décima versão abrirá o NODO BICeBé à participação de estudantes bolivianos, que poderão inscrever seus designs e protótipos desenvolvidos entre 2025 e 2027. As convocatórias internacionais já estão abertas e a programação acontecerá no último trimestre do próximo ano, com Santa Cruz como sede. “Um dos principais objetivos da Bienal é a transmissão de conhecimento, o aprendizado (...). O design tem uma capacidade incrível de contribuição para as sociedades, de colaborar com o desenvolvimento, de pensar em uma sociedade muito melhor. Como designers, somos servidores das pessoas”, destacou Susana Machicao, diretora da BICeBé . O lançamento oficial marca uma nova etapa para uma bienal que, desde 2009, reúne designers, docentes, estudantes, empresas e instituições para conectar a produção boliviana a referências e experiências de outros países. Na Bolívia, a Universidad privada Franz Tamayo (Unifranz) é um dos principais impulsionadores do evento. “A Bienal está em andamento mais uma vez com todo o seu poder de convocação, mas sobretudo de transformação no âmbito social,…",
       "publicada": "2026-11-26",
       "fecha_limite": null,
-      "detalle_leido": 2,
+      "detalle_leido": 3,
       "primera_vez": "2026-12-24T00:21:04-04:00",
-      "ultima_vez": "2026-12-24T07:08:04-04:00",
+      "ultima_vez": "2026-12-24T07:18:20-04:00",
       "tambien_en": [],
       "estado": "sin_fecha",
       "dias_restantes": null,
-      "nueva": true
+      "nueva": true,
+      "plazo_texto": null
     },
     {
       "id": "1155ecff7c30421f",
@@ -2583,57 +2635,12 @@
       "publicada": "2026-11-26",
       "fecha_limite": null,
       "primera_vez": "2026-12-24T00:21:04-04:00",
-      "ultima_vez": "2026-12-24T07:08:04-04:00",
-      "tambien_en": [],
-      "estado": "sin_fecha",
-      "dias_restantes": null,
-      "nueva": true
-    },
-    {
-      "id": "874e2977194fe400",
-      "titulo": "CONVOCATORIA CURSO VESTIBULAR 2027",
-      "universidad": "Universidad Técnica de Oruro",
-      "sigla": "UTO",
-      "departamento": "Oruro",
-      "tipo_universidad": "publica",
-      "categoria": "admision",
-      "origen": "web",
-      "fuente": "www.uto.edu.bo",
-      "url": "https://www.uto.edu.bo/wp-content/uploads/2026/11/CONVOCATORIA-CURSO-VESTIBULAR-2027.docx",
-      "imagen": null,
-      "resumen": null,
-      "publicada": "2026-11-25",
-      "fecha_limite": null,
-      "primera_vez": "2026-12-24T00:21:04-04:00",
-      "ultima_vez": "2026-12-24T07:08:04-04:00",
+      "ultima_vez": "2026-12-24T07:18:20-04:00",
       "tambien_en": [],
       "estado": "sin_fecha",
       "dias_restantes": null,
       "nueva": true,
-      "detalle_leido": 2
-    },
-    {
-      "id": "9067eb2ce7f6e779",
-      "titulo": "CONVOCATORIA CURSO VESTIBULAR 2027",
-      "universidad": "Universidad Técnica de Oruro",
-      "sigla": "UTO",
-      "departamento": "Oruro",
-      "tipo_universidad": "publica",
-      "categoria": "admision",
-      "origen": "web",
-      "fuente": "www.uto.edu.bo",
-      "url": "https://www.uto.edu.bo/wp-content/uploads/2026/11/CONVOCATORIA-CURSO-VESTIBULAR-2027-1.docx",
-      "imagen": null,
-      "resumen": null,
-      "publicada": "2026-11-25",
-      "fecha_limite": null,
-      "primera_vez": "2026-12-24T00:21:04-04:00",
-      "ultima_vez": "2026-12-24T07:08:04-04:00",
-      "tambien_en": [],
-      "estado": "sin_fecha",
-      "dias_restantes": null,
-      "nueva": true,
-      "detalle_leido": 2
+      "plazo_texto": null
     },
     {
       "id": "7542914730f5795d",
@@ -2672,13 +2679,14 @@
       "resumen": "UNIVERSIDAD TÉCNICA DE ORURO FACULTAD NACIONAL DE INGENIERIA PRIMERA CONVOCATORIA ADMISIÓN ESPECIAL POR MÉRITO ACADÉMICO SEMESTRE 2027/I GANADORES DE OLIMPIADAS DE CIENCIA Y TECNOLOGÍA - GESTION 2026 INGRESO DIRECTO A UNA DE LAS /// CARRERAS O PROGRAMAS DE LA FNI Dirigida a bachilleres ganadores de la IX Olimpiada de Ciencia y Tecnología 2026, en las A! áreas de Matemática, Química, Física, Astronomía y Astrofísica, Biología, Geografía, es Programación, Robótica, Redes y Ciberseguridad, Medio Ambiente, Energías y Makers; así como a ganadores de la IV Feria de Ingeniería Eléctrica y Electrónica y del IV Encuentro Tecnológico Mecatrónico. 1 REQUISITOS PRINCIPALES: FECHAS IMPORTANTES Carta de solicitud dirigida al Decano, con O orerbane de Derecho de Trámite Especial “B”. Lal RECEPCIÓN DE DOCUMENTOS: Debe indicar nombre completo, carrera elegida, del lunes 23 de noviembre al olimpiada/competencia y lugar obtenido, y EA lunes 14 de diciembre de 2026, promedio general de la gestión académica 2026. hasta horas 12:00 p. m. Certificado original y fotocopia simple que acrediten (plazo impostergable). Es medalla de oro, plata o bronce, o mención de honor en la IX Olimpiada;…",
       "publicada": "2026-11-24",
       "fecha_limite": null,
-      "detalle_leido": 2,
+      "detalle_leido": 3,
       "primera_vez": "2026-12-24T07:08:04-04:00",
-      "ultima_vez": "2026-12-24T07:08:04-04:00",
+      "ultima_vez": "2026-12-24T07:18:20-04:00",
       "tambien_en": [],
       "estado": "sin_fecha",
       "dias_restantes": null,
-      "nueva": true
+      "nueva": true,
+      "plazo_texto": null
     },
     {
       "id": "1b1c8b6dfe86a391",
@@ -2696,11 +2704,12 @@
       "publicada": "2026-11-23",
       "fecha_limite": null,
       "primera_vez": "2026-12-24T00:21:04-04:00",
-      "ultima_vez": "2026-12-24T07:08:04-04:00",
+      "ultima_vez": "2026-12-24T07:18:20-04:00",
       "tambien_en": [],
       "estado": "sin_fecha",
       "dias_restantes": null,
-      "nueva": true
+      "nueva": true,
+      "plazo_texto": null
     },
     {
       "id": "976885ce248f5a74",
@@ -2718,11 +2727,12 @@
       "publicada": "2026-11-18",
       "fecha_limite": null,
       "primera_vez": "2026-12-24T00:21:04-04:00",
-      "ultima_vez": "2026-12-24T07:08:04-04:00",
+      "ultima_vez": "2026-12-24T07:18:20-04:00",
       "tambien_en": [],
       "estado": "sin_fecha",
       "dias_restantes": null,
-      "nueva": true
+      "nueva": true,
+      "plazo_texto": null
     },
     {
       "id": "edd3b1f325a55961",
@@ -2740,11 +2750,12 @@
       "publicada": "2026-11-17",
       "fecha_limite": null,
       "primera_vez": "2026-12-24T00:21:04-04:00",
-      "ultima_vez": "2026-12-24T07:08:04-04:00",
+      "ultima_vez": "2026-12-24T07:18:20-04:00",
       "tambien_en": [],
       "estado": "sin_fecha",
       "dias_restantes": null,
-      "nueva": true
+      "nueva": true,
+      "plazo_texto": null
     },
     {
       "id": "8e9c404625988708",
@@ -2762,11 +2773,12 @@
       "publicada": "2026-11-11",
       "fecha_limite": null,
       "primera_vez": "2026-12-24T00:21:04-04:00",
-      "ultima_vez": "2026-12-24T07:08:04-04:00",
+      "ultima_vez": "2026-12-24T07:18:20-04:00",
       "tambien_en": [],
       "estado": "sin_fecha",
       "dias_restantes": null,
-      "nueva": true
+      "nueva": true,
+      "plazo_texto": null
     },
     {
       "id": "eb2a9bcd5aff9e26",
@@ -2783,13 +2795,14 @@
       "resumen": "Para nosotros la Patria es América Año XXXVII - Número 4113 Lima, 06 de noviembre de 2020 SUMARIO UNIVERSIDAD ANDINA SIMÓN BOLÍVAR Pág. RESOLUCIÓN CSP-I-01-20 Aprobar las reformas al estatuto de la Universidad Andina Simón Bolívar ........................................................2 UNIVERSIDAD ANDINA SIMON BOLIVAR EL CONSEJO SUPERIOR PROVISIONAL DE LA UNIVERSIDAD ANDINA SIMÓN BOLÍVAR Resolución CSP-I-01-20 Considerando Que el Consejo Andino de Ministros de Relaciones Exteriores, mediante la Decisión 791 ''Grupo de Trabajo de la Reingenieria del Sistema Andino de Integración\" de 15 de junio de 2013 y la Decisión 792 \"Implementación de la Reingeniería del Sistema Andino de Integración\" de 13 de septiembre de 2013, resolvió establecer y constituir, en el marco de la Secretaría General de la CAN, un Grupo de Trabajo sobre la Universidad Andina Simón Bolívar, que realizó reuniones destinadas a fortalecer el desarrollo de la universidad como institución de integración. Que el Grupo de Trabajo, de manera consensuada, presentó un informe al Consejo Andino de Ministros de Relaciones Exteriores sugiriendo que, en vista que era necesario que se reforme el Estatuto de la Universidad…",
       "publicada": "2026-11-01",
       "fecha_limite": null,
-      "detalle_leido": 2,
+      "detalle_leido": 3,
       "primera_vez": "2026-12-24T00:21:04-04:00",
-      "ultima_vez": "2026-12-24T07:08:04-04:00",
+      "ultima_vez": "2026-12-24T07:18:20-04:00",
       "tambien_en": [],
       "estado": "sin_fecha",
       "dias_restantes": null,
-      "nueva": true
+      "nueva": true,
+      "plazo_texto": null
     },
     {
       "id": "be9c1516403bdab9",
@@ -2806,13 +2819,14 @@
       "resumen": "UNIVERSIDAD A “JUAN MISAEL SARACHO” DIRECCION DE EXTENSION UNIVERSITARIA IDH- ESTUDIANTIL “Con Ética y Responsabilidad Social” CONVOCATORIA N2 02/2026 BECA TRABAJO Con la finalidad de poder cumplir con la asignación de BECA TRABAJO (Beca Socioeconómica capitulo 111 Reglamento Asignación de Recursos D.S.961), programados en la gestión 2026, por medio tiempo y con una remuneración de Seiscientos 00/100 bolivianos (Bs600,00) de acuerdo a requerimiento realizadas por las decanaturas y las unidades administrativas tal como se detalla a continuación: | N?] _ Unidad Solicitante TN' de becas | Justificación de apoyo IAEA A A CA a 0 a A e 33 CENTRO CULTURAL DE 1 Mt a la A El brcaerapa acábenics alí do all | 6|CANAL9 ET e A NA MUSEO [raiara? ura dico da alli SAA MPRENTA UNIVERSITARIA 0) a vella da o. lo: e rd PR + She e 7 Er comerrorestar a SA 12 | INTERNACIONALES | 13 | FAC. DERECHO [14 | GABINETE PSICOPEDAGOGICO o ME. AO E A NASESORIA UNIVERSITARIA. —— [1 | st” l | - | 18| CENTRO INTEGRAL INFANTIL 9| DIRECCION DE EXTENSION — |UNIVERSITARIA 20| DIRECCION DE EVALUACION Y [ACREDITACIÓN MISIONES Y REGISTROS TOTAL - UNIVERSIDAD A RES JUAN MISAEL SARACHO” CION DE EXTENSION UNIVERSITARIA IDH-…",
       "publicada": "2026-10-22",
       "fecha_limite": null,
-      "detalle_leido": 2,
+      "detalle_leido": 3,
       "primera_vez": "2026-12-24T00:21:04-04:00",
-      "ultima_vez": "2026-12-24T07:08:04-04:00",
+      "ultima_vez": "2026-12-24T07:18:20-04:00",
       "tambien_en": [],
       "estado": "sin_fecha",
       "dias_restantes": null,
-      "nueva": true
+      "nueva": true,
+      "plazo_texto": null
     },
     {
       "id": "dc9d32c330ff66b4",
@@ -2829,13 +2843,14 @@
       "resumen": "La Secretaría Nacional de Interacción Social y Extensión Universitaria del CEUB, a cargo del Ph.D. Juan Carlos Poveda Velasco, convoca a la Reunión Técnica Nacional de Interacción Social y Extensión Universitaria, que se desarrollará este viernes 23 de octubre, a horas 09:00, de manera virtual. La agenda contempla el tratamiento de las resoluciones de la Red Universitaria Boliviana de Lucha Contra la Violencia y la convocatoria a la RENAISE, orientadas a fortalecer la coordinación y articulación de las universidades del Sistema de la Universidad Boliviana. COMITÉ EJECUTIVO DE LA UNIVERSIDAD BOLIVIANA Secretaría Nacional de Interacción Social y Extensión Universitaria INTERACCIÓN SOCIAL Y EXTENSIÓN UNIVERSITARIA La Secretaría Nacional de Interacción Social y Extensión Universitaria convoca a la Reunion Técnica Nacional para el día viernes 23 de octubre a horas 09:00 de la mañana, de manera virtual. ORDEN DEL DÍA 1. Resoluciones de la Red Universitaria Boliviana de Lucha Contra la Violencia. 2. Convocatoria a la RENAISE. lla VIERNES 09:00 O DE MANERA 23 DE OCTUBRE DE LA MAÑANA VIRTUAL",
       "publicada": "2026-10-22",
       "fecha_limite": null,
-      "detalle_leido": 2,
+      "detalle_leido": 3,
       "primera_vez": "2026-12-24T00:21:04-04:00",
-      "ultima_vez": "2026-12-24T07:08:04-04:00",
+      "ultima_vez": "2026-12-24T07:18:20-04:00",
       "tambien_en": [],
       "estado": "sin_fecha",
       "dias_restantes": null,
-      "nueva": true
+      "nueva": true,
+      "plazo_texto": null
     },
     {
       "id": "9252c1e19ecf61e6",
@@ -2852,13 +2867,14 @@
       "resumen": "CONVOCATORIA BECAS TRABAJO Descarga Compártelo en otras redes: Enviar un enlace a un amigo por correo electrónico (Se abre en una ventana nueva) Correo electrónico Comparte en Facebook (Se abre en una ventana nueva) Facebook Compartir en X (Se abre en una ventana nueva) X Imprimir (Se abre en una ventana nueva) Imprimir Compartir en Telegram (Se abre en una ventana nueva) Telegram Compartir en WhatsApp (Se abre en una ventana nueva) WhatsApp UNIVERSIDAD A “JUAN MISAEL SARACHO” DIRECCION DE EXTENSION UNIVERSITARIA IDH- ESTUDIANTIL “Con Ética y Responsabilidad Social” CONVOCATORIA N2 02/2026 BECA TRABAJO Con la finalidad de poder cumplir con la asignación de BECA TRABAJO (Beca Socioeconómica capitulo 111 Reglamento Asignación de Recursos D.S.961), programados en la gestión 2026, por medio tiempo y con una remuneración de Seiscientos 00/100 bolivianos (Bs600,00) de acuerdo a requerimiento realizadas por las decanaturas y las unidades administrativas tal como se detalla a continuación: | N?] _ Unidad Solicitante TN' de becas | Justificación de apoyo IAEA A A CA a 0 a A e 33 CENTRO CULTURAL DE 1 Mt a la A El brcaerapa acábenics alí do all | 6|CANAL9 ET e A NA MUSEO [raiara? ura dico da…",
       "publicada": "2026-10-21",
       "fecha_limite": null,
-      "detalle_leido": 2,
+      "detalle_leido": 3,
       "primera_vez": "2026-12-24T00:21:04-04:00",
-      "ultima_vez": "2026-12-24T07:08:04-04:00",
+      "ultima_vez": "2026-12-24T07:18:20-04:00",
       "tambien_en": [],
       "estado": "sin_fecha",
       "dias_restantes": null,
-      "nueva": true
+      "nueva": true,
+      "plazo_texto": null
     },
     {
       "id": "ab55d21a6ebd1cb2",
@@ -2875,13 +2891,14 @@
       "resumen": "Oruro, 16 de octubre de 2026. — En el marco de los actos conmemorativos de homenaje a la Facultad de Derecho, Ciencias Políticas y Sociales (FDCPS) de la Universidad Técnica de Oruro (UTO) , las máximas autoridades universitarias realizaron una convocatoria abierta y formal a docentes, estudiantes y personal administrativo para sumarse activamente a la actualización integral del Estatuto Orgánico de la casa de estudios superiores. Durante su intervención, las autoridades enfatizaron que adecuar la normativa marco de la institución resulta fundamental para responder a las nuevas exigencias académicas, tecnológicas e institucionales del siglo XXI, tarea que demanda el consenso, la legitimidad y el concurso activo del cogobierno paritario docente-estudiantil y del estamento administrativo. Asimismo, como un anuncio histórico para el desarrollo científico de la unidad académica, las autoridades universitarias confirmaron que, a partir de la presente gestión, la Facultad implementará oficialmente su primer programa de Doctorado en Ciencias Jurídicas . Entre los aspectos centrales de los anuncios institucionales destacan: Actualización del Estatuto Orgánico: Convocatoria a mesas de…",
       "publicada": "2026-10-16",
       "fecha_limite": null,
-      "detalle_leido": 2,
+      "detalle_leido": 3,
       "primera_vez": "2026-12-24T00:21:04-04:00",
-      "ultima_vez": "2026-12-24T07:08:04-04:00",
+      "ultima_vez": "2026-12-24T07:18:20-04:00",
       "tambien_en": [],
       "estado": "sin_fecha",
       "dias_restantes": null,
-      "nueva": true
+      "nueva": true,
+      "plazo_texto": null
     },
     {
       "id": "2eadee6b9eb13b1c",
@@ -2898,13 +2915,14 @@
       "resumen": "UNIVERSIDAD CATÓLICA BOLIVIANA ERIGIDA CANÓNICAMENTE POR LA SANTA SEDE DESDE 2023 Si eres estudiante regular ¡postúlate! » Beca Comunidad (Ex Beca Socioeconómica) » Beca para personas con discapacidad » Beca para religiosos y religiosas de la Iglesia Católica Boliviana",
       "publicada": "2026-10-12",
       "fecha_limite": null,
-      "detalle_leido": 2,
+      "detalle_leido": 3,
       "primera_vez": "2026-12-24T00:21:04-04:00",
-      "ultima_vez": "2026-12-24T07:08:04-04:00",
+      "ultima_vez": "2026-12-24T07:18:20-04:00",
       "tambien_en": [],
       "estado": "sin_fecha",
       "dias_restantes": null,
-      "nueva": true
+      "nueva": true,
+      "plazo_texto": null
     },
     {
       "id": "afe1650de9c8e70f",
@@ -2921,13 +2939,14 @@
       "resumen": "Oruro, octubre de 2026. — Con el objetivo de garantizar la excelencia académica y la adecuada planificación de los próximos periodos lectivos, las diferentes unidades académicas dependientes de la Universidad Técnica de Oruro (UTO) se encuentran estructurando y publicando sus respectivas convocatorias de admisión docente . Estos procesos de selección y concurso de méritos se desarrollan conforme a la normativa universitaria vigente, permitiendo incorporar y ratificar a profesionales idóneos y cualificados frente a las cátedras y laboratorios de las diversas carreras y facultades de la institución. De forma complementaria, las instancias facultativas coordinan la apertura y desarrollo de los cursos preuniversitarios , implementados como una modalidad formativa y de admisión preferente orientada a respaldar la transición pedagógica de los estudiantes de secundaria hacia el nivel superior. Entre los puntos más destacados de esta planificación institucional figuran: Convocatorias de Selección Docente: Publicación y ejecución de concursos de méritos y exámenes de competencia en las siete facultades, orientados a cubrir las cátedras académicas bajo estándares de rigurosidad y…",
       "publicada": "2026-10-08",
       "fecha_limite": null,
-      "detalle_leido": 2,
+      "detalle_leido": 3,
       "primera_vez": "2026-12-24T00:21:04-04:00",
-      "ultima_vez": "2026-12-24T07:08:04-04:00",
+      "ultima_vez": "2026-12-24T07:18:20-04:00",
       "tambien_en": [],
       "estado": "sin_fecha",
       "dias_restantes": null,
-      "nueva": true
+      "nueva": true,
+      "plazo_texto": null
     },
     {
       "id": "7c5e1e1ac7ee156b",
@@ -2944,13 +2963,14 @@
       "resumen": "Presentación de la Convocatoria del Doctorado en Ciencias Transdiciplinares Oct 2, 2026 La Universidad Católica Boliviana “San Pablo”, a través de la Administración Nacional de Investigación, Desarrollo e Innovación (ANIDI), presenta este nuevo programa de Doctorado en Ciencias Transdisciplinares, orientado a la generación de conocimiento desde una perspectiva integral y transdisciplinaria. Martes 06 de octubre 10:00 a.m. Vía Zoom: https://us06web.zoom.us/j/87652726216?pwd=Rw6soCXDoy8CbwOC3T6l9cMMz1Mn60.1 Te invitamos a ser parte de este espacio de presentación y conocer los alcances, características y oportunidades de este nuevo programa de formación doctoral. ¡Te esperamos! UNIVERSIDAD ANIVERSARIO CATÓLICA Inspirando personas, BOLIVIANA transformando vidas VICERRECTORADO ACADÉMICO NACIONAL ADMINISTRACIÓN NACIONAL DE INVESTIGACIÓN, DESARROLLO E INNOVACIÓN DOCTORADO En Ciencias Transdisciplinares o E con mención específica a la tesis a presentar o Ea un paso más pera Seguir construendo Fa conocimiento sin fronteras Más información ento deserpcón Título otorgado: Doctor en Ciencias Transdisciplinares con mención a la tesis a presentar PRESENTACIÓN DE LA Lab . E) Vía CONVOCATORIA 06…",
       "publicada": "2026-10-02",
       "fecha_limite": null,
-      "detalle_leido": 2,
+      "detalle_leido": 3,
       "primera_vez": "2026-12-24T00:21:04-04:00",
-      "ultima_vez": "2026-12-24T07:08:04-04:00",
+      "ultima_vez": "2026-12-24T07:18:20-04:00",
       "tambien_en": [],
       "estado": "sin_fecha",
       "dias_restantes": null,
-      "nueva": true
+      "nueva": true,
+      "plazo_texto": null
     },
     {
       "id": "b7e1a7d125e9f75d",
@@ -2967,13 +2987,14 @@
       "resumen": "XXIII FERIA UNIVERSITARIA DE CIENCIA Y TECNOLOGÍA “Roberto Carranza Estívariz” 2026 CONVOCATORIA La Facultad de Ingeniería de la Universidad Católica Boliviana San Pablo, Sede La Paz, convoca a sus estudiantes a participar de la X XIII Feria Universitaria de Ciencias y Tecnología “FUNCTEC” 2026. La Feria presentará diversos proyectos desarrollados durante los semestres 2 -2025 y 1-2026 por grupos de estudiantes, sociedades científicas y estudiantes de Taller de Grado, bajo la orientación de docentes tutores de la Facultad de Ingeniería. Los proyectos participantes estarán enmarcados en las siguientes áreas: Ciencias Básicas, Ingeniería Ambiental, Ingeniería Biomédica, Ingeniería Bioquímica y de Bioprocesos, Ingeniería Civil, Ingeniería de Sistemas, Ingeniería en Telecomunicaciones, Ingeni ería Industrial, Ingeniería en Multimedia e Interactividad Digital, Ingeniería Mecatrónica e Ingeniería Química. CRONOGRAMA FECHA ACTIVIDAD 30 SEP. a 09 OCT. INSCRIPCIÓN: Registro de participantes Formulario A 16 OCT. FASE VIRTUAL Envío de póster y documento final Formulario B 22 0CT. 9:00 XXIII FUNCTEC 2026 Coliseo UCB 22 0CT. 16:00 Ceremonia de Premiación Coliseo UCB * Las características,…",
       "publicada": "2026-10-01",
       "fecha_limite": null,
-      "detalle_leido": 2,
+      "detalle_leido": 3,
       "primera_vez": "2026-12-24T00:21:04-04:00",
-      "ultima_vez": "2026-12-24T07:08:04-04:00",
+      "ultima_vez": "2026-12-24T07:18:20-04:00",
       "tambien_en": [],
       "estado": "sin_fecha",
       "dias_restantes": null,
-      "nueva": true
+      "nueva": true,
+      "plazo_texto": null
     },
     {
       "id": "0341b96d9471c727",
@@ -2990,13 +3011,14 @@
       "resumen": "UNIVERSIDAD AUTÓNOMA JUAN MISAEL SARACHO SECRETARIA DE INVESTIGACIÓN Y EXTENSIÓN GABINETE PSICOPEDAGÓGICO “CON ÉTICA Y RESPONSABILIDAD SOCIAL” Campus Universitario Tarija- Bolivia 🎓 CONVOCATORIA PON TU CARRERA EN EL MAPA Concurso de creación de videos para TikTok 📱 TikTok + 🎬 📍 JUSTIFICATIVO El presente concurso responde a la necesidad de fortalecer la visibilidad institucional de las carreras de la UAJMS mediante estrategias de comunicación digital contemporánea. A través de la producción de contenidos audiovisuales breves, los estudiantes se constituyen en actores clave en la construcción de narrativas identitarias, promoviendo su carrera desde una visión creativa, innovadora y significativa. OBJETIVO Destacar las potencialidades académicas, profesionales y sociales de las carreras de la UAJMS, mediante la percepción estudiantil, incentivando la creatividad artística y la producción de contenido digital para su difusión. ¿DE QUÉ SE TRATA? Crea un video corto para TikTok (máx. 60 segundos) que responda: • ¿Por qué tu carrera es única? • ¿Qué la hace especial? • ¿Qué puedes lograr estudiándola? ✨ Exprésalo a tu manera y haz que todos quieran ser parte de ella. ✨ Exprésalo a tu…",
       "publicada": "2026-09-14",
       "fecha_limite": null,
-      "detalle_leido": 2,
+      "detalle_leido": 3,
       "primera_vez": "2026-12-24T00:21:04-04:00",
-      "ultima_vez": "2026-12-24T07:08:04-04:00",
+      "ultima_vez": "2026-12-24T07:18:20-04:00",
       "tambien_en": [],
       "estado": "sin_fecha",
       "dias_restantes": null,
-      "nueva": true
+      "nueva": true,
+      "plazo_texto": null
     },
     {
       "id": "106da0dac4f6ad36",
@@ -3013,13 +3035,14 @@
       "resumen": "UNIVERSIDAD AUTÓNOMA JUAN MISAEL SARACHO SECRETARIA DE INVESTIGACIÓN Y EXTENSIÓN GABINETE PSICOPEDAGÓGICO “CON ÉTICA Y RESPONSABILIDAD SOCIAL” Campus Universitario Tarija- Bolivia 🎓 CONVOCATORIA PON TU CARRERA EN EL MAPA Concurso de creación de videos para TikTok 📱 TikTok + 🎬 📍 JUSTIFICATIVO El presente concurso responde a la necesidad de fortalecer la visibilidad institucional de las carreras de la UAJMS mediante estrategias de comunicación digital contemporánea. A través de la producción de contenidos audiovisuales breves, los estudiantes se constituyen en actores clave en la construcción de narrativas identitarias, promoviendo su carrera desde una visión creativa, innovadora y significativa. OBJETIVO Destacar las potencialidades académicas, profesionales y sociales de las carreras de la UAJMS, mediante la percepción estudiantil, incentivando la creatividad artística y la producción de contenido digital para su difusión. ¿DE QUÉ SE TRATA? Crea un video corto para TikTok (máx. 60 segundos) que responda: • ¿Por qué tu carrera es única? • ¿Qué la hace especial? • ¿Qué puedes lograr estudiándola? ✨ Exprésalo a tu manera y haz que todos quieran ser parte de ella. ✨ Exprésalo a tu…",
       "publicada": "2026-09-11",
       "fecha_limite": null,
-      "detalle_leido": 2,
+      "detalle_leido": 3,
       "primera_vez": "2026-12-24T00:21:04-04:00",
-      "ultima_vez": "2026-12-24T07:08:04-04:00",
+      "ultima_vez": "2026-12-24T07:18:20-04:00",
       "tambien_en": [],
       "estado": "sin_fecha",
       "dias_restantes": null,
-      "nueva": true
+      "nueva": true,
+      "plazo_texto": null
     },
     {
       "id": "e984bbb4d04d6c93",
@@ -3036,13 +3059,14 @@
       "resumen": "UNIVERSIDAD AUTÓNOMA JUAN MISAEL SARACHO SECRETARIA DE INVESTIGACIÓN Y EXTENSIÓN GABINETE PSICOPEDAGÓGICO “CON ÉTICA Y RESPONSABILIDAD SOCIAL” Campus Universitario Tarija- Bolivia 🎓 CONVOCATORIA PON TU CARRERA EN EL MAPA Concurso de creación de videos para TikTok 📱 TikTok + 🎬 📍 JUSTIFICATIVO El presente concurso responde a la necesidad de fortalecer la visibilidad institucional de las carreras de la UAJMS mediante estrategias de comunicación digital contemporánea. A través de la producción de contenidos audiovisuales breves, los estudiantes se constituyen en actores clave en la construcción de narrativas identitarias, promoviendo su carrera desde una visión creativa, innovadora y significativa. OBJETIVO Destacar las potencialidades académicas, profesionales y sociales de las carreras de la UAJMS, mediante la percepción estudiantil, incentivando la creatividad artística y la producción de contenido digital para su difusión. ¿DE QUÉ SE TRATA? Crea un video corto para TikTok (máx. 60 segundos) que responda: • ¿Por qué tu carrera es única? • ¿Qué la hace especial? • ¿Qué puedes lograr estudiándola? ✨ Exprésalo a tu manera y haz que todos quieran ser parte de ella. ✨ Exprésalo a tu…",
       "publicada": "2026-09-11",
       "fecha_limite": null,
-      "detalle_leido": 2,
+      "detalle_leido": 3,
       "primera_vez": "2026-12-24T00:21:04-04:00",
-      "ultima_vez": "2026-12-24T07:08:04-04:00",
+      "ultima_vez": "2026-12-24T07:18:20-04:00",
       "tambien_en": [],
       "estado": "sin_fecha",
       "dias_restantes": null,
-      "nueva": true
+      "nueva": true,
+      "plazo_texto": null
     },
     {
       "id": "2c1b3818a6f07dbd",
@@ -3059,13 +3083,14 @@
       "resumen": "UNIVERSIDAD AUTÓNOMA JUAN MISAEL SARACHO SECRETARIA DE INVESTIGACIÓN Y EXTENSIÓN GABINETE PSICOPEDAGÓGICO “CON ÉTICA Y RESPONSABILIDAD SOCIAL” Campus Universitario Tarija- Bolivia 🎓 CONVOCATORIA PON TU CARRERA EN EL MAPA Concurso de creación de videos para TikTok 📱 TikTok + 🎬 📍 JUSTIFICATIVO El presente concurso responde a la necesidad de fortalecer la visibilidad institucional de las carreras de la UAJMS mediante estrategias de comunicación digital contemporánea. A través de la producción de contenidos audiovisuales breves, los estudiantes se constituyen en actores clave en la construcción de narrativas identitarias, promoviendo su carrera desde una visión creativa, innovadora y significativa. OBJETIVO Destacar las potencialidades académicas, profesionales y sociales de las carreras de la UAJMS, mediante la percepción estudiantil, incentivando la creatividad artística y la producción de contenido digital para su difusión. ¿DE QUÉ SE TRATA? Crea un video corto para TikTok (máx. 60 segundos) que responda: • ¿Por qué tu carrera es única? • ¿Qué la hace especial? • ¿Qué puedes lograr estudiándola? ✨ Exprésalo a tu manera y haz que todos quieran ser parte de ella. ✨ Exprésalo a tu…",
       "publicada": "2026-09-07",
       "fecha_limite": null,
-      "detalle_leido": 2,
+      "detalle_leido": 3,
       "primera_vez": "2026-12-24T00:21:04-04:00",
-      "ultima_vez": "2026-12-24T07:08:04-04:00",
+      "ultima_vez": "2026-12-24T07:18:20-04:00",
       "tambien_en": [],
       "estado": "sin_fecha",
       "dias_restantes": null,
-      "nueva": true
+      "nueva": true,
+      "plazo_texto": null
     },
     {
       "id": "3ad9d9a12c3ddc6d",
@@ -3082,13 +3107,14 @@
       "resumen": "UNIVERSIDAD “JUAN MISAEL SARACHO” DIRECCION DE EXTENSION UNIVERSITARIA IDH- ESTUDIANTIL *Con Ética y Responsabilidad Social\" CONVOCATORIA N* 01/2026 BECA TRABAJO Eunesión Leberdara LAMAS Con la finalidad de poder cumplir con la asignación de BECA TRABAJO (Beca Socioeconómica capitulo 111 Reglamento Asignación de Recursos D.S.961), programados en la gestión 2026, por medio tiempo y con una remuneración de Setecientos Veinte 00/100 bolivianos (Bs720,00) de acuerdo a requerimiento realizadas por las decanaturas y las unidades administrativas tal como se detalla a continuación: 1 2 Dirección de Extensión- Cultura y | Deporte Si o e 2 |Dpto. de Relaciones Internacionales 2 |.3 | Secretaria de Educación Continua ,_%_| Secretaria Académica E E 2 o — | 5 |Canal9 _ 6 [Museo Paleontológico arqueológico | | Dirección de Tecnologia de infor. Y 2 ¡| [Comunicación 8 | Recursos Humanos jefatura DIE 3 0 RO RI 10 | Fac. de Ciencias y Tecnología | 12 |1DH-Estudiantil JURA E A | 13 | Secretaria Gestión Adm. y Financiera E A | 14 | Dirección de Recursos Humanos MI A A ¡Rectorado | 45 | Secretaria de Investigación Científica | y extensión Universitaria L 16 | Admisiones y registros 17 ¡Taller de…",
       "publicada": "2026-08-18",
       "fecha_limite": null,
-      "detalle_leido": 2,
+      "detalle_leido": 3,
       "primera_vez": "2026-12-24T00:21:04-04:00",
-      "ultima_vez": "2026-12-24T07:08:04-04:00",
+      "ultima_vez": "2026-12-24T07:18:20-04:00",
       "tambien_en": [],
       "estado": "sin_fecha",
       "dias_restantes": null,
-      "nueva": true
+      "nueva": true,
+      "plazo_texto": null
     },
     {
       "id": "b83d8b7efad8bfc6",
@@ -3105,13 +3131,14 @@
       "resumen": "CONVOCATORIA BECAS TRABAJO Descarga Compártelo en otras redes: Enviar un enlace a un amigo por correo electrónico (Se abre en una ventana nueva) Correo electrónico Comparte en Facebook (Se abre en una ventana nueva) Facebook Compartir en X (Se abre en una ventana nueva) X Imprimir (Se abre en una ventana nueva) Imprimir Compartir en Telegram (Se abre en una ventana nueva) Telegram Compartir en WhatsApp (Se abre en una ventana nueva) WhatsApp UNIVERSIDAD “JUAN MISAEL SARACHO” DIRECCION DE EXTENSION UNIVERSITARIA IDH- ESTUDIANTIL *Con Ética y Responsabilidad Social\" CONVOCATORIA N* 01/2026 BECA TRABAJO Eunesión Leberdara LAMAS Con la finalidad de poder cumplir con la asignación de BECA TRABAJO (Beca Socioeconómica capitulo 111 Reglamento Asignación de Recursos D.S.961), programados en la gestión 2026, por medio tiempo y con una remuneración de Setecientos Veinte 00/100 bolivianos (Bs720,00) de acuerdo a requerimiento realizadas por las decanaturas y las unidades administrativas tal como se detalla a continuación: 1 2 Dirección de Extensión- Cultura y | Deporte Si o e 2 |Dpto. de Relaciones Internacionales 2 |.3 | Secretaria de Educación Continua ,_%_| Secretaria Académica E E 2 o —…",
       "publicada": "2026-08-18",
       "fecha_limite": null,
-      "detalle_leido": 2,
+      "detalle_leido": 3,
       "primera_vez": "2026-12-24T00:21:04-04:00",
-      "ultima_vez": "2026-12-24T07:08:04-04:00",
+      "ultima_vez": "2026-12-24T07:18:20-04:00",
       "tambien_en": [],
       "estado": "sin_fecha",
       "dias_restantes": null,
-      "nueva": true
+      "nueva": true,
+      "plazo_texto": null
     },
     {
       "id": "17cf8db7d0049d4d",
@@ -3128,13 +3155,14 @@
       "resumen": "Oruro, 29 de julio de 2026. — Permite la postulación y aprobación de becarios en diferentes Universidades del exterior del país, en esta oportunidad de la FAU, FCAN FCS y la FNI. en la oportunidad las autoridades universitarias les entregaron sus credenciales, que les permiten el intercambio estudiantil. Seguir la Noticia",
       "publicada": "2026-07-30",
       "fecha_limite": null,
-      "detalle_leido": 2,
+      "detalle_leido": 3,
       "primera_vez": "2026-12-24T00:21:04-04:00",
-      "ultima_vez": "2026-12-24T07:08:04-04:00",
+      "ultima_vez": "2026-12-24T07:18:20-04:00",
       "tambien_en": [],
       "estado": "sin_fecha",
       "dias_restantes": null,
-      "nueva": true
+      "nueva": true,
+      "plazo_texto": null
     },
     {
       "id": "0361f2aa69b297ba",
@@ -3152,12 +3180,13 @@
       "publicada": null,
       "fecha_limite": "2026-12-21",
       "primera_vez": "2026-12-24T00:21:04-04:00",
-      "ultima_vez": "2026-12-24T07:08:04-04:00",
+      "ultima_vez": "2026-12-24T07:18:20-04:00",
       "tambien_en": [],
       "estado": "cerrada",
       "dias_restantes": null,
       "nueva": true,
-      "detalle_leido": 2
+      "detalle_leido": 3,
+      "plazo_texto": "…la documentación debe ser presentada follada y en sobre manila cerrado a partir de la fecha hasta el día 21 de diciembre de 2026"
     },
     {
       "id": "08863ef1cea5a415",
@@ -3175,12 +3204,13 @@
       "publicada": null,
       "fecha_limite": "2026-12-21",
       "primera_vez": "2026-12-24T00:21:04-04:00",
-      "ultima_vez": "2026-12-24T07:08:04-04:00",
+      "ultima_vez": "2026-12-24T07:18:20-04:00",
       "tambien_en": [],
       "estado": "cerrada",
       "dias_restantes": null,
       "nueva": true,
-      "detalle_leido": 2
+      "detalle_leido": 3,
+      "plazo_texto": "…la documentación debe ser presentada foliada y en sobre manila cerrado a partir de la fecha hasta el día 21 de diciembre de 2026"
     },
     {
       "id": "2150b721056feefe",
@@ -3221,12 +3251,13 @@
       "publicada": null,
       "fecha_limite": "2026-12-17",
       "primera_vez": "2026-12-24T00:21:04-04:00",
-      "ultima_vez": "2026-12-24T07:08:04-04:00",
+      "ultima_vez": "2026-12-24T07:18:20-04:00",
       "tambien_en": [],
       "estado": "cerrada",
       "dias_restantes": null,
       "nueva": true,
-      "detalle_leido": 2
+      "detalle_leido": 3,
+      "plazo_texto": "…documentación debe ser presentada foliada y en sobre manila cerrado a partir de la fecha hasta el dia jueves 17 de diciembre de 2026"
     },
     {
       "id": "4a39ede4a1520c31",
@@ -3244,12 +3275,13 @@
       "publicada": null,
       "fecha_limite": "2026-12-17",
       "primera_vez": "2026-12-24T00:21:04-04:00",
-      "ultima_vez": "2026-12-24T07:08:04-04:00",
+      "ultima_vez": "2026-12-24T07:18:20-04:00",
       "tambien_en": [],
       "estado": "cerrada",
       "dias_restantes": null,
       "nueva": true,
-      "detalle_leido": 2
+      "detalle_leido": 3,
+      "plazo_texto": "…documentación debe ser presentada foliada y en sobre manila cerrado a partir de la fecha hasta el dia jueves 17 de diciembre de 2026"
     },
     {
       "id": "57a43d2824fd7fc7",
@@ -3267,12 +3299,13 @@
       "publicada": null,
       "fecha_limite": "2026-12-17",
       "primera_vez": "2026-12-24T00:21:04-04:00",
-      "ultima_vez": "2026-12-24T07:08:04-04:00",
+      "ultima_vez": "2026-12-24T07:18:20-04:00",
       "tambien_en": [],
       "estado": "cerrada",
       "dias_restantes": null,
       "nueva": true,
-      "detalle_leido": 2
+      "detalle_leido": 3,
+      "plazo_texto": "…documentación debe ser presentada foliada y en sobre manila cerrado a partir de la fecha hasta el dia jueves 17 de diciembre de 2026"
     },
     {
       "id": "5df6d08fd25e60bc",
@@ -3290,12 +3323,13 @@
       "publicada": null,
       "fecha_limite": "2026-12-17",
       "primera_vez": "2026-12-24T00:21:04-04:00",
-      "ultima_vez": "2026-12-24T07:08:04-04:00",
+      "ultima_vez": "2026-12-24T07:18:20-04:00",
       "tambien_en": [],
       "estado": "cerrada",
       "dias_restantes": null,
       "nueva": true,
-      "detalle_leido": 2
+      "detalle_leido": 3,
+      "plazo_texto": "…documentación debe ser presentada foliada y en sobre manila cerrado a partir da la fecha hasta el dia jueves 17 de diciembre de 2026"
     },
     {
       "id": "689bdb8a591ff04c",
@@ -3313,12 +3347,13 @@
       "publicada": null,
       "fecha_limite": "2026-12-17",
       "primera_vez": "2026-12-24T00:21:04-04:00",
-      "ultima_vez": "2026-12-24T07:08:04-04:00",
+      "ultima_vez": "2026-12-24T07:18:20-04:00",
       "tambien_en": [],
       "estado": "cerrada",
       "dias_restantes": null,
       "nueva": true,
-      "detalle_leido": 2
+      "detalle_leido": 3,
+      "plazo_texto": "…documentación debe ser presentada foliada y en sobre manila cerrado a partir de la fecha hasta el dia jueves 17 de diciembre de 2026"
     },
     {
       "id": "6af9cb39eb848ad4",
@@ -3359,12 +3394,37 @@
       "publicada": null,
       "fecha_limite": "2026-12-17",
       "primera_vez": "2026-12-24T00:21:04-04:00",
-      "ultima_vez": "2026-12-24T07:08:04-04:00",
+      "ultima_vez": "2026-12-24T07:18:20-04:00",
       "tambien_en": [],
       "estado": "cerrada",
       "dias_restantes": null,
       "nueva": true,
-      "detalle_leido": 2
+      "detalle_leido": 3,
+      "plazo_texto": "…documentación debe ser presentada foliada y en sobre manila cerrado a partir de la fecha hasta el día jueves 17 de diciembre de 2026"
+    },
+    {
+      "id": "a3d10f34b59c1d51",
+      "titulo": "CONV. CURSO PREUNIVERSITARIO SEGUNDO TURNO – FAU 2027",
+      "universidad": "Universidad Técnica de Oruro",
+      "sigla": "UTO",
+      "departamento": "Oruro",
+      "tipo_universidad": "publica",
+      "categoria": "admision",
+      "origen": "web",
+      "fuente": "www.uto.edu.bo",
+      "url": "https://www.uto.edu.bo/convocatoria-90/",
+      "imagen": null,
+      "resumen": "CONV90 + UNIVERSIDAD TECNICA DE ORURO Acreditado al Facultad de Arquitectura y Urbanismo 0 CURSO PRE-UNIVERSITARIO SEGUNDO TURNO GESTION 2027 La Facultad de Arquitectura y Urbanismo dependiente de la Universidad Técnica de Oruro, | convoca a Inscripciones de Estudiantes Nuevos al Curso PRE- UNIVERSITARIO SEGUNDO TURNO para la Gestión Académica 2027, de acuerdo al siguiente cronograma: INSCRIPCIONES La venta de valores universitarios para la inscripción al Curso Pre Universitario Segundo Turno, se realizará del 07 al 23 de diciembre de 2026, en Tesoro Universitario de la Universidad Técnica La y \",-7/ A UPF py A LAST : de Oruro. N 2. ACTIVIDADES ACADÉMICAS xQ * Inicio del curso: 05 de enero de 2027. | Y + Finalización del curso: 20 de enero de 2027. 1 + Publicación de resultados: De acuerdo a Cronograma Universitario vigente. 4) 3, REQUISITOS DE INSCRIPCIÓN Los postulantes deberán presentar los siguientes documentos: 1. Los bachilleres de la gestión 2025 y anteriores deberán presentar fotocopia simple de su Diploma de Bachiller. S 2. Los bachilleres de la gestión 2026 deberán presentar fotocopia simple de su Diploma de w Bachiller, libreta de calificaciones de sexto de secundaria o…",
+      "publicada": null,
+      "fecha_limite": "2026-12-23",
+      "primera_vez": "2026-12-24T00:21:04-04:00",
+      "ultima_vez": "2026-12-24T07:18:20-04:00",
+      "tambien_en": [],
+      "estado": "cerrada",
+      "dias_restantes": null,
+      "nueva": true,
+      "detalle_leido": 3,
+      "plazo_texto": "…valores universitarios para la inscripción al Curso Pre Universitario Segundo Turno, se realizará del 07 al 23 de diciembre de 2026"
     },
     {
       "id": "ac5683bb1b5caf33",
@@ -3382,12 +3442,13 @@
       "publicada": null,
       "fecha_limite": "2026-12-17",
       "primera_vez": "2026-12-24T00:21:04-04:00",
-      "ultima_vez": "2026-12-24T07:08:04-04:00",
+      "ultima_vez": "2026-12-24T07:18:20-04:00",
       "tambien_en": [],
       "estado": "cerrada",
       "dias_restantes": null,
       "nueva": true,
-      "detalle_leido": 2
+      "detalle_leido": 3,
+      "plazo_texto": "…documentación debe ser presentada foliada y en sobre manila cerrado a partir de la facha hasta el día jueves 17 de diciembre de 2026"
     },
     {
       "id": "c09b76a7e6a3c34a",
@@ -3405,12 +3466,13 @@
       "publicada": null,
       "fecha_limite": "2026-12-21",
       "primera_vez": "2026-12-24T00:21:04-04:00",
-      "ultima_vez": "2026-12-24T07:08:04-04:00",
+      "ultima_vez": "2026-12-24T07:18:20-04:00",
       "tambien_en": [],
       "estado": "cerrada",
       "dias_restantes": null,
       "nueva": true,
-      "detalle_leido": 2
+      "detalle_leido": 3,
+      "plazo_texto": "…la documentación debe ser presentada foliada y en sobre manila cerrado a partir de la fecha hasta el día 21 de diciembre 2026"
     },
     {
       "id": "c58bb5608182a066",
@@ -3450,13 +3512,14 @@
       "resumen": "CONVOCATORIA PARA DOCENTE CURSO PREUNIVERSITARIO VERANO/2027 Dic 9, 2026 Descarga el PDF CONVOCATORIA PARA DOCENTE CURSO PREUNIVERSITARIO VERANO/2027 La Sede La Paz de la Universidad Católica Boliviana “San Pablo”, invita a los profesionales interesados a participar de la convocatoria pública para el cargo de: DOCENTES CURSO PREUNIVERSITARIO VERANO/2027 Para los siguientes Departamentos Académicos y/o Carreras: UNIDAD DE ENLACES EDUCATIVOS MATEMÁTICA BÁSICA CONVOCATORIA N° SIGLA ASIGNATURA N° DE PARALELO(S) B. FORMACIÓN ACADÉMICA C. CONOCIMIENTOS ESPECÍFICOS D. EXPERIENCIA PROFESIONAL Convocatoria UNEE 001/2027 MAT-030 MATEMÁTICA BÁSICA 1 1. Licenciatura con título en provisión nacional en Ingeniería o Matemáticas (indispensable) 2. Diplomado en Educación Superior o equivalente. Se valorará en los postulantes su: 1. Compromiso con la Identidad Católica. 2. Conocimiento, identificación y compromiso con la misión de la UCB, en el marco de los postulados de la doctrina social de la Iglesia Católica. 3. Conocimiento de los contenidos: Fundamentos y álgebra, Ecuaciones e inecuaciones, Funciones y gráficas, 4. Exponenciales y logaritmo, Trigonometría, Geometría y medición . 5.…",
       "publicada": null,
       "fecha_limite": "2026-12-14",
-      "detalle_leido": 2,
+      "detalle_leido": 3,
       "primera_vez": "2026-12-24T00:21:04-04:00",
-      "ultima_vez": "2026-12-24T07:08:04-04:00",
+      "ultima_vez": "2026-12-24T07:18:20-04:00",
       "tambien_en": [],
       "estado": "cerrada",
       "dias_restantes": null,
-      "nueva": true
+      "nueva": true,
+      "plazo_texto": "…serán recibidas en el siguiente formulario electrónico: https://forms.gle/4s6YhNQDM7yAir2K7 hasta el lunes 14 de diciembre"
     },
     {
       "id": "e174baa17587d550",
@@ -3474,35 +3537,13 @@
       "publicada": null,
       "fecha_limite": "2026-12-21",
       "primera_vez": "2026-12-24T00:21:04-04:00",
-      "ultima_vez": "2026-12-24T07:08:04-04:00",
+      "ultima_vez": "2026-12-24T07:18:20-04:00",
       "tambien_en": [],
       "estado": "cerrada",
       "dias_restantes": null,
       "nueva": true,
-      "detalle_leido": 2
-    },
-    {
-      "id": "e3ef04d2b8f078dd",
-      "titulo": "La Facultad Nacional de Ingeniería lanza sus convocatorias de admisión para el semestre 1/2027",
-      "universidad": "Universidad Técnica de Oruro",
-      "sigla": "UTO",
-      "departamento": "Oruro",
-      "tipo_universidad": "publica",
-      "categoria": "admision",
-      "origen": "web",
-      "fuente": "www.uto.edu.bo",
-      "url": "https://www.uto.edu.bo/la-facultad-nacional-de-ingenieria-lanza-sus-convocatorias-de-admision-para-el-semestre-1-2027/",
-      "imagen": null,
-      "resumen": "Oruro, noviembre de 2026. — Con miras a recibir a los nuevos bachilleres en la gestión académica 1/2027 , la Facultad Nacional de Ingeniería (FNI) de la Universidad Técnica de Oruro (UTO) publicó oficialmente sus convocatorias de admisión estudiantil, contemplando tanto la modalidad regular mediante el Curso Vestibular y Examen de Ingreso como la Primera Convocatoria de Admisión Especial por Mérito Académico . Esta doble oferta de ingreso permite a los postulantes acceder a una de las 14 carreras de ingeniería que imparte la prestigiosa facultad: Ingeniería de Minas, Ingeniería Civil, Ingeniería Metalúrgica y de Materiales, Ingeniería Mecánica, Ingeniería Electromecánica, Ingeniería Mecatrónica, Ingeniería Eléctrica, Ingeniería Electrónica, Ingeniería Química, Ingeniería de Alimentos, Ingeniería Geológica , Ingeniería de Sistemas, Ingeni ería Informática e Ingeniería Industrial . PDF CURSO VESTIBULAR PDF CONV. ADMISION ESPECIAL 1. Curso Vestibular y Examen de Ingreso (Semestre 1/2027) Dirigido a todos los bachilleres interesados en prepararse y postular a la FNI, este proceso contempla las siguientes fechas, costos y requisitos: Período de Inscripciones: Del 15 de noviembre de…",
-      "publicada": null,
-      "fecha_limite": "2026-12-01",
-      "detalle_leido": 2,
-      "primera_vez": "2026-12-24T00:21:04-04:00",
-      "ultima_vez": "2026-12-24T07:08:04-04:00",
-      "tambien_en": [],
-      "estado": "cerrada",
-      "dias_restantes": null,
-      "nueva": true
+      "detalle_leido": 3,
+      "plazo_texto": "…la documentación debe ser presentada foliada y en sobre manila cerrado a partir de la fecha hasta el día 21 de diciembre de 2026"
     },
     {
       "id": "fe11a9c15933d27f",
@@ -3520,12 +3561,13 @@
       "publicada": null,
       "fecha_limite": "2026-12-21",
       "primera_vez": "2026-12-24T00:21:04-04:00",
-      "ultima_vez": "2026-12-24T07:08:04-04:00",
+      "ultima_vez": "2026-12-24T07:18:20-04:00",
       "tambien_en": [],
       "estado": "cerrada",
       "dias_restantes": null,
       "nueva": true,
-      "detalle_leido": 2
+      "detalle_leido": 3,
+      "plazo_texto": "…la documentación debe ser presentada foliada y en sobre manila cerrado a partir de la fecha hasta el día 21 de diciembre de 2026"
     },
     {
       "id": "c6d50521e16cea6a",
@@ -3543,11 +3585,12 @@
       "publicada": "2026-12-18",
       "fecha_limite": "2026-12-22",
       "primera_vez": "2026-12-24T00:21:04-04:00",
-      "ultima_vez": "2026-12-24T07:08:04-04:00",
+      "ultima_vez": "2026-12-24T07:18:20-04:00",
       "tambien_en": [],
       "estado": "cerrada",
       "dias_restantes": null,
-      "nueva": true
+      "nueva": true,
+      "plazo_texto": "…de referencia y formulario de postulación Presentación de propuestas : hasta las hrs. 13:00 del martes 22 de diciembre de 2026"
     },
     {
       "id": "4809c0c3bc646efe",
@@ -3725,13 +3768,14 @@
       "resumen": "CONVOCATORIA PARA DOCENTE CURSO PREUNIVERSITARIO VERANO/2027 La Sede La Paz de la Universidad Católica Boliviana “San Pablo”, invita a los profesionales interesados a participar de la convocatoria pública para el cargo de: DOCENTES CURSO PREUNIVERSITARIO VERANO/2027 Para los siguientes Departamentos Académicos y/o Carreras: UNIDAD DE ENLACES EDUCATIVOS MATEMÁTICA BÁSICA CONVOCATORIA N° SIGLA ASIGNATURA N° DE PARALELO(S) B. FORMACIÓN ACADÉMICA C. CONOCIMIENTOS ESPECÍFICOS D. EXPERIENCIA PROFESIONAL Convocatoria UNEE 001/2027 MAT-030 MATEMÁTICA BÁSICA 1 1. Licenciatura con título en provisión nacional en Ingeniería o Matemáticas (indispensable) 2. Diplomado en Educación Superior o equivalente. Se valorará en los postulantes su: 1. Compromiso con la Identidad Católica. 2. Conocimiento, identificación y compromiso con la misión de la UCB, en el marco de los postulados de la doctrina social de la Iglesia Católica. 3. Conocimiento de los contenidos: Fundamentos y álgebra, Ecuaciones e inecuaciones, Funciones y gráficas, 4. Exponenciales y logaritmo, Trigonometría, Geometría y medición . 5. Conocimiento en el manejo de la Plataforma LMS de la Universidad Católica Boliviana “San Pablo” 6.…",
       "publicada": "2026-12-09",
       "fecha_limite": "2026-12-14",
-      "detalle_leido": 2,
+      "detalle_leido": 3,
       "primera_vez": "2026-12-24T00:21:04-04:00",
-      "ultima_vez": "2026-12-24T07:08:04-04:00",
+      "ultima_vez": "2026-12-24T07:18:20-04:00",
       "tambien_en": [],
       "estado": "cerrada",
       "dias_restantes": null,
-      "nueva": true
+      "nueva": true,
+      "plazo_texto": "…serán recibidas en el siguiente formulario electrónico: https://forms.gle/4s6YhNQDM7yAir2K7 hasta el lunes 14 de diciembre"
     },
     {
       "id": "c175e3d86b7f2ae1",
@@ -3749,12 +3793,13 @@
       "publicada": "2026-11-25",
       "fecha_limite": "2026-12-18",
       "primera_vez": "2026-12-24T00:21:04-04:00",
-      "ultima_vez": "2026-12-24T07:08:04-04:00",
+      "ultima_vez": "2026-12-24T07:18:20-04:00",
       "tambien_en": [],
       "estado": "cerrada",
       "dias_restantes": null,
       "nueva": true,
-      "detalle_leido": 2
+      "detalle_leido": 3,
+      "plazo_texto": "…Universitaria), desde forma impostergable, Se publicará las solicitudes aceptadas hasta el día viernes 18 de diciembre de 2026"
     },
     {
       "id": "c33bbda80c4d4e5e",
@@ -3771,13 +3816,14 @@
       "resumen": "CONV-ADM-ESPECIAL-MERITO-ACADEMICO-OLIMPIADAS CONV-ADM-ESPECIAL-MERITO-DEPORTIVO UNIVERSIDAD TÉCNICA DE ORURO FACULTAD NACIONAL DE INGENIERÍA PRIMERA CONVOCATORIA ADMISIÓN ESPECIAL POR MERITO ACADÉMICO SEM 2027/1 ANA E N Í FACULTAD NACIONAL DE INGENJERÍA La Facultad Nacional de Ingeniería, dependiente de la Universidad Técnica de Oruro, en sujeción a la Resolución N* 08/2011 emitida por el Honorable Consejo Facultativo en fecha 18 de enero de 2011, que establece la Admisión por MERITO ACADÉMICO a la Facultad Nacional de Ingeniería; y en apego a la Resolución Rectoral N* 553/2013 de fecha 8 de julio de 2013, que norma la Admisión Especial de Bachilleres Ganadores de las OLIMPIADAS CIENTÍFICAS y la resolución H.C.F. No. 641 de la F.N.]., convoca alos BACHILLERES GANADORES de las OLIMPIADAS DE CIENCIA TECNOLOGÍA, FACULTAD NACIONAL DE INGENIERÍA Gestión 2026, de Matemática, Química, Física, Astronomía y Astrofísica, Biología, Geografía, Programación, Robótica, Redes y Ciberseguridad, Medio Ambiente, Energías y Makers; así como la IV Versión de la Feria de Ingeniería Eléctrica y Electrónica y el IV Encuentro Tecnológico Mecatrónico solicitar el INGRESO DIRECTO, a una de las Carreras o…",
       "publicada": "2026-11-25",
       "fecha_limite": "2026-12-18",
-      "detalle_leido": 2,
+      "detalle_leido": 3,
       "primera_vez": "2026-12-24T00:21:04-04:00",
-      "ultima_vez": "2026-12-24T07:08:04-04:00",
+      "ultima_vez": "2026-12-24T07:18:20-04:00",
       "tambien_en": [],
       "estado": "cerrada",
       "dias_restantes": null,
-      "nueva": true
+      "nueva": true,
+      "plazo_texto": "…Universitaria), desde forma impostergable, Se publicará las solicitudes aceptadas hasta el día viernes 18 de diciembre de 2026"
     },
     {
       "id": "5a8e51e2e631916f",
@@ -3794,13 +3840,14 @@
       "resumen": "UNIVERSIDAD CATÓLICA BIO IPISVACASNEA LA PLATA - SUCRE Convocatoria Docente Carrera de INGENERÍA EN SISTEMAS POSTULA Y FORMA PARTE DEL PLANTEL ACADEMICO. POSTULACIÓN ABIERTA Postulaciones hasta: 10 de diciembre de 2026 (8) Presentación de documentos de forma virtual ASIGNATURAS: . Contabilidad Básica . Gerencia de Operaciones y Tecnología e Business Inteligence e Investigación de Mercados + Derecho Empresarial",
       "publicada": "2026-11-23",
       "fecha_limite": "2026-12-10",
-      "detalle_leido": 2,
+      "detalle_leido": 3,
       "primera_vez": "2026-12-24T00:21:04-04:00",
-      "ultima_vez": "2026-12-24T07:08:04-04:00",
+      "ultima_vez": "2026-12-24T07:18:20-04:00",
       "tambien_en": [],
       "estado": "cerrada",
       "dias_restantes": null,
-      "nueva": true
+      "nueva": true,
+      "plazo_texto": "…INGENERÍA EN SISTEMAS POSTULA Y FORMA PARTE DEL PLANTEL ACADEMICO. POSTULACIÓN ABIERTA Postulaciones hasta: 10 de diciembre de 2026"
     },
     {
       "id": "c3703fe0dfc49d35",
@@ -3817,13 +3864,14 @@
       "resumen": "UNIVERSIDAD CATÓLICA BIONIFISVIASINDA LA PLATA - SUCRE Docente Postulación abierta Postulaciones hasta: 10 de diciembre de 2026 Presentación de documentos de forma virtual (1) (Y ASIGNATURAS: e Contabilidad Básica . Gerencia de Operaciones y Tecnología +. Business Inteligence e Investigación de Mercados e Derecho Empresarial",
       "publicada": "2026-11-21",
       "fecha_limite": "2026-12-10",
-      "detalle_leido": 2,
+      "detalle_leido": 3,
       "primera_vez": "2026-12-24T00:21:04-04:00",
-      "ultima_vez": "2026-12-24T07:08:04-04:00",
+      "ultima_vez": "2026-12-24T07:18:20-04:00",
       "tambien_en": [],
       "estado": "cerrada",
       "dias_restantes": null,
-      "nueva": true
+      "nueva": true,
+      "plazo_texto": "…UNIVERSIDAD CATÓLICA BIONIFISVIASINDA LA PLATA - SUCRE Docente Postulación abierta Postulaciones hasta: 10 de diciembre de 2026"
     },
     {
       "id": "323b1df66b57f981",
@@ -3841,11 +3889,12 @@
       "publicada": "2026-11-20",
       "fecha_limite": "2026-12-10",
       "primera_vez": "2026-12-24T00:21:04-04:00",
-      "ultima_vez": "2026-12-24T07:08:04-04:00",
+      "ultima_vez": "2026-12-24T07:18:20-04:00",
       "tambien_en": [],
       "estado": "cerrada",
       "dias_restantes": null,
-      "nueva": true
+      "nueva": true,
+      "plazo_texto": "…original cuando esta les sea solicitada. PLAZO DE POSTULACIÓN La fecha límite de presentación es el jueves 10 de diciembre de 2026"
     },
     {
       "id": "aeb4d6348bb1eda5",
@@ -3863,11 +3912,12 @@
       "publicada": "2026-11-20",
       "fecha_limite": "2026-12-10",
       "primera_vez": "2026-12-24T00:21:04-04:00",
-      "ultima_vez": "2026-12-24T07:08:04-04:00",
+      "ultima_vez": "2026-12-24T07:18:20-04:00",
       "tambien_en": [],
       "estado": "cerrada",
       "dias_restantes": null,
-      "nueva": true
+      "nueva": true,
+      "plazo_texto": "…original cuando esta les sea solicitada. PLAZO DE POSTULACIÓN La fecha límite de presentación es el jueves 10 de diciembre de 2026"
     },
     {
       "id": "dc912cd9ba92fbdc",
@@ -3885,11 +3935,12 @@
       "publicada": "2026-11-20",
       "fecha_limite": "2026-12-10",
       "primera_vez": "2026-12-24T00:21:04-04:00",
-      "ultima_vez": "2026-12-24T07:08:04-04:00",
+      "ultima_vez": "2026-12-24T07:18:20-04:00",
       "tambien_en": [],
       "estado": "cerrada",
       "dias_restantes": null,
-      "nueva": true
+      "nueva": true,
+      "plazo_texto": "…original cuando esta les sea solicitada. PLAZO DE POSTULACIÓN La fecha límite de presentación es el jueves 10 de diciembre de 2026"
     },
     {
       "id": "e5b2a17b33c2a0f8",
@@ -3907,11 +3958,60 @@
       "publicada": "2026-11-20",
       "fecha_limite": "2026-12-10",
       "primera_vez": "2026-12-24T00:21:04-04:00",
-      "ultima_vez": "2026-12-24T07:08:04-04:00",
+      "ultima_vez": "2026-12-24T07:18:20-04:00",
       "tambien_en": [],
       "estado": "cerrada",
       "dias_restantes": null,
-      "nueva": true
+      "nueva": true,
+      "plazo_texto": "…cuando esta les sea solicitada. PLAZO DE POSTULACIÓN La fecha límite de presentación es el día jueves 10 de diciembre de 2026"
+    },
+    {
+      "id": "11e02c7bf5586213",
+      "titulo": "ADENDA CONVOCATORIA 02-2026 BECAS TRABAJO",
+      "universidad": "Universidad Autónoma Juan Misael Saracho",
+      "sigla": "UAJMS",
+      "departamento": "Tarija",
+      "tipo_universidad": "publica",
+      "categoria": "becas",
+      "origen": "web",
+      "fuente": "www.uajms.edu.bo",
+      "url": "https://www.uajms.edu.bo/blog/adenda-convocatoria-02-2026-becas-trabajo/",
+      "imagen": null,
+      "resumen": "ADENDA CONVOCATORIA BECAS TRABAJO Descarga Compártelo en otras redes: Enviar un enlace a un amigo por correo electrónico (Se abre en una ventana nueva) Correo electrónico Comparte en Facebook (Se abre en una ventana nueva) Facebook Compartir en X (Se abre en una ventana nueva) X Imprimir (Se abre en una ventana nueva) Imprimir Compartir en Telegram (Se abre en una ventana nueva) Telegram Compartir en WhatsApp (Se abre en una ventana nueva) WhatsApp UNIVERSIDAD “JUAN MISAEL SARACHO” DIRECCION DE EXTENSION UNIVERSITARIA 1DH- ESTUDIANTIL “Con Etica y Responsabilidad Social” ADENDA A CONVOCATORIA N? 02/2026 BECA TRABAJO UNIVERSIDAD AUTONOMA JUAN MISAEL SARACHO En referencia a la convocatoria N%02/2026 de fecha 21 de octubre 2026 se emite la presente adenda a solicitud de la Federación Universitaria Local (por existir imprevistos con la emisión de cierta documentación requerida), con la finalidad de modificar dos puntos de la convocatoria referente a la adjudicación y el plazo de la siguiente manera. ADJUDICACION: Aquellos estudiantes que se adjudiquen a la Beca Trabajo deberán cumplir con las tareas y funciones en las unidades requirentes, con sus servicios a medio tiempo en la labor…",
+      "publicada": "2026-10-26",
+      "fecha_limite": "2026-10-26",
+      "detalle_leido": 3,
+      "primera_vez": "2026-12-24T00:21:04-04:00",
+      "ultima_vez": "2026-12-24T07:18:20-04:00",
+      "tambien_en": [],
+      "estado": "cerrada",
+      "dias_restantes": null,
+      "nueva": true,
+      "plazo_texto": "…supervisión del Encargado del área. PLAZO: El plazo de la presentación de los documentos se amplía hasta el 26 de octubre del 2026"
+    },
+    {
+      "id": "71cd538fb9d23aa4",
+      "titulo": "Convocatoria N%02/2026 de fecha 21 de octubre 2026 se emite la presente adenda a solicitud de la Federación Universitaria Local...",
+      "universidad": "Universidad Autónoma Juan Misael Saracho",
+      "sigla": "UAJMS",
+      "departamento": "Tarija",
+      "tipo_universidad": "publica",
+      "categoria": "becas",
+      "origen": "web",
+      "fuente": "www.uajms.edu.bo",
+      "url": "https://www.uajms.edu.bo/wp-content/uploads/2026/10/Adenda-convocatoria-02.2026.pdf",
+      "imagen": null,
+      "resumen": "UNIVERSIDAD “JUAN MISAEL SARACHO” DIRECCION DE EXTENSION UNIVERSITARIA 1DH- ESTUDIANTIL “Con Etica y Responsabilidad Social” ADENDA A CONVOCATORIA N? 02/2026 BECA TRABAJO UNIVERSIDAD AUTONOMA JUAN MISAEL SARACHO En referencia a la convocatoria N%02/2026 de fecha 21 de octubre 2026 se emite la presente adenda a solicitud de la Federación Universitaria Local (por existir imprevistos con la emisión de cierta documentación requerida), con la finalidad de modificar dos puntos de la convocatoria referente a la adjudicación y el plazo de la siguiente manera. ADJUDICACION: Aquellos estudiantes que se adjudiquen a la Beca Trabajo deberán cumplir con las tareas y funciones en las unidades requirentes, con sus servicios a medio tiempo en la labor desde su designación hasta el 24 de diciembre de la presente gestión y estará bajo la supervisión del Encargado del área. PLAZO: El plazo de la presentación de los documentos se amplía hasta el 26 de octubre del 2026 hasta horas 19:00 pm, en la Secretaría de Gestión Administrativa y Financiera. $ Tarija 26 de octubre del 2026 dd Pron rr rro rero. M.Sc. Lic. Paul Bejarano Carrasco Ph.D. Javier Blades Pacheco SECRETARIO GESTION ADM. Y SECRETARIO DE…",
+      "publicada": "2026-10-26",
+      "fecha_limite": "2026-10-26",
+      "detalle_leido": 3,
+      "primera_vez": "2026-12-24T00:21:04-04:00",
+      "ultima_vez": "2026-12-24T07:18:20-04:00",
+      "tambien_en": [],
+      "estado": "cerrada",
+      "dias_restantes": null,
+      "nueva": true,
+      "plazo_texto": "…supervisión del Encargado del área. PLAZO: El plazo de la presentación de los documentos se amplía hasta el 26 de octubre del 2026"
     },
     {
       "id": "892d9dab7a4a4058",
@@ -3928,13 +4028,14 @@
       "resumen": "convocatoria-17 UNIVERSIDAD TÉCNICA DE ORURO FACULTAD NACIONAL DE INGENIERÍA CONVOCATORIA A EXAMEN DE SUFICIENCIA FACULTAD NACIONAL DE INGENIERÍA La Facultad Nacional de Ingeniería en cumplimiento al Reglamento de Admisión Docente, Resolución H. C. U. N* 50/89 y Resolución del H. C. F. N* 572/2026 y H.C.C-B. N* 109/2026. convoca a EXAMEN DE SUFICIENCIA, para el Semestre 2027/1, dirigido a profesionales en Ingeniería, para optar el cargo de DOCENTE TIEMPO HORARIO en la siguiente asignatura: DEPARTAMENTO DE QUIMICA CICLO BASICO F,N.1 10 QMC 1100 — | QUIMICA GENERAL [17 Hrs/Semana | “| DEDICACIÓN TIEMPO HORARIO REQUISITOS 1. Solicitud de Admisión a EXAMEN DE SUFICIENCIA, dirigida al señor Decano de la Facultad Nacional de Ingeniería, previo pago DERECHO DE POSTULACIÓN A DOCENCIA UNIVERSITARIA. en el Tesoro Universitario. 2. Fotocopia Legalizada del Título en Provisión Nacional. expedido por una Universidad del Sisterna de la Universidad Boliviana. 3. Fotocopia Legalizada del Diploma Académico, expedido por una Universidad del Sistema de la Universidad Boliviana. 4. Currículum vítae documentado y ordenado de acuerdo al Art. 18 del Reglamento de Admisión Docente (Resolución HCU N*…",
       "publicada": "2026-10-14",
       "fecha_limite": "2026-11-03",
-      "detalle_leido": 2,
+      "detalle_leido": 3,
       "primera_vez": "2026-12-24T00:21:04-04:00",
-      "ultima_vez": "2026-12-24T07:08:04-04:00",
+      "ultima_vez": "2026-12-24T07:18:20-04:00",
       "tambien_en": [],
       "estado": "cerrada",
       "dias_restantes": null,
-      "nueva": true
+      "nueva": true,
+      "plazo_texto": "…de la Facultad Nacional de Ingeniería (Ciudad Universitaria). desde el Jueves 15 de octubre al martes 3 de noviembre de 2026"
     },
     {
       "id": "ab3446ae47cdc04c",
@@ -3951,13 +4052,14 @@
       "resumen": "CONVOCATORIA BECAS SEMESTRE 1-2027 La Sede La Paz de la Universidad Católica Boliviana “San Pablo” convoca a los estudiantes interesados a presentar su postulación, correspondiente al semestre 1-2027, a cualquiera de las becas especificadas en la presente convocatoria. REQUISITOS GENERALES PARA POSTULAR A LAS BECAS Para postular a alguna de las becas que contempla la presente convocatoria, además de los requisitos específicos para cada tipo de beca, los requisitos generales que el estudiante debe cumplir son: a) Ser estudiante regular y estar inscrito en el semestre académico para el que se solicita la beca dentro del plazo establecido. b) No tener inhabilitaciones ni reprobaciones de asignaturas en el periodo académico anterior ni haber realizado abandono total. c) No tener ninguna obligación económica pendiente con la Universidad. d) No haber culminado previamente ninguna otra carrera, en la U.C.B. u otra Universidad. e) Cumplir con las obligaciones establecidas para cada tipo de beca. f) No haber sido sancionado como consecuencia de procesos sumarios o disciplinarios por la Universidad, ni tener antecedentes públicos de conducta reprochable. El no cumplimiento de alguno de los…",
       "publicada": "2026-10-13",
       "fecha_limite": "2026-10-30",
-      "detalle_leido": 2,
+      "detalle_leido": 3,
       "primera_vez": "2026-12-24T00:21:04-04:00",
-      "ultima_vez": "2026-12-24T07:08:04-04:00",
+      "ultima_vez": "2026-12-24T07:18:20-04:00",
       "tambien_en": [],
       "estado": "cerrada",
       "dias_restantes": null,
-      "nueva": true
+      "nueva": true,
+      "plazo_texto": "…DE POSTULACIÓN Las postulaciones a las becas podrán efectuarse desde el lunes 12 de octubre hasta el viernes 30 de octubre"
     },
     {
       "id": "9f050b46643013fe",
@@ -3992,17 +4094,18 @@
       "origen": "web",
       "fuente": "lpz.ucb.edu.bo",
       "url": "https://lpz.ucb.edu.bo/convocatoria-funtec-2026/",
-      "imagen": "https://lpz.ucb.edu.bo/wp-content/uploads/2026/10/WEB-Carrusel-copia-1024x287.webp",
+      "imagen": "https://lpz.ucb.edu.bo/wp-content/uploads/2026/10/WEB-Carrusel-copia.webp",
       "resumen": "Convocatoria FUNTEC 2026 Oct 1, 2026 Convocatoria Bases Funtec Página web FUNCTEC 2026 La Facultad de Ingeniería de la Universidad Católica Boliviana San Pablo, Sede La Paz, convoca a sus estudiantes a participar de la XXIII Feria Universitaria de Ciencias y Tecnología “FUNCTEC” 2026. La Feria presentará diversos proyectos desarrollados durante los semestres 2-2025 y 1-2026 por grupos de estudiantes, sociedades científicas y estudiantes de Taller de Grado, bajo la orientación de docentes tutores de la Facultad de Ingeniería. Los proyectos participantes estarán enmarcados en las siguientes áreas: Ciencias Básicas, Ingeniería Ambiental, Ingeniería Biomédica, Ingeniería Bioquímica y de Bioprocesos, Ingeniería Civil, Ingeniería de Sistemas, Ingeniería en Telecomunicaciones, Ingeniería Industrial, Ingeniería en Multimedia e Interactividad Digital, Ingeniería Mecatrónica e Ingeniería Química. XXIII FERIA UNIVERSITARIA DE CIENCIA Y TECNOLOGÍA “Roberto Carranza Estívariz” 2026 CONVOCATORIA La Facultad de Ingeniería de la Universidad Católica Boliviana San Pablo, Sede La Paz, convoca a sus estudiantes a participar de la X XIII Feria Universitaria de Ciencias y Tecnología “FUNCTEC” 2026. La…",
       "publicada": "2026-10-01",
       "fecha_limite": "2026-10-09",
-      "detalle_leido": 2,
+      "detalle_leido": 3,
       "primera_vez": "2026-12-24T00:21:04-04:00",
-      "ultima_vez": "2026-12-24T07:08:04-04:00",
+      "ultima_vez": "2026-12-24T07:18:20-04:00",
       "tambien_en": [],
       "estado": "cerrada",
       "dias_restantes": null,
-      "nueva": true
+      "nueva": true,
+      "plazo_texto": "…Ciencia y Tecnología “Roberto Carranza Estívariz\" FUNCTEC 2026 | OCT. 22 / COLISEO UCB INSCRÍBETE HASTA EL 9 DE OCTUBRE"
     },
     {
       "id": "c0b7175e14dce457",
@@ -4065,11 +4168,12 @@
       "publicada": "2026-09-08",
       "fecha_limite": "2026-10-02",
       "primera_vez": "2026-12-24T00:21:04-04:00",
-      "ultima_vez": "2026-12-24T07:08:04-04:00",
+      "ultima_vez": "2026-12-24T07:18:20-04:00",
       "tambien_en": [],
       "estado": "cerrada",
       "dias_restantes": null,
-      "nueva": true
+      "nueva": true,
+      "plazo_texto": "…📚💻 No dejes pasar esta oportunidad y envía tus textos a: 📩 culturayarte.lpz@ucb.edu.bo Tienes hasta el 2 de octubre"
     },
     {
       "id": "2f3f810be9f600f0",
@@ -4085,14 +4189,15 @@
       "imagen": null,
       "resumen": "CONVOCATORIA-CURSO-PROPEDEUTICOI-2-2026-1 CONVOCATORIA CURSO PROPEDÉUTICO 2026/2 FACULTAD NACIONAL DE INGENIERÍA (SEMESTRE 2026/2) La Facultad Nacional de Ingeniería dependiente de la Universidad Técnica de Oruro, Convoca al CURSO PROPEDÉUTICO SEM 2026/2 , para estudiantes de 6o de Secundaria, interesados en proseguir sus estudios superiores en la Facultad Nacional de Ingeniería, en sus diferentes Carreras y programas. INSCRIPCIONES CURSO PROPEDÉUTICO:  A partir del 03 de agosto al 15 de septiembre de 2026 (Hrs. 16:00 p.m.) DURACIÓN DEL CURSO PROPEDÉUTICO:  Del 01 de septiembre al 15 de diciembre de 2026 MONTOS A PAGAR COLEGIOS EN GENERAL Bs. 653.00 o Bs. 600.00 (Derecho a Examen de Ingreso) o Bs. 50.00 (Pago por guía Académica; según Resolución Rectoral No 456/2022) o Bs. 1.00 (Pago Formulario) REQUISITOS PARA LA INSCRIPCIÓN:  Ficha de Inscripción (vía Internet); página: www.uto.edu.bo (Link postulante).  Fotocopia simple Cédula de Identidad o Libreta de Servicio Militar o Pasaporte.  Fotocopia simple de Diploma de Bachiller.  Fotocopia simple de libreta de 5o de Secundaria (si fuese el caso)  Pago por derecho al Curso Propedéutico (Tesoro Universitario, 6 de octubre y…",
       "publicada": "2026-08-12",
-      "fecha_limite": "2026-12-15",
-      "detalle_leido": 2,
+      "fecha_limite": "2026-09-15",
+      "detalle_leido": 3,
       "primera_vez": "2026-12-24T00:21:04-04:00",
-      "ultima_vez": "2026-12-24T07:08:04-04:00",
+      "ultima_vez": "2026-12-24T07:18:20-04:00",
       "tambien_en": [],
       "estado": "cerrada",
       "dias_restantes": null,
-      "nueva": true
+      "nueva": true,
+      "plazo_texto": "…en sus diferentes Carreras y programas. INSCRIPCIONES CURSO PROPEDÉUTICO:  A partir del 03 de agosto al 15 de septiembre de 2026"
     },
     {
       "id": "17af976c7d87b5a9",
@@ -4109,13 +4214,14 @@
       "resumen": "ón | UNIVERSIDAD | CATÓLICA | BOLIVIANA ESSCIDA CANONICAMENTE POR LA SANTA SLOT DESOL 2023 Convoca a presentar trabajos para la revista ¡encia AÑO: 57 últuro de la Universidad Católica Boliviana “San Pablo\" sede La Paz, cuyo tema es: BOLIVIA DESDE SUS BORDES: OTRAS MIRADAS La fecha limite para recepción de los artículos es el viernes 28 de agosto 2026 : Deberán remitirse por correo electrónico a la dirección: cienciayculturaucoogmail.com",
       "publicada": "2026-08-10",
       "fecha_limite": "2026-08-28",
-      "detalle_leido": 2,
+      "detalle_leido": 3,
       "primera_vez": "2026-12-24T00:21:04-04:00",
-      "ultima_vez": "2026-12-24T07:08:04-04:00",
+      "ultima_vez": "2026-12-24T07:18:20-04:00",
       "tambien_en": [],
       "estado": "cerrada",
       "dias_restantes": null,
-      "nueva": true
+      "nueva": true,
+      "plazo_texto": "…es: BOLIVIA DESDE SUS BORDES: OTRAS MIRADAS La fecha limite para recepción de los artículos es el viernes 28 de agosto 2026"
     },
     {
       "id": "528489021ff12d42",
@@ -4132,13 +4238,14 @@
       "resumen": "_) y y X Conferencia Internacional de Gestión Administrativa y Financiera en las Instituciones de TOWARDS SUSTAINABLE F nent ancial Manager GEFINES Educación Superior Sucre, Bolivia, 2026 Q Lugar: Universidad Mayor, Real y Pontificia de San Francisco Xavier de Chuquisaca Salón Auditorio del Instituto Experimental de Biología, calle Dalence N* 235 Fecha: 17, 18 y 19 de agosto del 2026 $ Ciudad: Sucre, Bolivia Modalidad: Presencial Inscripciones (QR) hasta el 10 de agosto Plazas limitadas * Dirigida a docentes, investigadores y administrativos del Sistema de la Universidad Boliviana, vinculados con los temas de la Conferencia. e Certificados con valor curricular, con una asistencia mínima del 80 %. Se otorgará licencia en los horarios de la Conferencia + Costo de insripción: Bs. 100 destinado a material y certificado TEMÁTICAS Y SUBTEMAS ASOCIADOS Expositores de España, Colombia, Argentina y Bolivia Transformación digital/inteligencia artificial en la gestión universitaria Gobernanza digital y analítica de datos para la toma de decisiones universitarias. Aplicaciones de inteligencia artificial en procesos administrativos universitarios. Transformación digital de la gestión…",
       "publicada": "2026-08-03",
       "fecha_limite": "2026-08-10",
-      "detalle_leido": 2,
+      "detalle_leido": 3,
       "primera_vez": "2026-12-24T00:21:04-04:00",
-      "ultima_vez": "2026-12-24T07:08:04-04:00",
+      "ultima_vez": "2026-12-24T07:18:20-04:00",
       "tambien_en": [],
       "estado": "cerrada",
       "dias_restantes": null,
-      "nueva": true
+      "nueva": true,
+      "plazo_texto": "…17, 18 y 19 de agosto del 2026 $ Ciudad: Sucre, Bolivia Modalidad: Presencial Inscripciones (QR) hasta el 10 de agosto"
     },
     {
       "id": "8b4e1d1155f82038",
@@ -4155,13 +4262,14 @@
       "resumen": "convocatoria-9 UNIVERSIDAD TÉCNICA DE ORURO FACULTAD CIENCIAS DE LA SALUD VICEDECANATO FACULTAD CIENCIAS DE LA SALUD CONVOCATORIA A CONCURSO DE MÉRITOS PARA ADMISIÓN DE DOCENTES CURSO PRE-UNIVERSITARIO CARRERAS DE MEDICINA, ENFERMERÍA, ODONTOLOGÍA GESTIÓN ACADÉMICA 2026 La Facultad de Ciencias de la Salud, dependiente de la Universidad Técnica de Oruro. en cumplimiento al Reglamento de Admisión docente y de acuerdo a Resolución H.C.F. No 179/2026, convoca a CONCURSO DE MÉRITOS para admisión de Docentes para el curso Pre- Universitario Semipresencial para las, Carreras de Medicina-Enfermeria, Odontología en las siguientes asignaturas: REQUISITOS 1) Solicitud de admisión a Concurso de Méritos dirigida al señor Decano de la Facultad Ciencias de la Salud. previo pago por derecho de postulación en el Tesoro Universitario y Tramite B, mencionando la asignatura y la Carrera a la que postula. 2) Fotocopia legalizada del Diploma Académico y Titulo en Provisión Nacional otorgado por la Universidad perteneciente al Sistema 3) Fotocopia legalizada de certificación de Estudios de Postgrado en Educación Superior expedido por una Universidad Autónoma del 4) Currículum Vitae, documentado,…",
       "publicada": "2026-07-29",
       "fecha_limite": "2026-08-20",
-      "detalle_leido": 2,
+      "detalle_leido": 3,
       "primera_vez": "2026-12-24T00:21:04-04:00",
-      "ultima_vez": "2026-12-24T07:08:04-04:00",
+      "ultima_vez": "2026-12-24T07:18:20-04:00",
       "tambien_en": [],
       "estado": "cerrada",
       "dias_restantes": null,
-      "nueva": true
+      "nueva": true,
+      "plazo_texto": "…Información y Comunicación ( Deseable) La recepción de documentos se efectuará a partir de la fecha hasta el 20 de agosto del año 2026"
     },
     {
       "id": "da4e121c89e0c686",
@@ -4178,13 +4286,14 @@
       "resumen": "convocatoria-10 ] UNIVERSIDAD TÉCNICA DE ORURO FACULTAD CIENCIAS DE LA SALUD SN VICEDECANATO CURSO PREUNIVERSITARIO CARRERAS MEDICINA-ENFERMERÍA-ODONTOLOGÍA - PROGRAMA DE NUTRICION Y DIETETICA GESTIÓN ACADÉMICA 2026 La Facultad de Ciencias de la Salud, en cumplimiento al Reglamento de Admisión estudiantil y de acuerdo con la Resolución H.C.F Ne 178/2026 convaca a mscnpciones al Curso Preuniwersitano Semipresencial drigida a bachilleres de la gestión 2025 y antenores, interesados en proseguir estudios supenores en las Carreras de Medina, Enfermeria, Odontologia y Programa de Nutrición y Dietética Serán admitidos como estudiantes regulares los mejores promedios de aprobación en las siguientes asignaturas 2- NUTRICIÓN | 3 - BIOLOGÍA CELULAR | E - SOPORTE BASICO | REQUISITOS 1. FOTOCOPIA SIMPLE DEL DIPLOMA DE BACHILLER O LIBRETA DE SEXTO DE SECUNDARIA FOTOCOPIA SIMPLE DE CÉDULA DE IDENTIDAD UNA FOTOGRAFÍA 4X4 A COLOR FONDO ROJO ( SIN RETOQUE NI ANTEOJOS) COMPROBANTE POR LA SUMA DE 850 Bs. (OCHOCIENTOS CINCUENTA 00/100 BOLIVIANOS) POR CONCEPTO DE PAGO D EL COSTO DE INSCRIPCIÓN PARA ESTUDIANTES EXTRANJEROS, ES DE $us 300 (TRESCIENTOS 00/100 DÓLARES SP másp Podrán Cancelar por QR EN LA…",
       "publicada": "2026-07-29",
       "fecha_limite": "2026-08-21",
-      "detalle_leido": 2,
+      "detalle_leido": 3,
       "primera_vez": "2026-12-24T00:21:04-04:00",
-      "ultima_vez": "2026-12-24T07:08:04-04:00",
+      "ultima_vez": "2026-12-24T07:18:20-04:00",
       "tambien_en": [],
       "estado": "cerrada",
       "dias_restantes": null,
-      "nueva": true
+      "nueva": true,
+      "plazo_texto": "…DE LA FACULTAD CIENCIAS DE LA SALUD so Las inscripciones se recibirán a partir de la fecha hasta el 21 de agosto de 2026"
     }
   ]
 }

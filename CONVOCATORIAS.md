@@ -1,6 +1,6 @@
 # Convocatorias universitarias de Bolivia
 
-Actualizado: **2026-12-24 07:08** (hora de Bolivia) · 182 en total · 30 abiertas con fecha · 182 nuevas en 24 h
+Actualizado: **2026-12-24 07:18** (hora de Bolivia) · 180 en total · 27 abiertas con fecha · 180 nuevas en 24 h
 
 > La fecha límite se detecta automáticamente. Confírmala siempre en el enlace original.
 
@@ -8,18 +8,17 @@ Actualizado: **2026-12-24 07:08** (hora de Bolivia) · 182 en total · 30 abiert
 
 | Universidad | Convocatoria | Tipo | Cierra | Origen |
 |---|---|---|---|---|
-| UAJMS | 🆕 [ADENDA CONVOCATORIA 02-2026 BECAS TRABAJO](https://www.uajms.edu.bo/blog/adenda-convocatoria-02-2026-becas-trabajo/) | becas | 2026-12-24 | web |
-| UAJMS | 🆕 [Convocatoria N%02/2026 de fecha 21 de octubre 2026 se emite la presente adenda a solicitud de la Federación Universitaria Local...](https://www.uajms.edu.bo/wp-content/uploads/2026/10/Adenda-convocatoria-02.2026.pdf) | becas | 2026-12-24 | web |
 | UAGRM | 🆕 [LA FICCT INFORMA: INSCRIPCIONES AL CUP I-2027 Y CANAL OFICIAL DE COMUNICACIÓN ESTUDIANTIL](https://www.uagrm.edu.bo/noticias/-2027-_bcf71a) | admision | 2027-01-07 | web |
 | UCB | 🆕 [Convocatoria de Becas Internas y Apoyos Institucionales 1-2027](https://cba.ucb.edu.bo/convocatoria-de-becas-internas-y-apoyos-institucionales-1-2027/) | becas | 2027-01-08 | web |
 | USFX | 🆕 [Convocatoria Bachilleres1](https://usfx.bo/wp-content/uploads/2026/12/Convocatoria-Bachilleres1.jpeg) | admision | 2027-01-15 | web |
 | UTO | 🆕 [CONVOCATORIAS DE ADMISION ESPECIAL 2027 – EXCELENCIA ACADEMICA Y MERITO ACADEMICO](https://www.uto.edu.bo/convocatoria-48/) | admision | 2027-01-19 | web |
-| UTO | 🆕 [CONV. CURSO PREUNIVERSITARIO SEGUNDO TURNO – FAU 2027](https://www.uto.edu.bo/convocatoria-90/) | admision | 2027-01-20 | web |
 | UTO | 🆕 [CONV. EXAMEN INGRESO DIRECTO – FAU ORURO – GESTION 2027](https://www.uto.edu.bo/convocatoria-92/) | admision | 2027-01-22 | web |
 | UTO | 🆕 [CONV EXAMEN DE INGRESO DIRECTO BAJO LA MODALIDAD DE EXAMEN ESCRITO Y CURSO DE ORIENTACIÓN – GESTIÓN 2027 F.D.C.P.S.](https://www.uto.edu.bo/convocatoria-98/) | admision | 2027-01-26 | web |
 | UTO | 🆕 [CONV EXAMEN DE INGRESO DIRECTO BAJO LA MODALIDAD DE EXAMEN ESCRITO Y CURSO DE ORIENTACIÓN – GESTIÓN 2027](https://www.uto.edu.bo/convocatoria-97/) | admision | 2027-01-26 | web |
+| UTO | 🆕 [La Facultad Nacional de Ingeniería lanza sus convocatorias de admisión para el semestre 1/2027](https://www.uto.edu.bo/la-facultad-nacional-de-ingenieria-lanza-sus-convocatorias-de-admision-para-el-semestre-1-2027/) | admision | 2027-01-26 | web |
 | USFX | 🆕 [CONVOCATORIA EXAMEN DE ADMISIÓN GESTIÓN 2027-1/2027 UMRPSFXCH.](https://usfx.bo/2026/12/09/convocatoria-examen-de-admision-gestion-2027-1-2027-umrpsfxch/) | admision | 2027-01-26 | web |
 | UTO | 🆕 [CONVOCATORIA CURSO VESTIBULAR Y EXAMEN DE INGRESO FNI – I/2027](https://www.uto.edu.bo/convocatoria-50/) | admision | 2027-01-26 | web |
+| UTO | 🆕 [CONVOCATORIA CURSO VESTIBULAR 2027](https://www.uto.edu.bo/wp-content/uploads/2026/11/CONVOCATORIA-CURSO-VESTIBULAR-2027.docx) | admision | 2027-01-26 | web |
 | UTO | 🆕 [CONV EXAMEN DE INGRESO DIRECTO – FDCPS CARRERA CIENCIA POLITICA Y GESTION PUBLICA – GESTION 2027](https://www.uto.edu.bo/convocatoria-95/) | admision | 2027-01-28 | web |
 | UTO | 🆕 [CONV EXAMEN DE INGRESO DIRECTO – FDCPS CARRERA DE PSICOLOGIA – GESTION 2027](https://www.uto.edu.bo/convocatoria-93/) | admision | 2027-01-28 | web |
 | UTO | 🆕 [CONV EXAMEN DE INGRESO DIRECTO – FDCPS CARRERA DE PSICOLOGIA – PROFESIONALES/EGRESADOS 2027](https://www.uto.edu.bo/convocatoria-96/) | admision | 2027-01-28 | web |
@@ -32,10 +31,8 @@ Actualizado: **2026-12-24 07:08** (hora de Bolivia) · 182 en total · 30 abiert
 | UMSA | 🆕 [Prueba de Suficiencia Académica Facultad de Humanidades y Ciencias de la Educación Gestión I/2027 P.S.A. - CARRERA DE CIENCIAS DE ](https://convocatorias.umsa.bo/convocatorias-vigentes/-/asset_publisher/qfkIadLzQGwG/content/p-s-a-carrera-de-ciencias-de-la-informacion-ciencias-de-la-educacion-filosofia-historia-literatura-linguistica-e-idiomas-y-la-unidad-academica-viacha-) | admision | 2027-02-05 | web |
 | UMSA | 🆕 [Prueba de Suficiencia Académica Facultad de Arquitectura, Artes Diseño y Urbanismo Gestión I/2027 P.S.A. - CARRERAS DE ARQUITECTUR](https://convocatorias.umsa.bo/convocatorias-vigentes/-/asset_publisher/qfkIadLzQGwG/content/p-s-a-carreras-de-arquitectura-artes-plasticas-y-diseno-grafico) | admision | 2027-02-05 | web |
 | UMSA | 🆕 [Prueba de Suficiencia Académica Facultad de Tecnología P.S.A. - CARRERA DE AERONÁUTICA, CONSTRUCCIONES CIVILES, ELECTRICIDAD INDUS](https://convocatorias.umsa.bo/convocatorias-vigentes/-/asset_publisher/qfkIadLzQGwG/content/p-s-a-carrera-de-aeronautica-construcciones-civiles-electricidad-industrial-electronica-y-telecomunicaciones-electromecanica-geodesia-topografia-y-geo) | admision | 2027-02-05 | web |
-| USFX | 🆕 [Convocatoria Adm2](https://usfx.bo/wp-content/uploads/2026/12/Convocatoria-Adm2.jpeg) | admision | 2027-02-12 | web |
 | UMSA | 🆕 [CONVOCATORIA No 03/2026 SELECCIÓN Y CONCURSO DE MÉRITOS PARA POSTULANTES AL PROGRAMA DE POSTGRADO «DOCTORADO EN BIOCENCIAS»](https://dipgis.umsa.bo/?p=8507) | posgrado | 2027-02-26 | web |
 | UAJMS | 🆕 [CONVOCATORIA BECA COMEDOR 2027](https://www.uajms.edu.bo/blog/convocatoria-beca-comedor-2027/) | becas | 2027-02-26 | web |
-| UAJMS | 🆕 [CONVOCATORIA BECA COMEDOR 2027](https://www.uajms.edu.bo/wp-content/uploads/2026/12/CONVOCATORIA-BECA-COMEDOR-2027.pdf) | becas | 2027-02-26 | web |
 | UNIFRANZ | 🆕 [La BICeBé abre su décima edición al mundo y suma a estudiantes a la convocatoria nacional de diseño](https://unifranz.edu.bo/blog/la-bicebe-abre-su-decima-edicion-al-mundo-y-suma-a-estudiantes-a-la-convocatoria-nacional-de-diseno/) | otras | 2027-04-02 | web |
 | UMSA | 🆕 [Convocatorias Docentes - Estudiantiles](https://convocatorias.umsa.bo/inicio) | docentes | 2027-09-01 | web |
 
@@ -78,7 +75,6 @@ Actualizado: **2026-12-24 07:08** (hora de Bolivia) · 182 en total · 30 abiert
 | UTO | 🆕 [CONV. EXAMEN DE SUFICIENCIA – FCEFA A25446/4CH – GESTION 2027](https://www.uto.edu.bo/convocatoria-60/) | admision | — | web |
 | UTO | 🆕 [CONV. CONCURSO DE MERITOS – ECONOMIA E INGENIERIA COMERCIAL – FCEFA C15554 C25555 – GESTION 2027](https://www.uto.edu.bo/convocatoria-73/) | otras | — | web |
 | UPSA | 🆕 [Noticias UPSA 15/10/2026 UPSA entrega la Beca Honor a 24 bachilleres destacados de colegios de Santa Cruz Acceder](https://www.upsa.edu.bo/upsa-entrega-la-beca-honor-a-24-bachilleres-destacados-de-colegios-de-santa-cruz/) | becas | — | web |
-| UMSA | 🆕 [Sin convocatorias Por el momento no hay ninguna convocatoria disponible Espera a más información. Cuando se publiquen nuevas convo](https://convocatorias.umsa.bo/$article_url) | otras | — | web |
 | UABJB | 🆕 [Ingreso por Prueba de Suficiencia (P.S.A.)](https://www.uabjb.edu.bo/image/docs/) | admision | — | web |
 | MINEDU | 🆕 [ARTÍCULO 1.- (APROBACIÓN).I. Aprobar la Convocatoria del “1er Certamen de Ensayo Académico para Estudiantes con Talento Extraordin](https://www.minedu.gob.bo/index.php?option=com_content&view=article&id=8433&catid=192&Itemid=712) | admision | — | web |
 | UTO | 🆕 [CONV. EXAMEN DE SUFICIENCIA – FCEFA A10361/3D1 – GESTION 2027](https://www.uto.edu.bo/convocatoria-61/) | admision | — | web |
@@ -86,14 +82,16 @@ Actualizado: **2026-12-24 07:08** (hora de Bolivia) · 182 en total · 30 abiert
 | UTO | 🆕 [CONV. EXAMEN DE SUFICIENCIA – FCEFA A10211/2CH – GESTION 2027](https://www.uto.edu.bo/convocatoria-58/) | admision | — | web |
 | UTO | 🆕 [CONV. EXAMEN DE SUFICIENCIA – FCEFA ADM DE EMPRESAS-MARKETING Y PUBLICIDAD – D26416/4D1 – GESTION 2027](https://www.uto.edu.bo/convocatoria-83/) | admision | — | web |
 | MINEDU | 🆕 [ARTÍCULO 1.- (APROBACIÓN). Aprobar la convocatoria del primer (1er) concurso nacional de proyectos transformadores "Nuestro centro](https://www.minedu.gob.bo/index.php?option=com_content&view=article&id=8537&catid=192&Itemid=712) | admision | — | web |
+| UMSS | 🆕 [Consultar la Convocatoria de Inicio de Trámite](https://disu.umss.edu.bo/) | admision | — | web |
+| UMSS | 🆕 [Convocatoria Abierta 2026 – Becas Google Career Launchpad](https://www.umss.edu.bo/convocatoria-abierta-2026-becas-google-career-launchpad/) | becas | — | web |
 | UMSA | 🆕 [Se prevé arrancar el curso prefacultativo en febrero y consolidar la carrera en el segundo semestre.](https://www.facebook.com/UMSAinformacion) | admision | — | facebook |
 | USFX | 🆕 [¡CONVOCATORIA DOCENTE EXTRAORDINARIO 2027!](https://www.facebook.com/FranciscoXavierCh) | docentes | — | facebook |
 | UPB | 🆕 [Con la Beca Julio León Prado, la UPB ofrece becas completas a estudiantes destacados de colegios fiscales y de convenio de toda Bo](https://www.facebook.com/UPBoficial) | becas | — | facebook |
 | UMSA | 🆕 [UMSA ABRE CUPOS DE INGRESO DIRECTO PARA BACHILLERES DE PROVINCIAS PACEÑAS](https://news.google.com/rss/articles/CBMiuwFBVV95cUxORFM2OW1KaDZKeGFfTUF2TDBvX2pzSDNIcTJlWWp1ZE5NWUJHeGc5RFBPV1ozVnpYdzBpYTZ1VEVIRmxoby1FTk1IaGFHT045RzhRdnd1dTk0cnhESnhJUjRMLXpWY1RvOG5vZTd5S18tYmlxOTBYMWM1U0tqOHdxZ0lGZkg2TUVKY2hWR1lsS3dnbnhkMDBwc3dLVmZQYUFOVnVtRUFuNFh1aUk2WmY0anZSRjlWN0hLaTJV?oc=5) | admision | — | noticias |
 | UTO | 🆕 [Convocatoria 92](https://www.uto.edu.bo/wp-content/uploads/2026/12/convocatoria-92.png) | otras | — | web |
 | UTO | 🆕 [Convocatoria 91](https://www.uto.edu.bo/wp-content/uploads/2026/12/convocatoria-91.png) | otras | — | web |
-| USFX | 🆕 [Convocatoria de postulación para los profesionales universitarios del Sistema de la Universidad Boliviana, Profesores de Estado,..](https://usfx.bo/wp-content/uploads/2026/12/Convocatoria-Adm1.jpeg) | docentes | — | web |
 | USFX | 🆕 [CONVOCATORIA ADMISIÓN MERITO DEPORTIVO 2027](https://usfx.bo/2026/12/09/convocatoria-admision-merito-deportivo-2027/) | admision | — | web |
+| USFX | 🆕 [Convocatoria Adm2](https://usfx.bo/wp-content/uploads/2026/12/Convocatoria-Adm2.jpeg) | admision | — | web |
 | USFX | 🆕 [Convocatoria Bachilleres 2](https://usfx.bo/wp-content/uploads/2026/12/Convocatoria-Bachilleres-2.jpeg) | admision | — | web |
 | UCB | 🆕 [Facultad de Ingeniería de la UCB La Paz impulsa dos proyectos de investigación seleccionados en la convocatoria FRICA 2026](https://lpz.ucb.edu.bo/facultad-de-ingenieria-de-la-ucb-la-paz-impulsa-dos-proyectos-de-investigacion-seleccionados-en-la-convocatoria-frica-2026/) | investigacion | — | web |
 | USFX | 🆕 [Convocatoria Admisión Especial (profesionales) Gestión 2027](https://usfx.bo/2026/12/09/convocatoria-admision-especial-profesionales-gestion-2027/) | admision | — | web |
@@ -125,8 +123,6 @@ Actualizado: **2026-12-24 07:08** (hora de Bolivia) · 182 en total · 30 abiert
 | UTO | 🆕 [Convocatoria 72](https://www.uto.edu.bo/wp-content/uploads/2026/11/convocatoria-72.png) | otras | — | web |
 | UNIFRANZ | 🆕 [A BICeBé abre sua décima edição ao mundo e inclui estudantes na convocatória nacional de design](https://unifranz.edu.bo/pt/blog/a-bicebe-abre-sua-decima-edicao-ao-mundo-e-inclui-estudantes-na-convocatoria-nacional-de-design/) | otras | — | web |
 | MINEDU | 🆕 [Ministerio de Educación inicia los exámenes de competencia para la institucionalización de cargos del sistema educativo](https://news.google.com/rss/articles/CBMi1AFBVV95cUxOTDNnN1l6MXoyVU8wb2Y1NU1kR1hGaVhIVll2djdRemk5SG5rc1pNbnBKV1JENGMzMTBfeHhBUFNtdVN5Nm11SnlySUhGMTlObXhlajhkQ0xtc3c5ZWZnc25IeXdYbFZVb2xPaFNzQjExM1YxOUZ4cWVmYjB5enV0UUphRVVVc0RFeDh0ZHdVSXVQQ2RjWXBXODZzUmRtNWtXSzNxM1RYaVBUMmlZQW9jMk9BeE1SeWFNMk91c3JVMjdJOTdlbk90aVFlSFB4WjMyX0w1RQ?oc=5) | otras | — | noticias |
-| UTO | 🆕 [CONVOCATORIA CURSO VESTIBULAR 2027](https://www.uto.edu.bo/wp-content/uploads/2026/11/CONVOCATORIA-CURSO-VESTIBULAR-2027.docx) | admision | — | web |
-| UTO | 🆕 [CONVOCATORIA CURSO VESTIBULAR 2027](https://www.uto.edu.bo/wp-content/uploads/2026/11/CONVOCATORIA-CURSO-VESTIBULAR-2027-1.docx) | admision | — | web |
 | UTO | 🆕 [Afiche convocatoria 2027 2](https://www.uto.edu.bo/wp-content/uploads/2026/11/afiche-convocatoria-2027-2.jpeg) | otras | — | web |
 | UTO | 🆕 [Afiche convocatoria 2027 1](https://www.uto.edu.bo/wp-content/uploads/2026/11/afiche-convocatoria-2027-1.jpeg) | admision | — | web |
 | UAJMS | 🆕 [UAJMS inicia su proceso de admisiones para la gestión 2027](https://news.google.com/rss/articles/CBMingFBVV95cUxQTHlCaUx1VXlEYm52dDk2d05mWXI4TG4zWXN3R3dhUkFUcXhNTWRBY3dwV1lta3FJVFpMeVM0LVIyaU9kVnRTS2owblhwcXk5cG5FeEJmY2RPTlk1VFBGNzg2LUNseVNNTXpMVXV5WVNVMjRTSjFyeTNGMGVYMTFfeWhyY3NuWmV6MEpDWEVKVEc4YjFVQlQ4UDNLdnRwZw?oc=5) | admision | — | noticias |
@@ -143,20 +139,24 @@ Actualizado: **2026-12-24 07:08** (hora de Bolivia) · 182 en total · 30 abiert
 | UCB | 🆕 [Presentación de la Convocatoria del Doctorado en Ciencias Transdiciplinares](https://lpz.ucb.edu.bo/presentacion-de-la-convocatoria-del-doctorado-en-ciencias-transdiciplinares/) | posgrado | — | web |
 | UCB | 🆕 [Convocatoria FUNCTEC 2026](https://lpz.ucb.edu.bo/wp-content/uploads/2026/10/Convocatoria-FUNCTEC-2026.pdf) | docentes | — | web |
 | UAJMS | 🆕 [CONVOCATORIA VIDEOS](https://www.uajms.edu.bo/wp-content/uploads/2026/09/CONVOCATORIA-VIDEOS-2.pdf) | investigacion | — | web |
+| UAJMS | 🆕 [CONVOCATORIA VIDEOS](https://www.uajms.edu.bo/wp-content/uploads/2026/09/CONVOCATORIA-VIDEOS-1.pdf) | investigacion | — | web |
 
-<details><summary>Fuentes que no respondieron (12 de 69)</summary>
+<details><summary>Fuentes que no respondieron (15 de 69)</summary>
 
-- UCB · https://www.facebook.com/61551223865131 · Facebook pide iniciar sesión (2 seguidas)
-- EMI · https://www.facebook.com/EMIBoliviaPaginaOficial · Facebook pide iniciar sesión (2 seguidas)
-- UTO · https://www.facebook.com/RTVUTO · Facebook pide iniciar sesión (2 seguidas)
-- USALESIANA · https://www.facebook.com/UniversidadSalesianadeBolivia · Facebook pide iniciar sesión (2 seguidas)
-- CEUB · https://www.facebook.com/ceubbolivia · Facebook pide iniciar sesión (2 seguidas)
-- UAGRM · https://www.facebook.com/uagrmrectorado · Facebook pide iniciar sesión (2 seguidas)
-- UASB · https://www.facebook.com/universidadandina.bolivar · Facebook pide iniciar sesión (2 seguidas)
-- UPEDAGOGICA · https://www.facebook.com/upedagogica.bolivia · Facebook pide iniciar sesión (2 seguidas)
-- UATF · https://www.uatf.edu.bo/ · ConnectionError: HTTPConnectionPool(host='www.uatf.edu.bo', port=80): Max retries exceeded with url: / (Caused by NewConnectionError("HTTPConnection(host='www.u (2 seguidas)
-- UMSS · https://www.umss.edu.bo/ · ReadTimeout: HTTPSConnectionPool(host='www.umss.edu.bo', port=443): Read timed out. (read timeout=25) (2 seguidas)
-- UNSXX · https://www.unsxx.edu.bo/ · ConnectionError: HTTPConnectionPool(host='www.unsxx.edu.bo', port=80): Max retries exceeded with url: / (Caused by NewConnectionError("HTTPConnection(host='www. (2 seguidas)
-- UPEA · https://www.upea.bo/ · ConnectTimeout: HTTPConnectionPool(host='www.upea.bo', port=80): Max retries exceeded with url: / (Caused by ConnectTimeoutError(\<HTTPConnection(host='www.upea. (2 seguidas)
+- UCB · https://www.facebook.com/61551223865131 · Facebook pide iniciar sesión (3 seguidas)
+- EMI · https://www.facebook.com/EMIBoliviaPaginaOficial · Facebook pide iniciar sesión (3 seguidas)
+- UTO · https://www.facebook.com/RTVUTO · Facebook pide iniciar sesión (3 seguidas)
+- USALESIANA · https://www.facebook.com/UniversidadSalesianadeBolivia · Facebook pide iniciar sesión (3 seguidas)
+- CEUB · https://www.facebook.com/ceubbolivia · Facebook pide iniciar sesión (3 seguidas)
+- UAGRM · https://www.facebook.com/uagrmrectorado · Facebook pide iniciar sesión (3 seguidas)
+- UASB · https://www.facebook.com/universidadandina.bolivar · Facebook pide iniciar sesión (3 seguidas)
+- UPEDAGOGICA · https://www.facebook.com/upedagogica.bolivia · Facebook pide iniciar sesión (3 seguidas)
+- UPEDAGOGICA · Google Noticias · HTTP 429 (1 seguidas)
+- UMSA · https://convocatorias.umsa.bo/ · ConnectionError: HTTPConnectionPool(host='convocatorias.umsa.bo', port=80): Max retries exceeded with url: / (Caused by NewConnectionError("HTTPConnection(host= (1 seguidas)
+- UMSA · https://dipgis.umsa.bo/ · ConnectTimeout: HTTPConnectionPool(host='dipgis.umsa.bo', port=80): Max retries exceeded with url: / (Caused by ConnectTimeoutError(\<HTTPConnection(host='dipgis (1 seguidas)
+- UATF · https://www.uatf.edu.bo/ · ConnectionError: HTTPConnectionPool(host='www.uatf.edu.bo', port=80): Max retries exceeded with url: / (Caused by NewConnectionError("HTTPConnection(host='www.u (3 seguidas)
+- UMSA · https://www.umsa.bo/ · ConnectionError: HTTPConnectionPool(host='www.umsa.bo', port=80): Max retries exceeded with url: / (Caused by NewConnectionError("HTTPConnection(host='www.umsa. (1 seguidas)
+- UNSXX · https://www.unsxx.edu.bo/ · ConnectionError: HTTPConnectionPool(host='www.unsxx.edu.bo', port=80): Max retries exceeded with url: / (Caused by NewConnectionError("HTTPConnection(host='www. (3 seguidas)
+- UPEA · https://www.upea.bo/ · ConnectTimeout: HTTPConnectionPool(host='www.upea.bo', port=80): Max retries exceeded with url: / (Caused by ConnectTimeoutError(\<HTTPConnection(host='www.upea. (3 seguidas)
 
 </details>
