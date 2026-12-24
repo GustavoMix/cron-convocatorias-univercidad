@@ -2,11 +2,14 @@ name: Convocatorias universitarias
 
 on:
   schedule:
-    # GitHub usa UTC; Bolivia es UTC-4 todo el año. Minutos desfasados porque en :00 y :30
-    # GitHub va saturado y atrasa los crons.
-    - cron: "13 11 * * *"   # 07:13 mañana
-    - cron: "7 16 * * *"    # 12:07 mediodía
-    - cron: "23 23 * * *"   # 19:23 noche
+    # GitHub usa UTC; Bolivia es UTC-4 todo el año. GitHub a veces atrasa o se salta un horario,
+    # así que cada turno tiene varios intentos: corre el primero que llegue y los demás se saltan.
+    - cron: "13,43 11 * * *"   # mañana: 07:13, 07:43
+    - cron: "23 12 * * *"      #         08:23
+    - cron: "7,37 16 * * *"    # mediodía: 12:07, 12:37
+    - cron: "37,57 17 * * *"   #           13:37, 13:57
+    - cron: "23,53 23 * * *"   # noche: 19:23, 19:53
+    - cron: "33 0 * * *"       #        20:33
   workflow_dispatch:
 
 permissions:
@@ -17,12 +20,30 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  turno:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    outputs:
+      correr: ${{ steps.ver.outputs.correr }}
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: ${{ github.ref }}
+      - id: ver
+        env:
+          EVENTO: ${{ github.event_name }}
+        run: python3 -m convocatorias.turno "$EVENTO" >> "$GITHUB_OUTPUT"
+
   # Un solo job a propósito: pasar datos entre jobs exige artefactos, y la cuota de la cuenta se agota.
   actualizar:
+    needs: turno
+    if: needs.turno.outputs.correr == 'si'
     runs-on: ubuntu-latest
     timeout-minutes: 60
     steps:
       - uses: actions/checkout@v6
+        with:
+          ref: ${{ github.ref }}   # si esperó en cola, parte de lo último publicado
       - uses: actions/setup-python@v6
         with:
           python-version: "3.12"

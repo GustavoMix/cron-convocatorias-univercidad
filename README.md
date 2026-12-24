@@ -1,7 +1,7 @@
 # cron-convocatorias-univercidad
 
 Junta las convocatorias de las universidades de Bolivia (docentes, auxiliares, becas, admisión, posgrado…)
-desde sus webs, PDF, páginas de Facebook y noticias. Corre solo en GitHub Actions, tres veces al día.
+desde sus webs, PDF, páginas de Facebook y noticias. Corre solo en GitHub Actions, tres veces al día (mañana, mediodía y noche; cada turno tiene intentos de respaldo porque GitHub a veces se salta horarios).
 
 | Corrida | Hora de Bolivia | UTC |
 |---|---|---|

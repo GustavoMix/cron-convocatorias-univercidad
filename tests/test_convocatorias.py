@@ -7,7 +7,7 @@ from datetime import date, datetime, timedelta
 
 from bs4 import BeautifulSoup
 
-from convocatorias import combinar, documentos, facebook, modelo, web
+from convocatorias import combinar, documentos, facebook, modelo, turno, web
 from convocatorias.texto import (BOLIVIA, categoria, es_convocatoria, es_firme, es_vago, es_vieja, fecha_limite, hoy, materia, plazo, titulo_desde)
 
 UNI = {"sigla": "UX", "nombre": "Universidad X", "departamento": "La Paz", "tipo": "publica",
@@ -155,6 +155,15 @@ class Documentos(unittest.TestCase):
         texto, afiche = web.leer_detalle(Falsa, {"url": "https://ux.edu.bo/n", "publicada": None})
         self.assertIn("docentes de Medicina", texto)
         self.assertEqual(afiche, "https://ux.edu.bo/a/92.png")
+
+
+class Turno(unittest.TestCase):
+    def test_un_solo_intento_por_turno(self):
+        ahora = datetime.fromisoformat("2026-12-24T16:37:00+00:00")
+        self.assertFalse(turno.toca("schedule", "2026-12-24T12:25:00-04:00", ahora))  # el de 12:07 ya corrió
+        self.assertTrue(turno.toca("schedule", "2026-12-24T08:40:00-04:00", ahora))   # solo corrió el de la mañana
+        self.assertTrue(turno.toca("workflow_dispatch", "2026-12-24T12:25:00-04:00", ahora))
+        self.assertTrue(turno.toca("schedule", None, ahora))
 
 
 class SitioCaido(unittest.TestCase):
