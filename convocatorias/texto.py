@@ -50,15 +50,19 @@ NO = re.compile(
     r"\b(?:re)?adecuacion\b|\bcotizacion(?:es)?\b|\bproveedor|\bestudio de mercado\b|\bfirma de convenio|\breconoce la\b|\bmarcha\b|\bparo\b|\bcabildo\b"
 )
 RESULTADO = re.compile(
-    r"^expirad[oa]\b|\bbeneficiari[oa]s de\b|\bentrega de certificados\b|\btras destacar\b|"
+    r"\bsin convocatorias\b|\bninguna convocatoria\b|^expirad[oa]\b|\bbeneficiari[oa]s de\b|\bentrega de certificados\b|\btras destacar\b|"
     r"\b(?:resultados?|nomina|lista) (?:finales? )?(?:de|del|oficial)\b|\bfelicita(?:mos|ciones)?\b|"
     r"\bconvocatoria (?:desierta|cerrada|anulada)"
 )
 
 
-def es_convocatoria(texto: str) -> bool:
+def descartada(texto: str) -> bool:
     n = norm(re.sub(r"[_\-+]+", " ", texto))
-    return bool(SI.search(n)) and not NO.search(n) and not RESULTADO.search(n)
+    return bool(NO.search(n) or RESULTADO.search(n))
+
+
+def es_convocatoria(texto: str) -> bool:
+    return bool(SI.search(norm(re.sub(r"[_\-+]+", " ", texto)))) and not descartada(texto)
 
 
 # Una página fija que solo dice «Becas» informa, pero no convoca.

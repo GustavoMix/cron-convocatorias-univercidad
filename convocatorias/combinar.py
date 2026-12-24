@@ -10,14 +10,15 @@ from collections import Counter
 from datetime import datetime, timedelta
 
 from . import modelo
-from .texto import a_fecha, ahora_iso, hoy
+from .texto import a_fecha, ahora_iso, descartada, hoy
 
 DIAS_HISTORIAL = 120
 PRIORIDAD = {"web": 0, "facebook": 1, "noticias": 2}
 
 
 def unir(previas: list[dict], nuevas: list[dict], ahora: str) -> list[dict]:
-    todas = {c["id"]: dict(c) for c in previas}
+    # Al mejorar los filtros, lo que ya no pasa también sale del historial.
+    todas = {c["id"]: dict(c) for c in previas if not descartada(c["titulo"])}
     for c in nuevas:
         vieja = todas.get(c["id"], {})
         fila = {**vieja, **c, "primera_vez": vieja.get("primera_vez", ahora), "ultima_vez": ahora}

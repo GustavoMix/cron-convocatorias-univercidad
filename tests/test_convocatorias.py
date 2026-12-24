@@ -19,7 +19,7 @@ class Texto(unittest.TestCase):
                   "Beca alimentación gestión 2027", "Prueba de Suficiencia Académica", "PRE-UNIVERSITARIO 2027"):
             self.assertTrue(es_convocatoria(t), t)
         for t in ("Convocatoria a la selección boliviana de fútbol", "Resultados de la convocatoria docente",
-                  "Convocatoria ANPE adquisición de equipos", "Feliz Navidad"):
+                  "Convocatoria ANPE adquisición de equipos", "Sin convocatorias por el momento", "Feliz Navidad"):
             self.assertFalse(es_convocatoria(t), t)
 
     def test_categoria(self):
