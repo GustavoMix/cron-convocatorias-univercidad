@@ -157,26 +157,43 @@ class Documentos(unittest.TestCase):
         self.assertEqual(afiche, "https://ux.edu.bo/a/92.png")
 
 
-class Facebook(unittest.TestCase):
-    def setUp(self):
-        self.t = int(datetime.now(BOLIVIA).timestamp())
+class SitioCaido(unittest.TestCase):
+    def test_reintenta_una_vez(self):
+        intentos = []
 
-    def test_pagina_y_texto_de_afiche(self):
-        historia = {"post_id": "9", "comet_sections": {
-            "content": {"story": {"message": {"text": "¡Buenos días!\nConvocatoria a auxiliares de docencia"},
-                                  "wwwURL": "https://www.facebook.com/ux/posts/pfbid1",
-                                  "media": {"accessibility_caption": "Puede ser una imagen de texto que dice 'Hasta el 15 de enero'"}}},
-            "metadata": [{"story": {"creation_time": self.t}}]}}
-        html = f'<script type="application/json">{json.dumps({"a": [historia]})}</script>'
-        posts = facebook.leer_pagina(html)
-        self.assertEqual(len(posts), 1)
-        c = facebook.a_convocatoria(UNI, "https://www.facebook.com/ux", posts[0])
+        class Falsa:
+            def get(self, url, **kw):
+                intentos.append(url)
+                raise web.requests.Timeout("lento")
+        real, web.Web = web.Web, Falsa
+        try:
+            r = web.revisar({**UNI, "web": ["https://ux.edu.bo/"]}, {})
+        finally:
+            web.Web = real
+        self.assertEqual(intentos.count("https://ux.edu.bo/"), 2)
+        self.assertEqual([x["ok"] for x in r["salud"] if x["tipo"] == "web"], [False])
+
+
+class Facebook(unittest.TestCase):
+    def test_afiche_e_identidad(self):
+        post = {"texto": "¡Buenos días!\nConvocatoria a auxiliares de docencia", "ocr": "Hasta el 15 de enero",
+                "url": None, "imagen": None, "publicada": hoy()}
+        c = facebook.a_convocatoria(UNI, "https://www.facebook.com/ux", post)
         self.assertEqual(c["titulo"], "Convocatoria a auxiliares de docencia")
         self.assertEqual(c["categoria"], "auxiliares")
         self.assertIn("Hasta el 15 de enero", c["resumen"])
-        self.assertTrue(c["url"].endswith("pfbid1"))
-        otra = facebook.a_convocatoria(UNI, "https://www.facebook.com/ux", {**posts[0], "url": "https://x/posts/pfbid2"})
+        otra = facebook.a_convocatoria(UNI, "https://www.facebook.com/ux", {**post, "url": "https://x/posts/pfbid2"})
         self.assertEqual(c["id"], otra["id"])
+
+    def test_descanso_de_paginas_con_sesion(self):
+        def s(dias, fallas=3, error="Facebook pide iniciar sesión"):
+            return {"fallas_seguidas": fallas, "error": error,
+                    "revisado_en": (datetime.now(BOLIVIA) - timedelta(days=dias)).isoformat()}
+        self.assertTrue(facebook.en_descanso(s(1)))
+        self.assertFalse(facebook.en_descanso(s(8)))
+        self.assertFalse(facebook.en_descanso(s(1, fallas=1)))
+        self.assertFalse(facebook.en_descanso(s(1, error="Timeout")))
+        self.assertFalse(facebook.en_descanso({}))
 
     def test_plugin(self):
         html = """<title>x</title><body><div>UX Oficial</div><div>226 mil seguidores</div>

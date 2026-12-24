@@ -14,7 +14,8 @@
       "umsa.bo"
     ],
     "facebook": [
-      "https://www.facebook.com/UMSAinformacion"
+      "https://www.facebook.com/UMSAinformacion",
+      "https://www.facebook.com/bienestarumsa"
     ]
   },
   {
@@ -29,7 +30,11 @@
       "upea.bo",
       "upea.edu.bo"
     ],
-    "facebook": []
+    "facebook": [
+      "https://www.facebook.com/UPEAdigital",
+      "https://www.facebook.com/100066819844480",
+      "https://www.facebook.com/upeacseducacion"
+    ]
   },
   {
     "sigla": "UMSS",
@@ -44,7 +49,8 @@
       "umss.edu"
     ],
     "facebook": [
-      "https://www.facebook.com/UmssBolOficial"
+      "https://www.facebook.com/UmssBolOficial",
+      "https://www.facebook.com/EUPGUMSS"
     ]
   },
   {
@@ -63,7 +69,9 @@
       "UAGRM"
     ],
     "facebook": [
-      "https://www.facebook.com/uagrmrectorado"
+      "https://www.facebook.com/DireccionUniversitariaDeBienestarSocial",
+      "https://www.facebook.com/FacultadDeCienciasAgricolasOficial",
+      "https://www.facebook.com/facultadintegraldelnorte"
     ]
   },
   {
@@ -101,7 +109,8 @@
       "Universidad Técnica de Oruro"
     ],
     "facebook": [
-      "https://www.facebook.com/RTVUTO"
+      "https://www.facebook.com/FacultadTecnicaOficialUTO",
+      "https://www.facebook.com/posgrado.uto"
     ]
   },
   {
@@ -119,7 +128,11 @@
       "Tomás Frías",
       "UATF"
     ],
-    "facebook": []
+    "facebook": [
+      "https://www.facebook.com/universidadtomasfrias",
+      "https://www.facebook.com/UniversidadAutonomaTomasFrias",
+      "https://www.facebook.com/100063871877532"
+    ]
   },
   {
     "sigla": "UNSXX",
@@ -136,7 +149,9 @@
       "Universidad Nacional Siglo XX",
       "UNSXX"
     ],
-    "facebook": []
+    "facebook": [
+      "https://www.facebook.com/postgrado.unsxx"
+    ]
   },
   {
     "sigla": "UAJMS",
@@ -153,7 +168,10 @@
       "Juan Misael Saracho",
       "UAJMS"
     ],
-    "facebook": []
+    "facebook": [
+      "https://www.facebook.com/UAJMS",
+      "https://www.facebook.com/uajms.fcyt"
+    ]
   },
   {
     "sigla": "UABJB",
@@ -188,7 +206,10 @@
     "alias": [
       "Universidad Amazónica de Pando"
     ],
-    "facebook": []
+    "facebook": [
+      "https://www.facebook.com/uap1993a",
+      "https://www.facebook.com/posgrado.uap"
+    ]
   },
   {
     "sigla": "EMI",
@@ -205,7 +226,8 @@
       "Escuela Militar de Ingeniería"
     ],
     "facebook": [
-      "https://www.facebook.com/EMIBoliviaPaginaOficial"
+      "https://www.facebook.com/EMICbbaBO",
+      "https://www.facebook.com/emiuat"
     ]
   },
   {
@@ -223,7 +245,7 @@
       "Universidad Pedagógica"
     ],
     "facebook": [
-      "https://www.facebook.com/upedagogica.bolivia"
+      "https://www.facebook.com/universidadup"
     ]
   },
   {
@@ -263,8 +285,7 @@
     ],
     "facebook": [
       "https://www.facebook.com/UCB.BOLIVIA",
-      "https://www.facebook.com/ucbcochabamba",
-      "https://www.facebook.com/61551223865131"
+      "https://www.facebook.com/ucbcochabamba"
     ]
   },
   {
@@ -302,7 +323,9 @@
       "Universidad Privada del Valle",
       "Univalle Bolivia"
     ],
-    "facebook": []
+    "facebook": [
+      "https://www.facebook.com/UnivalleBolivia"
+    ]
   },
   {
     "sigla": "UPB",

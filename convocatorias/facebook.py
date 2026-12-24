@@ -3,9 +3,9 @@
     python -m convocatorias.facebook
     python -m convocatorias.facebook --url https://www.facebook.com/PAGINA
 
-Mismo criterio que cron-canales-facebook: sin login, sin camuflar el navegador y
-sin rotar IP. Cuando Facebook empieza a pedir sesión se termina la corrida, y la
-siguiente sigue con las páginas que llevan más tiempo sin revisarse.
+Solo usa el recuadro oficial para incrustar páginas (Page Plugin), que no necesita cuenta.
+Sin login, sin camuflar el navegador y sin rotar IP. Las páginas que piden sesión se dejan
+descansar, y si Facebook la pide en varias seguidas la corrida termina ahí.
 """
 from __future__ import annotations
 
@@ -27,32 +27,6 @@ BLOQUEO = ("temporarily blocked", "temporalmente bloqueado", "bloqueado temporal
 ALT = re.compile(r"(?:texto que dice|text that says)\s*[\"'“«‘]?(.+)", re.I | re.S)
 
 
-def _buscar(nodo, clave):
-    """Todos los valores de una clave dentro de un JSON anidado, en orden."""
-    pila = [nodo]
-    while pila:
-        x = pila.pop()
-        if isinstance(x, dict):
-            if clave in x:
-                yield x[clave]
-            pila.extend(reversed(list(x.values())))
-        elif isinstance(x, list):
-            pila.extend(reversed(x))
-
-
-def _historias(nodo):
-    pila = [nodo]
-    while pila:
-        x = pila.pop()
-        if isinstance(x, dict):
-            if "post_id" in x and "comet_sections" in x:
-                yield x
-                continue
-            pila.extend(reversed(list(x.values())))
-        elif isinstance(x, list):
-            pila.extend(reversed(x))
-
-
 def texto_de_imagen(alt) -> str:
     m = ALT.search(alt) if isinstance(alt, str) else None
     return limpiar(m[1]).strip("\"'”»’. ") if m else ""
@@ -65,29 +39,6 @@ def _post(texto, imagenes, url, momento, imagen) -> dict | None:
         return None
     return {"texto": texto, "ocr": ocr, "url": url, "imagen": imagen,
             "publicada": datetime.fromtimestamp(momento, BOLIVIA).date() if momento else None}
-
-
-def leer_pagina(html: str) -> list[dict]:
-    """Página normal: los posts vienen como JSON dentro del HTML."""
-    posts = {}
-    for s in BeautifulSoup(html, "html.parser").select('script[type="application/json"]'):
-        t = s.string or ""
-        if "comet_sections" not in t:
-            continue
-        try:
-            datos = json.loads(t)
-        except ValueError:
-            continue
-        for h in _historias(datos):
-            texto = next((m["text"] for m in _buscar(h, "message") if isinstance(m, dict) and m.get("text")), "")
-            url = next((u for k in ("wwwURL", "permalink_url", "url") for u in _buscar(h, k)
-                        if isinstance(u, str) and re.search(r"/posts/|/permalink|story_fbid|/videos/|/reel/", u)), None)
-            momento = next((t for t in _buscar(h, "creation_time") if isinstance(t, int)), None)
-            imagen = next((i["uri"] for k in ("photo_image", "image") for i in _buscar(h, k)
-                           if isinstance(i, dict) and str(i.get("uri", "")).startswith("https://scontent")), None)
-            if p := _post(texto, _buscar(h, "accessibility_caption"), url, momento, imagen):
-                posts.setdefault(h["post_id"], p)
-    return list(posts.values())
 
 
 CUANDO = re.compile(
@@ -187,18 +138,6 @@ class PideSesion(Exception):
     pass
 
 
-def cerrar_dialogo(page) -> None:
-    """Cookies y el recuadro «Inicia sesión», que Facebook deja cerrar."""
-    for selector in ('[role="dialog"] [aria-label="Cerrar"]', '[role="dialog"] [aria-label="Close"]',
-                     'text="Permitir todas las cookies"'):
-        try:
-            boton = page.locator(selector).first
-            if boton.is_visible():
-                boton.click(timeout=1000)
-        except Exception:
-            pass
-
-
 def abrir(page, url: str) -> str:
     page.goto(url, wait_until="domcontentloaded", timeout=35000)
     page.wait_for_timeout(3500)
@@ -217,16 +156,16 @@ def recuadro(pagina: str) -> str:
 
 
 def visitar(page, pagina: str) -> list[dict]:
-    """El recuadro oficial trae varios posts; la página normal, sin sesión, solo el último."""
     posts = leer_plugin(abrir(page, recuadro(pagina)))
     if not posts:
-        abrir(page, pagina)
-        cerrar_dialogo(page)
-        page.wait_for_timeout(1000)
-        posts = leer_pagina(page.content())
-    if not posts:
-        raise RuntimeError(f"sin publicaciones visibles en «{page.title()[:50]}»")
+        raise RuntimeError("el recuadro público no muestra publicaciones")
     return posts
+
+
+def en_descanso(s: dict) -> bool:
+    """Una página que pide cuenta seguirá pidiéndola: se vuelve a mirar una vez por semana."""
+    return (s.get("fallas_seguidas", 0) >= 2 and "sesión" in (s.get("error") or "")
+            and datetime.now(BOLIVIA) - datetime.fromisoformat(s["revisado_en"]) < timedelta(days=7))
 
 
 def main() -> None:
@@ -249,9 +188,10 @@ def main() -> None:
             if s["tipo"] == "facebook" and s["sigla"] in unis and not unis[s["sigla"]].get("facebook"):
                 paginas.setdefault(s["fuente"], unis[s["sigla"]])
     unicas = {u.lower(): (u, uni) for u, uni in paginas.items()}
-    revisadas = {s["fuente"].lower(): s["revisado_en"] for s in modelo.leer(modelo.SALUD, []) if s["tipo"] == "facebook"}
-    lote = [unicas[k] for k in sorted(unicas, key=lambda k: revisadas.get(k, ""))]
-    print(f"{len(lote)} páginas de Facebook")
+    previas = {s["fuente"].lower(): s for s in modelo.leer(modelo.SALUD, []) if s["tipo"] == "facebook"}
+    lote = [unicas[k] for k in sorted(unicas, key=lambda k: previas.get(k, {}).get("revisado_en", ""))
+            if args.url or not en_descanso(previas.get(k, {}))]
+    print(f"{len(lote)} páginas de Facebook, {len(unicas) - len(lote)} en descanso porque piden cuenta")
 
     items, salud, muros = {}, [], 0
     if lote:

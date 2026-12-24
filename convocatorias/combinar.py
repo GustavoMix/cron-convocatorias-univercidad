@@ -123,6 +123,10 @@ def main() -> int:
              "por_categoria": dict(Counter(c["categoria"] for c in filas)),
              "por_universidad": dict(Counter(c["sigla"] for c in filas)), "convocatorias": filas}
     salud = unir_salud(modelo.leer(modelo.SALUD, []), revisadas)
+    # Las páginas reemplazadas en fuentes.json ya no se vigilan.
+    anotadas = {u["sigla"]: [f.lower() for f in u.get("facebook", [])] for u in modelo.leer(modelo.FUENTES, [])}
+    salud = [s for s in salud if s["tipo"] != "facebook" or not anotadas.get(s["sigla"])
+             or s["fuente"].lower() in anotadas[s["sigla"]]]
     modelo.escribir(modelo.SALIDA, datos)
     modelo.escribir(modelo.SALUD, salud)
     modelo.RESUMEN.write_text(resumen(datos, salud), encoding="utf-8")

@@ -17,8 +17,8 @@ GitHub puede atrasar los crons algunos minutos. Para correrlo a mano: **Actions 
    y cuándo cierran (con OCR si son imágenes o escaneos, `convocatorias/documentos.py`),
    lee Google Noticias y descubre qué páginas de Facebook enlaza cada universidad.
 2. **Facebook** (`convocatorias/facebook.py`): lee las publicaciones públicas con el recuadro oficial de Facebook para
-   webs, incluido el texto que Facebook transcribe de los afiches. Sin login ni camuflaje: cuando Facebook empieza a
-   pedir sesión, la corrida termina ahí y la siguiente sigue con las páginas que faltaron.
+   webs, incluido el texto que Facebook transcribe de los afiches. Sin login ni camuflaje: `fuentes.json` tiene
+   páginas oficiales que se ven sin cuenta, y las que piden sesión descansan una semana antes de volver a mirarlas.
 3. **Publicar** (`convocatorias/combinar.py`): une todo con el historial y quita duplicados.
 
 Si una parte falla, las demás igual publican y no se pierde lo anterior.
@@ -33,7 +33,8 @@ Si una parte falla, las demás igual publican y no se pierde lo anterior.
 ## Agregar una universidad o una página de Facebook
 
 Solo se edita `fuentes.json`. Si `facebook` queda vacío, se usan las páginas que enlaza su web; si se escribe
-alguna, se usan solo esas.
+alguna, se usan solo esas. Antes de anotar una, pruébala en Actions → «Probar fuentes»: dice si abre sin cuenta
+y de cuándo es su última publicación.
 
 ## Probar en la computadora
 

@@ -274,7 +274,7 @@ def revisar(uni: dict, conocidas: dict[str, dict]) -> dict:
             hallados.setdefault(i["id"], i)
         return len(utiles)
 
-    cola, vistas, semillas = list(uni["web"]), set(), set(uni["web"])
+    cola, vistas, semillas, reintento = list(uni["web"]), set(), set(uni["web"]), set()
     while cola and len(vistas) < MAX_PAGINAS + len(semillas) and time.monotonic() - inicio < PLAZO:
         url = cola.pop(0)
         if url.rstrip("/") in vistas:
@@ -305,7 +305,13 @@ def revisar(uni: dict, conocidas: dict[str, dict]) -> dict:
             if url in semillas:
                 salud.append(modelo.salud(uni, url, "web", True, n))
         except (requests.RequestException, ValueError) as e:
-            if url in semillas:
+            codigo = e.response.status_code if isinstance(e, requests.HTTPError) else 500
+            if url in semillas and url not in reintento and codigo >= 500:
+                # Muchos sitios .bo se caen por ratos: segunda oportunidad al final.
+                reintento.add(url)
+                vistas.discard(url.rstrip("/"))
+                cola.append(url)
+            elif url in semillas:
                 salud.append(modelo.salud(uni, url, "web", False, error=error_corto(e)))
 
     try:
