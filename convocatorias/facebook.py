@@ -210,10 +210,15 @@ def abrir(page, url: str) -> str:
     return html
 
 
+def recuadro(pagina: str) -> str:
+    """Page Plugin: la vista que Facebook ofrece para mostrar una página en otros sitios, sin cuenta."""
+    return ("https://www.facebook.com/plugins/page.php?tabs=timeline&width=500&height=1500"
+            f"&locale=es_LA&href={quote(pagina, safe='')}")
+
+
 def visitar(page, pagina: str) -> list[dict]:
     """El recuadro oficial trae varios posts; la página normal, sin sesión, solo el último."""
-    posts = leer_plugin(abrir(page, "https://www.facebook.com/plugins/page.php?tabs=timeline&width=500&height=1500"
-                                    f"&locale=es_LA&href={quote(pagina, safe='')}"))
+    posts = leer_plugin(abrir(page, recuadro(pagina)))
     if not posts:
         abrir(page, pagina)
         cerrar_dialogo(page)

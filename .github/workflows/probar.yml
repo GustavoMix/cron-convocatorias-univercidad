@@ -1,0 +1,28 @@
+name: Probar fuentes
+
+on:
+  workflow_dispatch:
+    inputs:
+      urls:
+        description: Sitios o páginas de Facebook, separados por espacio
+        required: true
+
+permissions:
+  contents: read
+
+jobs:
+  probar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: requirements*.txt
+      - run: pip install -q -r requirements.txt -r requirements-facebook.txt
+      - run: python -m playwright install --with-deps --only-shell chromium
+      - env:
+          URLS: ${{ inputs.urls }}
+        run: python -m convocatorias.probar "$URLS"
