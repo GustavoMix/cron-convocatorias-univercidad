@@ -1,10 +1,10 @@
 """Parte 2: publicaciones públicas de las páginas de Facebook de las universidades.
 
-    python -m convocatorias.facebook --grupo 1 --de 3
+    python -m convocatorias.facebook
     python -m convocatorias.facebook --url https://www.facebook.com/PAGINA
 
 Mismo criterio que cron-canales-facebook: sin login, sin camuflar el navegador y
-sin rotar IP. Si Facebook avisa que bloqueó, el grupo se detiene.
+sin rotar IP. Si Facebook avisa que bloqueó, se detiene la lectura.
 """
 from __future__ import annotations
 
@@ -146,8 +146,6 @@ def visitar(page, pagina: str) -> list[dict]:
 
 def main() -> None:
     ap = argparse.ArgumentParser()
-    ap.add_argument("--grupo", type=int, default=1)
-    ap.add_argument("--de", type=int, default=1)
     ap.add_argument("--url", help="probar una sola página")
     args = ap.parse_args()
 
@@ -166,8 +164,8 @@ def main() -> None:
             if s["tipo"] == "facebook" and s["sigla"] in unis and not unis[s["sigla"]].get("facebook"):
                 paginas.setdefault(s["fuente"], unis[s["sigla"]])
     unicas = {u.lower(): (u, uni) for u, uni in paginas.items()}
-    lote = [unicas[k] for k in sorted(unicas)][args.grupo - 1::args.de]
-    print(f"Grupo {args.grupo}/{args.de}: {len(lote)} páginas de {len(unicas)}")
+    lote = list(unicas.values())
+    print(f"{len(lote)} páginas de Facebook")
 
     items, salud = {}, []
     if lote:
@@ -186,16 +184,19 @@ def main() -> None:
                     print(f"  {uni['sigla']:<10} {pagina}: {len(posts)} posts, {len(nuevas)} convocatorias", flush=True)
                 except Bloqueado as e:
                     salud.append(modelo.salud(uni, pagina, "facebook", False, error=str(e)))
-                    print("  Bloqueo temporal: se detiene este grupo.")
+                    print("  Bloqueo temporal: se detiene la lectura.")
                     break
                 except Exception as e:
                     salud.append(modelo.salud(uni, pagina, "facebook", False, error=str(e)[:160]))
                     print(f"  {uni['sigla']:<10} {pagina}: {str(e)[:100]}", flush=True)
+                finally:
+                    # Se guarda en cada paso: si el job se corta por tiempo, lo leído igual se publica.
+                    if not args.url:
+                        modelo.escribir(modelo.PARCIALES / "facebook.json",
+                                        {"items": list(items.values()), "salud": salud})
             navegador.close()
     if args.url:
         print(json.dumps(list(items.values()), ensure_ascii=False, indent=2))
-        return
-    modelo.escribir(modelo.PARCIALES / f"facebook_{args.grupo}.json", {"items": list(items.values()), "salud": salud})
 
 
 if __name__ == "__main__":

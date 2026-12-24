@@ -119,12 +119,14 @@ def main() -> int:
 
 
 def verificar() -> int:
-    """Marca la corrida en rojo si ninguna fuente respondió (después de publicar)."""
-    partes = [modelo.leer(p, {}) for p in modelo.PARCIALES.glob("*.json")]
-    if any(s["ok"] for p in partes for s in p.get("salud", [])):
-        return 0
-    print("::error::Ninguna fuente respondió en esta corrida")
-    return 1
+    """Marca la corrida en rojo si una parte entera no respondió (después de publicar)."""
+    codigo = 0
+    for parte in ("web", "facebook"):
+        salud = modelo.leer(modelo.PARCIALES / f"{parte}.json", {}).get("salud", [])
+        if not any(s["ok"] for s in salud):
+            print(f"::error::Ninguna fuente de {parte} respondió en esta corrida")
+            codigo = 1
+    return codigo
 
 
 if __name__ == "__main__":
