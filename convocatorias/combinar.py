@@ -19,6 +19,9 @@ PRIORIDAD = {"web": 0, "facebook": 1, "noticias": 2}
 def unir(previas: list[dict], nuevas: list[dict], ahora: str) -> list[dict]:
     # Al mejorar los filtros, lo que ya no pasa también sale del historial.
     todas = {c["id"]: dict(c) for c in previas if not descartada(c["titulo"])}
+    for c in todas.values():
+        if not c.get("plazo_texto"):  # fecha del primer lector, que confundía las etapas
+            c["fecha_limite"] = c["plazo_texto"] = None
     for c in nuevas:
         vieja = todas.get(c["id"], {})
         fila = {**vieja, **c, "primera_vez": vieja.get("primera_vez", ahora), "ultima_vez": ahora}

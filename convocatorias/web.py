@@ -25,7 +25,7 @@ warnings.filterwarnings("ignore", category=XMLParsedAsHTMLWarning)
 MAX_BYTES = 12_000_000
 MAX_PAGINAS = 10      # secciones por universidad
 LECTURA = 3           # subirlo hace releer todo lo guardado con el lector mejorado
-MAX_DETALLES = 60     # PDF/notas nuevas que se abren por corrida para hallar la fecha límite
+MAX_DETALLES = 90     # PDF/notas nuevas que se abren por corrida para hallar la fecha límite
 PAUSA = 0.7
 PLAZO = 600           # segundos por universidad
 
