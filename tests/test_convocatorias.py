@@ -5,7 +5,7 @@ from datetime import date, datetime, timedelta
 from bs4 import BeautifulSoup
 
 from convocatorias import combinar, facebook, modelo, web
-from convocatorias.texto import BOLIVIA, categoria, es_convocatoria, es_vieja, fecha_limite, hoy
+from convocatorias.texto import (BOLIVIA, categoria, es_convocatoria, es_firme, es_vago, es_vieja, fecha_limite, hoy, titulo_desde)
 
 UNI = {"sigla": "UX", "nombre": "Universidad X", "departamento": "La Paz", "tipo": "publica",
        "dominios": ["ux.edu.bo"], "web": []}
@@ -38,6 +38,15 @@ class Texto(unittest.TestCase):
         for t, f in casos.items():
             self.assertEqual(fecha_limite(t, ref), f, t)
 
+    def test_titulos(self):
+        self.assertFalse(es_firme("Becas y Oportunidades en el Extranjero"))
+        self.assertFalse(es_firme("Expirado Prueba de Suficiencia Académica"))
+        self.assertTrue(es_firme("CONV EXAMEN DE INGRESO DIRECTO"))
+        self.assertTrue(es_vago("convocatorias (1) (2)") and es_vago("convocatoria 65"))
+        self.assertFalse(es_vago("Convocatoria docentes medicina"))
+        self.assertEqual(titulo_desde("UTO 2026. SE CONVOCA A CONCURSO DE MÉRITOS PARA DOCENTES. Bases"),
+                         "Se convoca a concurso de méritos para docentes")
+
     def test_vieja(self):
         self.assertTrue(es_vieja("Convocatoria 2019", None, None))
         self.assertFalse(es_vieja(f"Convocatoria {hoy().year}", None, None))
@@ -46,7 +55,7 @@ class Texto(unittest.TestCase):
 
 class Web(unittest.TestCase):
     def test_html(self):
-        html = """<a href="/convocatorias">Convocatorias</a>
+        html = """<nav><a href="/m">Convocatoria docente en el menú 2026</a></nav><a href="/convocatorias">Convocatorias</a>
         <div><h3>Convocatoria a concurso de méritos docentes</h3><a href="/a/doc.pdf">Descargar</a></div>
         <a href="https://otro.com/x">Convocatoria docente en otro sitio web</a>
         <a href="/n/1">Aniversario de la universidad este lunes</a>

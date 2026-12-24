@@ -18,13 +18,14 @@ import requests
 from bs4 import BeautifulSoup, XMLParsedAsHTMLWarning
 
 from . import modelo
-from .texto import a_fecha, es_convocatoria, es_vieja, fecha_en_url, limpiar, norm
+from .texto import (a_fecha, es_convocatoria, es_firme, es_vago, es_vieja, fecha_en_url, limpiar, norm,
+                    titulo_desde)
 
 warnings.filterwarnings("ignore", category=XMLParsedAsHTMLWarning)
 
 MAX_BYTES = 12_000_000
 MAX_PAGINAS = 10      # secciones por universidad
-MAX_DETALLES = 15     # PDF/notas nuevas que se abren por corrida para hallar la fecha límite
+MAX_DETALLES = 25     # PDF/notas nuevas que se abren por corrida para hallar la fecha límite
 PAUSA = 0.7
 PLAZO = 240           # segundos por universidad
 
@@ -32,6 +33,7 @@ SECCION = re.compile(r"convocatoria|\bbecas?\b|admision|postula|concurso|preuniv
                      r"comunicados?|avisos|noticias")
 GENERICO = re.compile(r"^(?:ver|leer|descargar?|ingresar?|click|clic|aqui|mas|pdf|abrir|detalles?|informacion|"
                       r"continuar|saber|conoce|download|read|ir)\b")
+MENU = re.compile(r"\b(?:nav|navbar|menu|submenu|breadcrumbs?|sidebar|footer|topbar)\b|menu-item|mega-?menu", re.I)
 ARCHIVO = re.compile(r"\.(?:pdf|docx?|jpe?g|png|webp)(?:$|[/?])", re.I)
 IGNORAR = re.compile(r"\.(?:zip|rar|xlsx?|pptx?|mp4|mp3|css|js)(?:$|\?)|/wp-login|/login", re.I)
 FB_NO = {"sharer", "sharer.php", "share", "share.php", "dialog", "plugins", "tr", "login", "watch", "events",
@@ -100,12 +102,26 @@ def paginas_facebook(sopa: BeautifulSoup) -> list[str]:
     return list(dict.fromkeys(halladas))
 
 
+def en_menu(a) -> bool:
+    for p in a.parents:
+        if p.name in ("nav", "footer"):
+            return True
+        if p.name in ("body", "html"):
+            return False
+        if MENU.search(" ".join(p.get("class") or [])):
+            return True
+    return False
+
+
 def titulo_enlace(a, url: str) -> str:
     """Texto del enlace; si solo dice «Descargar», usa el bloque que lo rodea o el nombre del archivo."""
     t = limpiar(a.get_text(" ")) or limpiar(a.get("title"))
     if len(t) >= 12 and not GENERICO.match(norm(t)):
         return t
     for padre in list(a.parents)[:4]:
+        # Un bloque con muchos enlaces es un menú o un listado: su texto no describe a este.
+        if len(padre.find_all("a", limit=4)) > 3:
+            break
         cabeza = padre.find(["h1", "h2", "h3", "h4", "h5"])
         bloque = limpiar(cabeza.get_text(" ") if cabeza else padre.get_text(" "))
         if 12 <= len(bloque) <= 220 and not GENERICO.match(norm(bloque)):
@@ -132,7 +148,8 @@ def leer_html(uni: dict, html: str, base: str) -> tuple[list[dict], list[str], l
         es_archivo = bool(ARCHIVO.search(url))
         if not es_archivo and corto and SECCION.search(norm(f"{titulo} {urlparse(url).path}")):
             secciones.append(url)
-        elif not corto and es_convocatoria(titulo):
+        elif not corto and es_firme(titulo) and not en_menu(a):
+            titulo = re.sub(r"^vigente\s+", "", titulo, flags=re.I)
             items.append(modelo.crear(uni, titulo=titulo, url=url, origen="web",
                                       fuente=urlparse(base).hostname, publicada=fecha_en_url(url)))
     return items, list(dict.fromkeys(secciones)), paginas_facebook(sopa)
@@ -214,7 +231,12 @@ def revisar(uni: dict, conocidas: dict[str, dict]) -> dict:
             continue
         vistas.add(url.rstrip("/"))
         try:
-            r = web.get(url)
+            try:
+                r = web.get(url)
+            except requests.ConnectionError:  # varios sitios .bo tienen el HTTPS mal configurado
+                if url not in semillas:
+                    raise
+                r = web.get(url.replace("https://", "http://", 1))
             if "html" not in r.headers.get("content-type", "html"):
                 continue
             items, secciones, fb = leer_html(uni, r.content, r.url)
@@ -244,10 +266,11 @@ def revisar(uni: dict, conocidas: dict[str, dict]) -> dict:
 
     abiertos = 0
     for i in list(hallados.values()):
-        if i["origen"] != "web" or i["fecha_limite"]:
+        if i["origen"] != "web" or (i["fecha_limite"] and not es_vago(i["titulo"])):
             continue
         if conocidas.get(i["id"], {}).get("detalle_leido"):
             i["detalle_leido"] = True
+            i["titulo"] = conocidas[i["id"]]["titulo"]
             continue
         if abiertos >= MAX_DETALLES or time.monotonic() - inicio > PLAZO:
             break
@@ -256,10 +279,14 @@ def revisar(uni: dict, conocidas: dict[str, dict]) -> dict:
             texto = leer_detalle(web, i)
         except Exception:  # PDF dañado, enlace caído...: queda sin fecha límite
             texto = ""
-        nuevo = modelo.crear(uni, titulo=i["titulo"], url=i["url"], origen="web", fuente=i["fuente"],
+        titulo = es_vago(i["titulo"]) and titulo_desde(texto) or i["titulo"]
+        nuevo = modelo.crear(uni, titulo=titulo, url=i["url"], origen="web", fuente=i["fuente"],
                              texto=texto or i["resumen"], publicada=a_fecha(i["publicada"]))
         hallados[i["id"]] = {**nuevo, "detalle_leido": True}
 
+    # «convocatorias (1)» sin número propio ni texto legible no le sirve a nadie.
+    hallados = {k: i for k, i in hallados.items()
+                if not es_vago(i["titulo"]) or re.search(r"\d", re.sub(r"\(\d+\)", "", i["titulo"]))}
     print(f"{uni['sigla']:<10} {len(hallados):>3} convocatorias, {len(vistas)} páginas, "
           f"{len(set(facebook))} Facebook", flush=True)
     # Más de 4 suelen ser enlaces a facultades o terceros: las primeras son las institucionales.

@@ -20,7 +20,7 @@ from bs4 import BeautifulSoup
 from . import modelo
 from .texto import BOLIVIA, es_convocatoria, es_vieja, limpiar, norm
 
-PAUSA = 6
+PAUSA = 5
 BLOQUEO = ("temporarily blocked", "temporalmente bloqueado", "bloqueado temporalmente")
 # Facebook describe las imágenes y transcribe su texto: ahí están muchos afiches.
 ALT = re.compile(r"(?:texto que dice|text that says)\s*[\"'“«‘]?(.+)", re.I | re.S)
@@ -66,14 +66,15 @@ def _post(texto, imagenes, url, momento, imagen) -> dict | None:
             "publicada": datetime.fromtimestamp(momento, BOLIVIA).date() if momento else None}
 
 
-def leer_pagina(html: str) -> list[dict]:
-    """Página normal: los posts vienen como JSON dentro del HTML."""
-    posts = []
-    for s in BeautifulSoup(html, "html.parser").select('script[type="application/json"]'):
-        if "comet_sections" not in (s.string or ""):
+def leer_pagina(html: str, extra: list[str] = ()) -> list[dict]:
+    """Página normal: los posts vienen como JSON dentro del HTML y en lo que carga al bajar (extra)."""
+    posts = {}
+    textos = [s.string or "" for s in BeautifulSoup(html, "html.parser").select('script[type="application/json"]')]
+    for t in textos + [linea for cuerpo in extra for linea in cuerpo.splitlines()]:
+        if "comet_sections" not in t:
             continue
         try:
-            datos = json.loads(s.string)
+            datos = json.loads(t)
         except ValueError:
             continue
         for h in _historias(datos):
@@ -83,8 +84,9 @@ def leer_pagina(html: str) -> list[dict]:
             momento = next((t for t in _buscar(h, "creation_time") if isinstance(t, int)), None)
             imagen = next((i["uri"] for k in ("photo_image", "image") for i in _buscar(h, k)
                            if isinstance(i, dict) and str(i.get("uri", "")).startswith("https://scontent")), None)
-            posts.append(_post(texto, _buscar(h, "accessibility_caption"), url, momento, imagen))
-    return [p for p in posts if p]
+            if p := _post(texto, _buscar(h, "accessibility_caption"), url, momento, imagen):
+                posts.setdefault(h["post_id"], p)
+    return list(posts.values())
 
 
 def leer_plugin(html: str) -> list[dict]:
@@ -125,23 +127,62 @@ class Bloqueado(Exception):
     pass
 
 
-def visitar(page, pagina: str) -> list[dict]:
-    plugin = ("https://www.facebook.com/plugins/page.php?tabs=timeline&width=500&height=1500"
-              f"&locale=es_LA&href={quote(pagina, safe='')}")
-    error = None
-    for url, lector in ((pagina, leer_pagina), (plugin, leer_plugin)):
+def cerrar_dialogo(page) -> None:
+    """Cookies y el recuadro «Inicia sesión», que Facebook deja cerrar."""
+    for selector in ('[role="dialog"] [aria-label="Cerrar"]', '[role="dialog"] [aria-label="Close"]',
+                     'text="Permitir todas las cookies"'):
         try:
-            page.goto(url, wait_until="domcontentloaded", timeout=35000)
-            page.wait_for_timeout(3000)
-            html = page.content()
-        except Exception as e:
-            error = e
-            continue
+            boton = page.locator(selector).first
+            if boton.is_visible():
+                boton.click(timeout=1000)
+        except Exception:
+            pass
+
+
+def visitar(page, pagina: str) -> list[dict]:
+    cargas = []
+
+    def anotar(r):
+        if "/api/graphql" in r.url:
+            try:
+                cargas.append(r.text())
+            except Exception:
+                pass
+
+    pistas = []
+    page.on("response", anotar)
+    try:
+        page.goto(pagina, wait_until="domcontentloaded", timeout=35000)
+        page.wait_for_timeout(2500)
+        cerrar_dialogo(page)
+        for _ in range(4):
+            page.mouse.wheel(0, 2500)
+            page.wait_for_timeout(1300)
+        html = page.content()
         if any(b in html.lower() for b in BLOQUEO):
             raise Bloqueado("Facebook indicó bloqueo temporal")
-        if posts := lector(html):
+        if posts := leer_pagina(html, cargas):
             return posts
-    raise RuntimeError(f"{type(error).__name__}" if error else "sin publicaciones visibles sin iniciar sesión")
+        pistas.append("pide iniciar sesión" if "/login" in page.url else
+                      f"«{page.title()[:40]}», {len(html) // 1024} KB, {len(cargas)} cargas")
+    except Bloqueado:
+        raise
+    except Exception as e:
+        pistas.append(type(e).__name__)
+    finally:
+        page.remove_listener("response", anotar)
+
+    try:
+        page.goto("https://www.facebook.com/plugins/page.php?tabs=timeline&width=500&height=1500"
+                  f"&locale=es_LA&href={quote(pagina, safe='')}", wait_until="domcontentloaded", timeout=35000)
+        page.wait_for_timeout(2500)
+        html = page.content()
+        if posts := leer_plugin(html):
+            return posts
+        pistas.append(f"plugin {len(html) // 1024} KB")
+    except Exception as e:
+        pistas.append(f"plugin {type(e).__name__}")
+    raise RuntimeError("sin publicaciones visibles: " + "; ".join(pistas))
 
 
 def main() -> None:
@@ -188,7 +229,7 @@ def main() -> None:
                     break
                 except Exception as e:
                     salud.append(modelo.salud(uni, pagina, "facebook", False, error=str(e)[:160]))
-                    print(f"  {uni['sigla']:<10} {pagina}: {str(e)[:100]}", flush=True)
+                    print(f"  {uni['sigla']:<10} {pagina}: {str(e)[:160]}", flush=True)
                 finally:
                     # Se guarda en cada paso: si el job se corta por tiempo, lo leído igual se publica.
                     if not args.url:

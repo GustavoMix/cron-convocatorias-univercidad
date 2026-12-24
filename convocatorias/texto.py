@@ -18,7 +18,9 @@ def ahora_iso() -> str:
 
 
 def limpiar(texto: str | None) -> str:
-    return re.sub(r"\s+", " ", texto or "").strip()
+    # NFKC pasa a letras normales los títulos escritos con 𝐥𝐞𝐭𝐫𝐚𝐬 𝐝𝐞 𝐚𝐝𝐨𝐫𝐧𝐨.
+    t = unicodedata.normalize("NFKC", texto or "").replace("\u200b", "")
+    return re.sub(r"\s+", " ", t).strip()
 
 
 def norm(texto: str | None) -> str:
@@ -45,9 +47,10 @@ SI = re.compile(
 NO = re.compile(
     r"\bfutbol|\bfutsal|\bseleccion (?:nacional|boliviana|absoluta|sub)|\bconvocados?\b.{0,30}\bpartido|"
     r"\bconferencia de prensa\b|\blicitacion|\banpe\b|\badquisicion de\b|\bcontratacion de (?:obra|servicio|reforma)|"
-    r"\bcotizacion(?:es)?\b|\bmarcha\b|\bparo\b|\bcabildo\b"
+    r"\bcotizacion(?:es)?\b|\bproveedor|\bestudio de mercado\b|\bfirma de convenio|\breconoce la\b|\bmarcha\b|\bparo\b|\bcabildo\b"
 )
 RESULTADO = re.compile(
+    r"^expirad[oa]\b|\bbeneficiari[oa]s de\b|\bentrega de certificados\b|\btras destacar\b|"
     r"\b(?:resultados?|nomina|lista) (?:finales? )?(?:de|del|oficial)\b|\bfelicita(?:mos|ciones)?\b|"
     r"\bconvocatoria (?:desierta|cerrada|anulada)"
 )
@@ -58,14 +61,43 @@ def es_convocatoria(texto: str) -> bool:
     return bool(SI.search(n)) and not NO.search(n) and not RESULTADO.search(n)
 
 
+# Una página fija que solo dice «Becas» informa, pero no convoca.
+FIRME = re.compile(
+    r"\bconvocatorias?\b|\bconvoca|\bconv\b|\bconcurso de\b|\bexamen(?:es)? de\b|\bprueba de suficiencia\b|"
+    r"\binscripciones?\b|\bpostulaciones? (?:abiertas?|hasta|desde|para)|\bingreso directo\b|\b20[23]\d\b"
+)
+VACIAS = {"convocatoria", "convocatorias", "conv", "copy", "copia", "adenda", "publica", "interna", "externa",
+          "final", "nro", "num", "numero", "gestion", "arte", "para", "documento", "comunicado"}
+
+
+def es_firme(titulo: str) -> bool:
+    return es_convocatoria(titulo) and bool(FIRME.search(norm(titulo)))
+
+
+def es_vago(titulo: str) -> bool:
+    """«convocatoria 65» o «convocatorias (1)» no dicen de qué se trata."""
+    return not [p for p in re.findall(r"[a-z]{4,}", norm(titulo)) if p not in VACIAS]
+
+
+def titulo_desde(texto: str) -> str | None:
+    """Saca del documento la frase que dice a qué se convoca."""
+    m = re.search(r"\b(?:se\s+)?convoca(?:toria)?\b[^.;]{0,60}?\b(?:a|al|para|de)\s[^.;:]{20,140}", texto, re.I)
+    if not m:
+        return None
+    t = limpiar(m[0])
+    if len(t) > 130:
+        t = t[:130].rsplit(" ", 1)[0] + "…"
+    return t.capitalize() if t.isupper() else t[0].upper() + t[1:]
+
+
 # El orden importa: gana la primera que coincide.
 CATEGORIAS = (
     ("auxiliares", r"\bauxiliar(?:es|ias?)?\b|\bayudantias?\b"),
     ("elecciones", r"\beleccion(?:es)?\b|\bclaustro\b|\bfrente (?:universitario|estudiantil)"),
     ("docentes", r"\bdocentes?\b|\bcatedratic|\bprofesor|\btiempo horario\b|\bdth\b"),
     ("becas", r"\bbecas?\b|\bbecari[oa]"),
-    ("posgrado", r"\bpos(?:t)?grado|\bmaestrias?\b|\bdiplomados?\b|\bdoctorado|\bespecialidad(?:es)?\b"),
-    ("admision", r"\badmision|\bingreso\b|\bpre ?-?universitario|\bprefacultativo|\bpsa\b|"
+    ("posgrado", r"\bpost?gra|\bmaestrias?\b|\bdiplomados?\b|\bdoctorado|\bespecialidad(?:es)?\b"),
+    ("admision", r"\badmision|\bingreso\b|\bpre ?-?universitario|\bprefacultativo|\bp\.?s\.?a\b|\bvestibular\b|\bsuficiencia\b|"
                  r"\bbachiller|\bsuficiencia academica|\binscripcion"),
     ("investigacion", r"\binvestigacion|\bproyectos concursables|\bferia cientifica|\barticulos cientificos"),
     ("personal", r"\badministrativ|\bconsultor|\bpersonal\b|\bcargo\b|\bvacancia|\bdirector"),
