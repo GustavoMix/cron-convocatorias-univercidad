@@ -2,12 +2,13 @@ import io
 import json
 import shutil
 import unittest
+import zipfile
 from datetime import date, datetime, timedelta
 
 from bs4 import BeautifulSoup
 
 from convocatorias import combinar, documentos, facebook, modelo, web
-from convocatorias.texto import (BOLIVIA, categoria, es_convocatoria, es_firme, es_vago, es_vieja, fecha_limite, hoy, titulo_desde)
+from convocatorias.texto import (BOLIVIA, categoria, es_convocatoria, es_firme, es_vago, es_vieja, fecha_limite, hoy, plazo, titulo_desde)
 
 UNI = {"sigla": "UX", "nombre": "Universidad X", "departamento": "La Paz", "tipo": "publica",
        "dominios": ["ux.edu.bo"], "web": []}
@@ -36,9 +37,23 @@ class Texto(unittest.TestCase):
             "Fecha límite: 08/01/2027": date(2027, 1, 8),
             "Publicado el 3 de diciembre de 2026": None,
             "hasta el 31 de febrero de 2027": None,
+            # Casos reales de la UMSA, UTO y UAJMS
+            "Inicio de trámites 07/12/2026 Fecha límite de postulación 18/01/2027 Resultados hasta el 5 de febrero de 2027":
+                date(2027, 1, 18),
+            "Inscripción a la Prueba de Suficiencia (P.S.A.) del 9 al 24 de diciembre de 2026 y del 2 al 19 de enero de 2027. "
+            "La evaluación se realizará el jueves 21 de enero de 2027": date(2027, 1, 19),
+            "La inscripción al curso se realizará del 07 al 23 de diciembre de 2026. Inicio del curso: 05 de enero de 2027. "
+            "Finalización del curso: 20 de enero de 2027": date(2026, 12, 23),
+            "desde su designación hasta el 24 de diciembre. El plazo de la presentación de los documentos se amplía hasta el "
+            "26 de octubre del 2026 hasta horas 19:00": date(2026, 10, 26),
         }
         for t, f in casos.items():
             self.assertEqual(fecha_limite(t, ref), f, t)
+
+    def test_cita_del_plazo(self):
+        f, cita = plazo("Bases. Período de Inscripción: del 11 de diciembre de 2026 al 7 de enero de 2027. Costo", date(2026, 12, 11))
+        self.assertEqual(f, date(2027, 1, 7))
+        self.assertTrue(cita.endswith("Período de Inscripción: del 11 de diciembre de 2026 al 7 de enero de 2027"), cita)
 
     def test_titulos(self):
         self.assertFalse(es_firme("Becas y Oportunidades en el Extranjero"))
@@ -111,10 +126,16 @@ class Documentos(unittest.TestCase):
             self.assertIn("docentes de Medicina", t, formato)
             self.assertEqual(fecha_limite(t, date(2026, 12, 20)), date(2027, 1, 15), formato)
 
+    def test_word(self):
+        b = io.BytesIO()
+        with zipfile.ZipFile(b, "w") as z:
+            z.writestr("word/document.xml", "<w:p><w:t>Curso</w:t></w:p><w:p><w:t>M&amp;A 2027</w:t></w:p>")
+        self.assertEqual(documentos.texto_de(b.getvalue()), "Curso M&A 2027")
+
     def test_pagina_con_afiche_dentro(self):
         paginas = {"https://ux.edu.bo/n": RespuestaFalsa(
-                       b'<header><img src="/logo.png"></header><main><h1>Aviso</h1><img src="/a/92.png"></main>', "text/html"),
-                   "https://ux.edu.bo/a/92.png": RespuestaFalsa(self.afiche("PNG"), "image/png")}
+                       b'<header><img src="/logo.png"></header><main><h1>Aviso</h1><img src="/a/92-300x210.png"></main>', "text/html"),
+                   "https://ux.edu.bo/a/92.png": RespuestaFalsa(self.afiche("PNG"), "image/png", "https://ux.edu.bo/a/92.png")}
 
         class Falsa:
             get = staticmethod(paginas.__getitem__)
@@ -184,6 +205,12 @@ class Combinar(unittest.TestCase):
         self.assertEqual(filas[0]["fecha_limite"], limite.isoformat())
         self.assertEqual(filas[0]["tambien_en"], [fb["url"]])
         self.assertFalse(filas[0]["nueva"])
+
+    def test_afiche_suelto_se_une_a_su_nota(self):
+        nota = self.fila(imagen="https://ux.edu.bo/92.png")
+        suelto = self.fila(titulo="Convocatoria 92", url="https://ux.edu.bo/92.png")
+        filas = combinar.unir([], [suelto, nota], datetime.now(BOLIVIA).isoformat(timespec="seconds"))
+        self.assertEqual([f["id"] for f in filas], [nota["id"]])
 
     def test_salud(self):
         mala = modelo.salud(UNI, "f", "web", False, error="x")

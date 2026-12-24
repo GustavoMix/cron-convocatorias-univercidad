@@ -6,7 +6,7 @@ import re
 from datetime import date
 from pathlib import Path
 
-from .texto import ahora_iso, categoria, fecha_limite, huella, limpiar, norm
+from .texto import ahora_iso, categoria, huella, limpiar, norm, plazo
 
 RAIZ = Path(__file__).resolve().parent.parent
 FUENTES = RAIZ / "fuentes.json"
@@ -37,7 +37,7 @@ def crear(uni: dict, *, titulo: str, url: str, origen: str, fuente: str, texto: 
     titulo, texto = pulir(titulo), limpiar(texto)
     if not imagen and re.search(r"\.(?:png|jpe?g|webp)$", url, re.I):
         imagen = url  # afiche publicado como imagen suelta
-    limite = fecha_limite(f"{titulo}. {texto}", publicada)
+    limite, cita = plazo(f"{titulo}. {texto}", publicada)
     return {
         "id": huella(uni["sigla"], clave or url.split("#")[0].rstrip("/")),
         "titulo": titulo,
@@ -53,13 +53,14 @@ def crear(uni: dict, *, titulo: str, url: str, origen: str, fuente: str, texto: 
         "resumen": texto if len(texto) <= 1200 else texto[:1200].rsplit(" ", 1)[0] + "…",
         "publicada": publicada.isoformat() if publicada else None,
         "fecha_limite": limite.isoformat() if limite else None,
+        "plazo_texto": cita,
     }
 
 
 def clave_titulo(c: dict) -> str | None:
     """Une la misma convocatoria vista en varios lugares; los títulos cortos no alcanzan."""
     t = "".join(ch for ch in norm(c["titulo"]) if ch.isalnum())
-    return f"{c['sigla']}|{t}" if len(t) >= 35 else None
+    return f"{c['sigla']}|{t}" if len(t) >= 20 else None
 
 
 def salud(uni: dict, fuente: str, tipo: str, ok: bool, encontradas: int = 0, error: str | None = None) -> dict:

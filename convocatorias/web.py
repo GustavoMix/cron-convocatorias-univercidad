@@ -24,7 +24,7 @@ warnings.filterwarnings("ignore", category=XMLParsedAsHTMLWarning)
 
 MAX_BYTES = 12_000_000
 MAX_PAGINAS = 10      # secciones por universidad
-LECTURA = 2           # subirlo hace releer todo lo guardado con el lector mejorado
+LECTURA = 3           # subirlo hace releer todo lo guardado con el lector mejorado
 MAX_DETALLES = 60     # PDF/notas nuevas que se abren por corrida para hallar la fecha límite
 PAUSA = 0.7
 PLAZO = 600           # segundos por universidad
@@ -199,6 +199,11 @@ def cuerpo_de(sopa: BeautifulSoup):
             or sopa.body)
 
 
+def original(url: str) -> str:
+    """WordPress inserta copias reducidas (afiche-724x1024.png); la original se lee mejor."""
+    return re.sub(r"-\d{2,4}x\d{2,4}(?=\.\w{3,4}$)", "", url)
+
+
 def leer_detalle(web: Web, item: dict) -> tuple[str, str | None]:
     """Devuelve (texto, afiche)."""
     r = web.get(item["url"])
@@ -217,14 +222,17 @@ def leer_detalle(web: Web, item: dict) -> tuple[str, str | None]:
     if fecha_limite(texto, a_fecha(item["publicada"])) is None:
         for url in adjuntos(cuerpo, r.url):
             try:
-                a = web.get(url)
+                try:
+                    a = web.get(original(url))
+                except requests.HTTPError:
+                    a = web.get(url)
                 extra = documentos.texto_de(a.content, a.headers.get("content-type", "")) or ""
             except Exception:
                 continue
             if len(extra) > 60:
                 texto = f"{texto} {extra}"
                 if ".pdf" not in url.lower():
-                    afiche = url
+                    afiche = a.url
     return texto, afiche
 
 
@@ -327,6 +335,9 @@ def revisar(uni: dict, conocidas: dict[str, dict]) -> dict:
                              imagen=afiche)
         hallados[i["id"]] = {**nuevo, "detalle_leido": LECTURA}
 
+    # El afiche suelto y la nota que lo contiene son la misma convocatoria, y una sección no es ninguna.
+    dentro = {i["imagen"] for i in hallados.values() if i["imagen"] and i["imagen"] != i["url"]}
+    hallados = {k: i for k, i in hallados.items() if i["url"] not in dentro and i["url"].rstrip("/") not in vistas}
     # «convocatorias (1)» sin número propio ni texto legible no le sirve a nadie.
     hallados = {k: i for k, i in hallados.items()
                 if not es_vago(i["titulo"]) or re.search(r"\d", re.sub(r"\(\d+\)", "", i["titulo"]))}

@@ -23,9 +23,16 @@ def unir(previas: list[dict], nuevas: list[dict], ahora: str) -> list[dict]:
         vieja = todas.get(c["id"], {})
         fila = {**vieja, **c, "primera_vez": vieja.get("primera_vez", ahora), "ultima_vez": ahora}
         # Una relectura sin fecha ni texto no borra lo que ya se sabía.
-        for k in ("fecha_limite", "publicada", "resumen", "imagen"):
-            fila[k] = c.get(k) or vieja.get(k)
+        # Pero si el documento se releyó con un lector mejor, manda lo nuevo.
+        if vieja.get("detalle_leido") == c.get("detalle_leido"):
+            if not c["fecha_limite"]:
+                fila["fecha_limite"], fila["plazo_texto"] = vieja.get("fecha_limite"), vieja.get("plazo_texto")
+            for k in ("publicada", "resumen", "imagen"):
+                fila[k] = c.get(k) or vieja.get(k)
         todas[c["id"]] = fila
+
+    dentro = {c["imagen"] for c in todas.values() if c["imagen"] and c["imagen"] != c["url"]}
+    todas = {k: c for k, c in todas.items() if c["url"] not in dentro}
 
     # La misma convocatoria en web, Facebook y noticias queda una sola vez.
     unicas, por_titulo = [], {}
@@ -40,7 +47,8 @@ def unir(previas: list[dict], nuevas: list[dict], ahora: str) -> list[dict]:
             continue
         otra["primera_vez"] = min(otra["primera_vez"], c["primera_vez"])
         otra["ultima_vez"] = max(otra["ultima_vez"], c["ultima_vez"])
-        otra["fecha_limite"] = otra["fecha_limite"] or c["fecha_limite"]
+        if not otra["fecha_limite"]:
+            otra["fecha_limite"], otra["plazo_texto"] = c["fecha_limite"], c.get("plazo_texto")
         otra["imagen"] = otra["imagen"] or c["imagen"]
         # El código pfbid de Facebook cambia en cada visita: se compara lo que va antes.
         vistos = {u.split("pfbid")[0] for u in (otra["url"], *otra["tambien_en"])}

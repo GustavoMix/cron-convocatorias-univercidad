@@ -124,9 +124,17 @@ FECHA = re.compile(
     r"\b(?P<d>\d{1,2})\s*(?:de\s+)?(?P<mes>" + "|".join(MESES) + r")\b(?:\s*(?:del?|,)?\s*(?:ano\s+)?(?P<a>20\d\d))?"
     r"|\b(?P<d2>\d{1,2})[/.\-](?P<m2>\d{1,2})[/.\-](?P<a2>20\d\d|\d\d)\b"
 )
-CLAVE_FUERTE = re.compile(r"\bhasta\b|\blimite\b|\bcierre\b|\bplazo\b|\bvence|\bvencimiento\b|\bultimo dia\b|\bfinaliza|"
-                          r"\b(?:recepcion|presentacion|entrega) de (?:documentos|documentacion|postulaciones|carpetas|requisitos|file)")
+CLAVE_FUERTE = re.compile(r"\bhasta\b|\blimite\b|\bcierre\b|\bplazo\b|\bvence|\bvencimiento\b|\bultimo dia\b")
 CLAVE_DEBIL = re.compile(r"(?:\bal|\ba)\s+(?:\w+\s+)?$")
+EXPLICITA = re.compile(r"\b(?:fecha|plazo) (?:limite|maxim[oa]|de cierre)(?: (?:de|para) (?:la |las )?(?:postulacion|inscripcion|recepcion|"
+                       r"presentacion|entrega)(?:es)?)?[^.]{0,25}$")
+# De qué se hablaba justo antes de la fecha: gana la última mención.
+TEMA = re.compile(
+    r"(?P<si>\binscripcion|\bpostulacion|\bpostular\b|\bregistro\b|\bconvocatoria abierta|"
+    r"\b(?:recepcion|presentacion|entrega|presentar) (?:de )?(?:l[oa]s? |sus? )?(?:document|postulacion|carpeta|requisito|file|sobre|solicitud))|"
+    r"(?P<no>\bclases\b|\bdesarrollo del\b|\bduracion\b|\bvigencia\b|\bresultados?\b|\bevaluacion|\brealizacion|\bfinalizacion|\binicio de|\bdesignacion|\bactividades academicas|"
+    r"\bpublicacion|\bimpugnacion|\bmatricula|\bentrevista|\bexamen (?:escrito|presencial|oral)|\bcontrato|\banos al\b)"
+)
 
 
 def _fecha(m: re.Match, ref: date) -> date | None:
@@ -144,23 +152,46 @@ def _fecha(m: re.Match, ref: date) -> date | None:
         return None
 
 
-def fecha_limite(texto: str, publicada: date | None = None) -> date | None:
-    """Fecha de cierre, solo si una palabra como «hasta» o «límite» la acompaña."""
-    n = norm(texto)
-    ref = publicada or hoy()
-    fuertes, debiles, fin_previo = [], [], 0
+def _plano(texto: str) -> str:
+    """Como norm(), pero conserva el largo para poder citar el texto original."""
+    return "".join((unicodedata.normalize("NFKD", c)[0].lower() or c)[0] for c in texto)
+
+
+def plazo(texto: str, publicada: date | None = None) -> tuple[date | None, str | None]:
+    """(fecha de cierre, frase de donde sale). Solo cuentan las fechas anunciadas como cierre."""
+    texto = limpiar(texto)
+    n, ref = _plano(texto), publicada or hoy()
+    niveles: tuple[list, ...] = ([], [], [], [])
+    fin_previo = 0
     for m in FECHA.finditer(n):
-        antes = n[max(fin_previo, m.start() - 70):m.start()]
+        cerca, antes = n[max(fin_previo, m.start() - 70):m.start()], n[max(0, m.start() - 170):m.start()]
         fin_previo = m.end()
         f = _fecha(m, ref)
         if not f or not ref - timedelta(days=60) <= f <= ref + timedelta(days=400):
             continue
-        if CLAVE_FUERTE.search(antes):
-            fuertes.append(f)
-        elif CLAVE_DEBIL.search(antes):
-            debiles.append(f)
-    # Con varias etapas gana la última: es peor dar por cerrada una que sigue abierta.
-    return max(fuertes or debiles, default=None)
+        fuerte, debil = CLAVE_FUERTE.search(cerca), CLAVE_DEBIL.search(cerca)
+        tema = next((t.lastgroup for t in reversed(list(TEMA.finditer(antes)))), None)
+        if EXPLICITA.search(cerca):
+            nivel = 0
+        elif (fuerte or debil) and tema == "si":
+            nivel = 1
+        elif (fuerte or debil) and tema is None:
+            nivel = 2 if fuerte else 3
+        else:
+            continue
+        niveles[nivel].append((f, m))
+    for candidatas in niveles:
+        if candidatas:
+            # Con varias etapas gana la última: es peor dar por cerrada una que sigue abierta.
+            f, m = max(candidatas, key=lambda x: x[0])
+            ini = max(0, m.start() - 110)
+            ini = texto.find(" ", ini) + 1 if ini else 0
+            return f, ("…" if ini else "") + texto[ini:m.end()].strip()
+    return None, None
+
+
+def fecha_limite(texto: str, publicada: date | None = None) -> date | None:
+    return plazo(texto, publicada)[0]
 
 
 def a_fecha(valor) -> date | None:

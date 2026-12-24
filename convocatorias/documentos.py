@@ -1,12 +1,15 @@
 """Saca el texto de PDF, PDF escaneados y afiches en imagen (OCR con Tesseract en español)."""
 from __future__ import annotations
 
+import html
 import io
 import os
+import re
 import shutil
 import subprocess
 import tempfile
 import warnings
+import zipfile
 from pathlib import Path
 
 from .texto import limpiar
@@ -52,10 +55,23 @@ def texto_pdf(datos: bytes) -> str:
         return limpiar(" ".join(ocr(p.read_bytes()) for p in sorted(Path(d).glob("*.png")))) or texto
 
 
+def texto_docx(datos: bytes) -> str:
+    try:
+        with zipfile.ZipFile(io.BytesIO(datos)) as z:
+            if z.getinfo("word/document.xml").file_size > 20_000_000:
+                return ""
+            xml = z.read("word/document.xml").decode("utf-8", "replace")
+    except (KeyError, zipfile.BadZipFile):
+        return ""
+    return limpiar(html.unescape(re.sub(r"<[^>]+>", "", re.sub(r"</w:p>|<w:tab/>|<w:br/>", " ", xml))))
+
+
 def texto_de(datos: bytes, tipo: str = "") -> str | None:
-    """None si no es un PDF ni una imagen."""
+    """None si no es un PDF, un Word ni una imagen."""
     if datos[:5] == b"%PDF-":
         return texto_pdf(datos)
+    if datos[:4] == b"PK\x03\x04":
+        return texto_docx(datos)
     if tipo.startswith("image/") and "svg" not in tipo or datos[:3] == b"\xff\xd8\xff" or datos[:4] == b"\x89PNG":
         return ocr(datos)
     return None
