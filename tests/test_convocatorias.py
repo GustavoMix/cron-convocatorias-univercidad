@@ -58,6 +58,8 @@ class Texto(unittest.TestCase):
     def test_primera_fecha_limite_explicita(self):
         t = "Fecha límite de postulación 18/01/2027. Otras: Curso Preuniversitario Fecha límite postulación 05/02/2027"
         self.assertEqual(fecha_limite(t, date(2026, 12, 20)), date(2027, 1, 18))
+        self.assertIsNone(fecha_limite("Se publicará las solicitudes aceptadas hasta el día viernes 18 de diciembre de 2026",
+                                       date(2026, 12, 1)))
         self.assertIsNone(fecha_limite("acceso a la plataforma hasta el 12 de octubre", date(2026, 12, 24)))
 
     def test_materia(self):

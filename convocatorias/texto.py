@@ -148,7 +148,7 @@ TEMA = re.compile(
     r"(?P<si>\binscripcion|\bpostulacion|\bpostular\b|\bregistro\b|\bconvocatoria abierta|"
     r"\b(?:recepcion|presentacion|entrega|presentar) (?:de )?(?:l[oa]s? |sus? )?(?:document|postulacion|carpeta|requisito|file|sobre|solicitud))|"
     r"(?P<no>\bclases\b|\bdesarrollo del\b|\bduracion\b|\bvigencia\b|\bresultados?\b|\bevaluacion|\brealizacion|\bfinalizacion|\binicio de|\bdesignacion|\bactividades academicas|"
-    r"\bpublicacion|\bimpugnacion|\bmatricula|\bentrevista|\bexamen (?:escrito|presencial|oral)|\bcontrato|\banos al\b)"
+    r"\bpublicacion|\bpublicar[ae]?n?\b|\bplataforma del curso\b|\bimpugnacion|\bmatricula|\bentrevista|\bexamen (?:escrito|presencial|oral)|\bcontrato|\banos al\b)"
 )
 
 
