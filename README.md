@@ -15,8 +15,9 @@ GitHub puede atrasar los crons algunos minutos. Para correrlo a mano: **Actions 
 
 1. **Web** (`convocatorias/web.py`): recorre cada sitio oficial, abre los PDF nuevos para hallar la fecha límite,
    lee Google Noticias y descubre qué páginas de Facebook enlaza cada universidad.
-2. **Facebook** (`convocatorias/facebook.py`): lee las publicaciones públicas, incluido el
-   texto que Facebook transcribe de los afiches. Sin login ni camuflaje; si Facebook bloquea, la lectura se detiene.
+2. **Facebook** (`convocatorias/facebook.py`): lee las publicaciones públicas con el recuadro oficial de Facebook para
+   webs, incluido el texto que Facebook transcribe de los afiches. Sin login ni camuflaje: cuando Facebook empieza a
+   pedir sesión, la corrida termina ahí y la siguiente sigue con las páginas que faltaron.
 3. **Publicar** (`convocatorias/combinar.py`): une todo con el historial y quita duplicados.
 
 Si una parte falla, las demás igual publican y no se pierde lo anterior.

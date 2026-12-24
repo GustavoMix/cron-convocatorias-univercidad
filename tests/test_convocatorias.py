@@ -47,6 +47,9 @@ class Texto(unittest.TestCase):
         self.assertEqual(titulo_desde("UTO 2026. SE CONVOCA A CONCURSO DE MÉRITOS PARA DOCENTES. Bases"),
                          "Se convoca a concurso de méritos para docentes")
 
+    def test_pulir(self):
+        self.assertEqual(modelo.pulir("🔵 convocatoria 5 copy (1)"), "Convocatoria 5")
+
     def test_vieja(self):
         self.assertTrue(es_vieja("Convocatoria 2019", None, None))
         self.assertFalse(es_vieja(f"Convocatoria {hoy().year}", None, None))
@@ -104,12 +107,24 @@ class Facebook(unittest.TestCase):
         self.assertEqual(c["id"], otra["id"])
 
     def test_plugin(self):
-        html = f"""<div class="_4-u2 userContentWrapper"><a href="/ux/posts/1"><abbr data-utime="{self.t}">1h</abbr></a>
-        <div data-testid="post_message"><p>Beca comedor 2027: inscripciones abiertas</p></div></div>"""
+        html = """<title>x</title><body><div>UX Oficial</div><div>226 mil seguidores</div>
+        <div><a>UX Oficial</a><span>13h</span><div>Buenos días. <a>#Beca</a> comedor 2027: inscripciones abiertas</div>
+        <img src="https://scontent.x/a.jpg" alt="Puede ser una imagen de texto que dice 'hasta el 9 de enero'"><span>16</span></div>
+        <div><a>UX Oficial</a><span>Dec 16</span><div>Feliz aniversario</div></div></body>"""
         posts = facebook.leer_plugin(html)
-        self.assertEqual(posts[0]["url"], "https://www.facebook.com/ux/posts/1")
-        self.assertEqual(posts[0]["publicada"], hoy())
+        self.assertEqual([p["texto"] for p in posts],
+                         ["Buenos días. #Beca comedor 2027: inscripciones abiertas", "Feliz aniversario"])
+        self.assertEqual(posts[0]["imagen"], "https://scontent.x/a.jpg")
+        c = facebook.a_convocatoria(UNI, "https://www.facebook.com/ux", posts[0])
+        self.assertEqual(c["titulo"], "Beca comedor 2027: inscripciones abiertas")
+        self.assertTrue(c["fecha_limite"].endswith("-01-09"))
+        self.assertIsNone(facebook.a_convocatoria(UNI, "https://www.facebook.com/ux", posts[1]))
 
+    def test_cuando(self):
+        self.assertEqual(facebook.cuando("2d"), hoy() - timedelta(days=2))
+        for t in ("16 dic", "Dec 16", "16 de diciembre de 2025"):
+            self.assertEqual((facebook.cuando(t).month, facebook.cuando(t).day), (12, 16))
+        self.assertIsNone(facebook.cuando("226 mil seguidores"))
 
 class Combinar(unittest.TestCase):
     def fila(self, **k):

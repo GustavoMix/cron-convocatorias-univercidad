@@ -47,7 +47,7 @@ SI = re.compile(
 NO = re.compile(
     r"\bfutbol|\bfutsal|\bseleccion (?:nacional|boliviana|absoluta|sub)|\bconvocados?\b.{0,30}\bpartido|"
     r"\bconferencia de prensa\b|\blicitacion|\banpe\b|\badquisicion de\b|\bcontratacion de (?:obra|servicio|reforma)|"
-    r"\bcotizacion(?:es)?\b|\bproveedor|\bestudio de mercado\b|\bfirma de convenio|\breconoce la\b|\bmarcha\b|\bparo\b|\bcabildo\b"
+    r"\b(?:re)?adecuacion\b|\bcotizacion(?:es)?\b|\bproveedor|\bestudio de mercado\b|\bfirma de convenio|\breconoce la\b|\bmarcha\b|\bparo\b|\bcabildo\b"
 )
 RESULTADO = re.compile(
     r"^expirad[oa]\b|\bbeneficiari[oa]s de\b|\bentrega de certificados\b|\btras destacar\b|"

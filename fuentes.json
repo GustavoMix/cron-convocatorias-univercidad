@@ -13,7 +13,9 @@
     "dominios": [
       "umsa.bo"
     ],
-    "facebook": []
+    "facebook": [
+      "https://www.facebook.com/UMSAinformacion"
+    ]
   },
   {
     "sigla": "UPEA",
@@ -41,7 +43,9 @@
       "umss.edu.bo",
       "umss.edu"
     ],
-    "facebook": []
+    "facebook": [
+      "https://www.facebook.com/UmssBolOficial"
+    ]
   },
   {
     "sigla": "UAGRM",
@@ -58,7 +62,9 @@
       "Gabriel René Moreno",
       "UAGRM"
     ],
-    "facebook": []
+    "facebook": [
+      "https://www.facebook.com/uagrmrectorado"
+    ]
   },
   {
     "sigla": "USFX",
@@ -76,7 +82,9 @@
       "San Francisco Xavier",
       "USFX"
     ],
-    "facebook": []
+    "facebook": [
+      "https://www.facebook.com/FranciscoXavierCh"
+    ]
   },
   {
     "sigla": "UTO",
@@ -92,7 +100,9 @@
     "alias": [
       "Universidad Técnica de Oruro"
     ],
-    "facebook": []
+    "facebook": [
+      "https://www.facebook.com/RTVUTO"
+    ]
   },
   {
     "sigla": "UATF",
@@ -160,7 +170,9 @@
       "Universidad Autónoma del Beni",
       "UABJB"
     ],
-    "facebook": []
+    "facebook": [
+      "https://www.facebook.com/uabjbbeni"
+    ]
   },
   {
     "sigla": "UAP",
@@ -192,7 +204,9 @@
     "alias": [
       "Escuela Militar de Ingeniería"
     ],
-    "facebook": []
+    "facebook": [
+      "https://www.facebook.com/EMIBoliviaPaginaOficial"
+    ]
   },
   {
     "sigla": "UPEDAGOGICA",
@@ -208,7 +222,9 @@
     "alias": [
       "Universidad Pedagógica"
     ],
-    "facebook": []
+    "facebook": [
+      "https://www.facebook.com/upedagogica.bolivia"
+    ]
   },
   {
     "sigla": "UASB",
@@ -224,7 +240,9 @@
     "alias": [
       "Universidad Andina Simón Bolívar"
     ],
-    "facebook": []
+    "facebook": [
+      "https://www.facebook.com/universidadandina.bolivar"
+    ]
   },
   {
     "sigla": "UCB",
@@ -243,7 +261,11 @@
     "alias": [
       "Universidad Católica Boliviana"
     ],
-    "facebook": []
+    "facebook": [
+      "https://www.facebook.com/UCB.BOLIVIA",
+      "https://www.facebook.com/ucbcochabamba",
+      "https://www.facebook.com/61551223865131"
+    ]
   },
   {
     "sigla": "USALESIANA",
@@ -260,7 +282,10 @@
     "alias": [
       "Universidad Salesiana de Bolivia"
     ],
-    "facebook": []
+    "facebook": [
+      "https://www.facebook.com/UniversidadSalesianadeBolivia",
+      "https://www.facebook.com/USalesianaCOCHABAMBA"
+    ]
   },
   {
     "sigla": "UNIVALLE",
@@ -293,7 +318,9 @@
     "alias": [
       "Universidad Privada Boliviana"
     ],
-    "facebook": []
+    "facebook": [
+      "https://www.facebook.com/UPBoficial"
+    ]
   },
   {
     "sigla": "UPSA",
@@ -309,7 +336,9 @@
     "alias": [
       "Universidad Privada de Santa Cruz"
     ],
-    "facebook": []
+    "facebook": [
+      "https://www.facebook.com/boliviaupsa"
+    ]
   },
   {
     "sigla": "UNIFRANZ",
@@ -322,7 +351,9 @@
     "dominios": [
       "unifranz.edu.bo"
     ],
-    "facebook": []
+    "facebook": [
+      "https://www.facebook.com/unifranz.edu"
+    ]
   },
   {
     "sigla": "CEUB",
@@ -335,7 +366,9 @@
     "dominios": [
       "ceub.edu.bo"
     ],
-    "facebook": []
+    "facebook": [
+      "https://www.facebook.com/ceubbolivia"
+    ]
   },
   {
     "sigla": "MINEDU",

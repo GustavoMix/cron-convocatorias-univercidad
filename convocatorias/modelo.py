@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import json
+import re
 from datetime import date
 from pathlib import Path
 
@@ -24,9 +25,18 @@ def escribir(ruta: Path, datos) -> None:
     ruta.write_text(json.dumps(datos, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
 
+def pulir(titulo: str) -> str:
+    """Quita adornos del inicio y restos del nombre de archivo: «convocatoria 5 copy (1)»."""
+    t = re.sub(r"^[^\w¡¿«\"(]+", "", limpiar(titulo))
+    t = re.sub(r"(?:[\s–-]+(?:copy|copia|ok)|\s*\(\d+\))+$", "", t, flags=re.I)
+    return t[:1].upper() + t[1:220]
+
+
 def crear(uni: dict, *, titulo: str, url: str, origen: str, fuente: str, texto: str = "",
           publicada: date | None = None, imagen: str | None = None, clave: str | None = None) -> dict:
-    titulo, texto = limpiar(titulo)[:220], limpiar(texto)
+    titulo, texto = pulir(titulo), limpiar(texto)
+    if not imagen and re.search(r"\.(?:png|jpe?g|webp)$", url, re.I):
+        imagen = url  # afiche publicado como imagen suelta
     limite = fecha_limite(f"{titulo}. {texto}", publicada)
     return {
         "id": huella(uni["sigla"], clave or url.split("#")[0].rstrip("/")),

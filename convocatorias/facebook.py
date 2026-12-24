@@ -4,7 +4,8 @@
     python -m convocatorias.facebook --url https://www.facebook.com/PAGINA
 
 Mismo criterio que cron-canales-facebook: sin login, sin camuflar el navegador y
-sin rotar IP. Si Facebook avisa que bloqueó, se detiene la lectura.
+sin rotar IP. Cuando Facebook empieza a pedir sesión se termina la corrida, y la
+siguiente sigue con las páginas que llevan más tiempo sin revisarse.
 """
 from __future__ import annotations
 
@@ -12,13 +13,13 @@ import argparse
 import json
 import re
 import time
-from datetime import datetime
+from datetime import date, datetime, timedelta
 from urllib.parse import quote
 
-from bs4 import BeautifulSoup
+from bs4 import BeautifulSoup, NavigableString
 
 from . import modelo
-from .texto import BOLIVIA, es_convocatoria, es_vieja, limpiar, norm
+from .texto import BOLIVIA, es_convocatoria, es_vieja, hoy, limpiar, norm
 
 PAUSA = 5
 BLOQUEO = ("temporarily blocked", "temporalmente bloqueado", "bloqueado temporalmente")
@@ -66,11 +67,11 @@ def _post(texto, imagenes, url, momento, imagen) -> dict | None:
             "publicada": datetime.fromtimestamp(momento, BOLIVIA).date() if momento else None}
 
 
-def leer_pagina(html: str, extra: list[str] = ()) -> list[dict]:
-    """Página normal: los posts vienen como JSON dentro del HTML y en lo que carga al bajar (extra)."""
+def leer_pagina(html: str) -> list[dict]:
+    """Página normal: los posts vienen como JSON dentro del HTML."""
     posts = {}
-    textos = [s.string or "" for s in BeautifulSoup(html, "html.parser").select('script[type="application/json"]')]
-    for t in textos + [linea for cuerpo in extra for linea in cuerpo.splitlines()]:
+    for s in BeautifulSoup(html, "html.parser").select('script[type="application/json"]'):
+        t = s.string or ""
         if "comet_sections" not in t:
             continue
         try:
@@ -89,34 +90,78 @@ def leer_pagina(html: str, extra: list[str] = ()) -> list[dict]:
     return list(posts.values())
 
 
+CUANDO = re.compile(
+    r"^(?:(?P<n>\d+)\s*(?P<u>min|m|h|d|sem|w)|(?P<d>\d{1,2}) (?:de )?(?P<mes>[a-z]{3})[a-z]*\.?(?: (?:de )?(?P<a>20\d\d))?"
+    r"|(?P<mes2>[a-z]{3})[a-z]* (?P<d2>\d{1,2})(?:, (?P<a2>20\d\d))?|(?P<ayer>ayer|yesterday)\b.*)$")
+MES = {m: i // 2 + 1 for i, m in enumerate(
+    "ene jan feb feb mar mar abr apr may may jun jun jul jul ago aug sep sep oct oct nov nov dic dec".split())}
+
+
+def cuando(texto: str) -> date | None:
+    """«13h», «2d», «16 dic» o «Dec 16» a fecha."""
+    m = CUANDO.match(norm(texto))
+    if not m:
+        return None
+    if m["ayer"]:
+        return hoy() - timedelta(days=1)
+    if m["n"]:
+        dias = {"d": 1, "sem": 7, "w": 7}.get(m["u"], 0) * int(m["n"])
+        horas = int(m["n"]) if m["u"] == "h" else 0
+        return (datetime.now(BOLIVIA) - timedelta(days=dias, hours=horas)).date()
+    mes, d, a = MES.get(m["mes"] or m["mes2"]), int(m["d"] or m["d2"]), m["a"] or m["a2"]
+    try:
+        f = date(int(a) if a else hoy().year, mes, d)
+        return f.replace(year=f.year - 1) if not a and f > hoy() else f
+    except (TypeError, ValueError):
+        return None
+
+
 def leer_plugin(html: str) -> list[dict]:
-    """Page Plugin: el recuadro oficial de Facebook para incrustar páginas en webs."""
-    posts = []
+    """Page Plugin: el recuadro oficial de Facebook para incrustar páginas en webs.
+
+    No trae marcas estables, pero cada post empieza igual: nombre de la página y luego hace cuánto salió.
+    """
     sopa = BeautifulSoup(html, "html.parser")
-    for hora in sopa.select("abbr[data-utime]"):
-        caja = hora.find_parent(class_=re.compile("userContentWrapper")) or hora.find_parent(attrs={"role": "article"})
-        if caja is None:
-            continue
-        msg = caja.select_one('[data-testid="post_message"], .userContent')
-        enlace = hora.find_parent("a")
-        url = enlace.get("href", "") if enlace else ""
-        url = "https://www.facebook.com" + url if url.startswith("/") else url
-        fotos = caja.select("img[alt]")
-        imagen = next((i["src"] for i in fotos if "scontent" in i.get("src", "")), None)
-        posts.append(_post(msg.get_text("\n") if msg else "", [i["alt"] for i in fotos], url or None,
-                           int(hora["data-utime"]), imagen))
-    return [p for p in posts if p]
+    for x in sopa(["script", "style", "noscript", "title"]):
+        x.decompose()
+    trozos = []  # (texto, imagen) en el orden en que se ven
+    for x in (sopa.body or sopa).descendants:
+        if isinstance(x, NavigableString):
+            if t := limpiar(x):
+                trozos.append((t, None))
+        elif x.name == "img":
+            trozos.append((x.get("alt") or "", x.get("src") or ""))
+    textos = [t for t, img in trozos if img is None]
+    if not textos:
+        return []
+    nombre = textos[0]
+    inicios = []
+    for i, (t, img) in enumerate(trozos):
+        if img is None and t == nombre:
+            sigue = next(((j, u) for j, (u, im) in enumerate(trozos[i + 1:i + 6], i + 1) if im is None), None)
+            if sigue and cuando(sigue[1]):
+                inicios.append((sigue[0], cuando(sigue[1])))
+    posts = []
+    for k, (ini, fecha) in enumerate(inicios):
+        cuerpo = trozos[ini + 1:inicios[k + 1][0] if k + 1 < len(inicios) else None]
+        # Lo suelto con solo cifras son reacciones y la duración de los videos.
+        texto = " ".join(t for t, img in cuerpo if img is None and re.search(r"[^\W\d]{2}", t) and t != nombre)
+        fotos = [(alt, src) for alt, src in cuerpo if src is not None]
+        imagen = next((src for alt, src in fotos if "scontent" in src and "emoji" not in src), None)
+        if p := _post(texto, [alt for alt, _ in fotos], None, None, imagen):
+            posts.append({**p, "publicada": fecha})
+    return posts
 
 
 def a_convocatoria(uni: dict, pagina: str, p: dict) -> dict | None:
     todo = f"{p['texto']} {p['ocr']}".strip()
     if not es_convocatoria(todo[:1200]):
         return None
-    lineas = [x for x in map(limpiar, p["texto"].splitlines()) if len(re.findall(r"\w", x)) >= 10]
+    lineas = [x for x in map(limpiar, re.split(r"\n|(?<=[.!?]) ", p["texto"])) if len(re.findall(r"\w", x)) >= 10]
     # La línea que nombra la convocatoria es mejor título que un saludo.
     titulo = next((x for x in lineas if es_convocatoria(x)), None) or (lineas[0] if lineas else p["ocr"])
     # Facebook cambia el enlace pfbid en cada visita, así que la identidad sale del texto.
-    item = modelo.crear(uni, titulo=titulo[:160], url=(p["url"] or pagina), origen="facebook", fuente=pagina,
+    item = modelo.crear(uni, titulo=titulo.replace("#", "")[:160], url=(p["url"] or pagina), origen="facebook", fuente=pagina,
                         texto=todo, publicada=p["publicada"], imagen=p["imagen"],
                         clave=f"{pagina.lower()}|{norm(todo)[:200]}")
     limite = datetime.fromisoformat(item["fecha_limite"]).date() if item["fecha_limite"] else None
@@ -124,6 +169,10 @@ def a_convocatoria(uni: dict, pagina: str, p: dict) -> dict | None:
 
 
 class Bloqueado(Exception):
+    pass
+
+
+class PideSesion(Exception):
     pass
 
 
@@ -139,50 +188,29 @@ def cerrar_dialogo(page) -> None:
             pass
 
 
+def abrir(page, url: str) -> str:
+    page.goto(url, wait_until="domcontentloaded", timeout=35000)
+    page.wait_for_timeout(3500)
+    if "/login" in page.url:
+        raise PideSesion("Facebook pide iniciar sesión")
+    html = page.content()
+    if any(b in html.lower() for b in BLOQUEO):
+        raise Bloqueado("Facebook indicó bloqueo temporal")
+    return html
+
+
 def visitar(page, pagina: str) -> list[dict]:
-    cargas = []
-
-    def anotar(r):
-        if "/api/graphql" in r.url:
-            try:
-                cargas.append(r.text())
-            except Exception:
-                pass
-
-    pistas = []
-    page.on("response", anotar)
-    try:
-        page.goto(pagina, wait_until="domcontentloaded", timeout=35000)
-        page.wait_for_timeout(2500)
+    """El recuadro oficial trae varios posts; la página normal, sin sesión, solo el último."""
+    posts = leer_plugin(abrir(page, "https://www.facebook.com/plugins/page.php?tabs=timeline&width=500&height=1500"
+                                    f"&locale=es_LA&href={quote(pagina, safe='')}"))
+    if not posts:
+        abrir(page, pagina)
         cerrar_dialogo(page)
-        for _ in range(4):
-            page.mouse.wheel(0, 2500)
-            page.wait_for_timeout(1300)
-        html = page.content()
-        if any(b in html.lower() for b in BLOQUEO):
-            raise Bloqueado("Facebook indicó bloqueo temporal")
-        if posts := leer_pagina(html, cargas):
-            return posts
-        pistas.append("pide iniciar sesión" if "/login" in page.url else
-                      f"«{page.title()[:40]}», {len(html) // 1024} KB, {len(cargas)} cargas")
-    except Bloqueado:
-        raise
-    except Exception as e:
-        pistas.append(type(e).__name__)
-    finally:
-        page.remove_listener("response", anotar)
-
-    try:
-        page.goto("https://www.facebook.com/plugins/page.php?tabs=timeline&width=500&height=1500"
-                  f"&locale=es_LA&href={quote(pagina, safe='')}", wait_until="domcontentloaded", timeout=35000)
-        page.wait_for_timeout(2500)
-        html = page.content()
-        if posts := leer_plugin(html):
-            return posts
-        pistas.append(f"plugin {len(html) // 1024} KB")
-    except Exception as e:
-        pistas.append(f"plugin {type(e).__name__}")
-    raise RuntimeError("sin publicaciones visibles: " + "; ".join(pistas))
+        page.wait_for_timeout(1000)
+        posts = leer_pagina(page.content())
+    if not posts:
+        raise RuntimeError(f"sin publicaciones visibles en «{page.title()[:50]}»")
+    return posts
 
 
 def main() -> None:
@@ -205,10 +233,11 @@ def main() -> None:
             if s["tipo"] == "facebook" and s["sigla"] in unis and not unis[s["sigla"]].get("facebook"):
                 paginas.setdefault(s["fuente"], unis[s["sigla"]])
     unicas = {u.lower(): (u, uni) for u, uni in paginas.items()}
-    lote = list(unicas.values())
+    revisadas = {s["fuente"].lower(): s["revisado_en"] for s in modelo.leer(modelo.SALUD, []) if s["tipo"] == "facebook"}
+    lote = [unicas[k] for k in sorted(unicas, key=lambda k: revisadas.get(k, ""))]
     print(f"{len(lote)} páginas de Facebook")
 
-    items, salud = {}, []
+    items, salud, muros = {}, [], 0
     if lote:
         from playwright.sync_api import sync_playwright
         with sync_playwright() as p:
@@ -219,6 +248,7 @@ def main() -> None:
                     time.sleep(PAUSA)
                 try:
                     posts = visitar(page, pagina)
+                    muros = 0
                     nuevas = [c for c in (a_convocatoria(uni, pagina, x) for x in posts) if c]
                     items.update({c["id"]: c for c in nuevas})
                     salud.append(modelo.salud(uni, pagina, "facebook", True, len(nuevas)))
@@ -227,6 +257,13 @@ def main() -> None:
                     salud.append(modelo.salud(uni, pagina, "facebook", False, error=str(e)))
                     print("  Bloqueo temporal: se detiene la lectura.")
                     break
+                except PideSesion as e:
+                    salud.append(modelo.salud(uni, pagina, "facebook", False, error=str(e)))
+                    print(f"  {uni['sigla']:<10} {pagina}: {e}", flush=True)
+                    muros += 1
+                    if muros == 4:
+                        print(f"  Quedan {len(lote) - n - 1} páginas para la próxima corrida.")
+                        break
                 except Exception as e:
                     salud.append(modelo.salud(uni, pagina, "facebook", False, error=str(e)[:160]))
                     print(f"  {uni['sigla']:<10} {pagina}: {str(e)[:160]}", flush=True)
