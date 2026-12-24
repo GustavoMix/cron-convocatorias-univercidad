@@ -10,7 +10,7 @@ from collections import Counter
 from datetime import datetime, timedelta
 
 from . import modelo
-from .texto import a_fecha, ahora_iso, descartada, hoy
+from .texto import a_fecha, ahora_iso, descartada, es_portada, es_vago, hoy
 
 DIAS_HISTORIAL = 120
 PRIORIDAD = {"web": 0, "facebook": 1, "noticias": 2}
@@ -18,7 +18,8 @@ PRIORIDAD = {"web": 0, "facebook": 1, "noticias": 2}
 
 def unir(previas: list[dict], nuevas: list[dict], ahora: str) -> list[dict]:
     # Al mejorar los filtros, lo que ya no pasa también sale del historial.
-    todas = {c["id"]: dict(c) for c in previas if not descartada(c["titulo"])}
+    todas = {c["id"]: dict(c) for c in previas if not (
+        descartada(c["titulo"]) or es_portada(c["url"]) or es_vago(c["titulo"]) and len(c["resumen"] or "") <= 60)}
     for c in todas.values():
         if not c.get("plazo_texto"):  # fecha del primer lector, que confundía las etapas
             c["fecha_limite"] = c["plazo_texto"] = None

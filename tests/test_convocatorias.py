@@ -8,7 +8,7 @@ from datetime import date, datetime, timedelta
 from bs4 import BeautifulSoup
 
 from convocatorias import combinar, documentos, facebook, modelo, web
-from convocatorias.texto import (BOLIVIA, categoria, es_convocatoria, es_firme, es_vago, es_vieja, fecha_limite, hoy, plazo, titulo_desde)
+from convocatorias.texto import (BOLIVIA, categoria, es_convocatoria, es_firme, es_vago, es_vieja, fecha_limite, hoy, materia, plazo, titulo_desde)
 
 UNI = {"sigla": "UX", "nombre": "Universidad X", "departamento": "La Paz", "tipo": "publica",
        "dominios": ["ux.edu.bo"], "web": []}
@@ -54,6 +54,17 @@ class Texto(unittest.TestCase):
         f, cita = plazo("Bases. Período de Inscripción: del 11 de diciembre de 2026 al 7 de enero de 2027. Costo", date(2026, 12, 11))
         self.assertEqual(f, date(2027, 1, 7))
         self.assertTrue(cita.endswith("Período de Inscripción: del 11 de diciembre de 2026 al 7 de enero de 2027"), cita)
+
+    def test_primera_fecha_limite_explicita(self):
+        t = "Fecha límite de postulación 18/01/2027. Otras: Curso Preuniversitario Fecha límite postulación 05/02/2027"
+        self.assertEqual(fecha_limite(t, date(2026, 12, 20)), date(2027, 1, 18))
+        self.assertIsNone(fecha_limite("acceso a la plataforma hasta el 12 de octubre", date(2026, 12, 24)))
+
+    def test_materia(self):
+        self.assertEqual(materia("para la provisión de Docente en la asignatura ESTADÍSTICA ll. Gestión 2027"), "Estadística II")
+        self.assertEqual(materia("Docente de la materia Derecho Civil para la gestión"), "Derecho Civil")
+        self.assertIsNone(materia("Convocatoria docente"))
+        self.assertEqual(categoria("CONV. EXAMEN DE SUFICIENCIA – FCEFA"), "docentes")
 
     def test_titulos(self):
         self.assertFalse(es_firme("Becas y Oportunidades en el Extranjero"))

@@ -17,14 +17,14 @@ import requests
 from bs4 import BeautifulSoup, XMLParsedAsHTMLWarning
 
 from . import documentos, modelo
-from .texto import (a_fecha, es_convocatoria, es_firme, es_vago, es_vieja, fecha_en_url, fecha_limite, limpiar, norm,
+from .texto import (a_fecha, es_convocatoria, es_firme, es_portada, es_vago, es_vieja, fecha_en_url, fecha_limite, limpiar, materia, norm,
                     titulo_desde)
 
 warnings.filterwarnings("ignore", category=XMLParsedAsHTMLWarning)
 
 MAX_BYTES = 12_000_000
 MAX_PAGINAS = 10      # secciones por universidad
-LECTURA = 3           # subirlo hace releer todo lo guardado con el lector mejorado
+LECTURA = 4           # subirlo hace releer todo lo guardado con el lector mejorado
 MAX_DETALLES = 90     # PDF/notas nuevas que se abren por corrida para hallar la fecha límite
 PAUSA = 0.7
 PLAZO = 600           # segundos por universidad
@@ -148,7 +148,7 @@ def leer_html(uni: dict, html: str, base: str) -> tuple[list[dict], list[str], l
         es_archivo = bool(ARCHIVO.search(url))
         if not es_archivo and corto and SECCION.search(norm(f"{titulo} {urlparse(url).path}")):
             secciones.append(url)
-        elif not corto and es_firme(titulo) and not en_menu(a):
+        elif not corto and es_firme(titulo) and not en_menu(a) and not es_portada(url):
             titulo = re.sub(r"^vigente\s+", "", titulo, flags=re.I)
             items.append(modelo.crear(uni, titulo=titulo, url=url, origen="web",
                                       fuente=urlparse(base).hostname, publicada=fecha_en_url(url)))
@@ -330,6 +330,8 @@ def revisar(uni: dict, conocidas: dict[str, dict]) -> dict:
         except Exception:  # PDF dañado, enlace caído...: queda sin fecha límite
             texto, afiche = "", None
         titulo = es_vago(i["titulo"]) and titulo_desde(texto) or i["titulo"]
+        if (m := materia(texto)) and norm(m) not in norm(titulo):
+            titulo = f"{m}: {titulo}"
         nuevo = modelo.crear(uni, titulo=titulo, url=i["url"], origen="web", fuente=i["fuente"],
                              texto=texto or i["resumen"], publicada=a_fecha(i["publicada"]),
                              imagen=afiche)
@@ -338,9 +340,10 @@ def revisar(uni: dict, conocidas: dict[str, dict]) -> dict:
     # El afiche suelto y la nota que lo contiene son la misma convocatoria, y una sección no es ninguna.
     dentro = {i["imagen"] for i in hallados.values() if i["imagen"] and i["imagen"] != i["url"]}
     hallados = {k: i for k, i in hallados.items() if i["url"] not in dentro and i["url"].rstrip("/") not in vistas}
-    # «convocatorias (1)» sin número propio ni texto legible no le sirve a nadie.
+    # «Convocatoria 64» sin nada legible adentro no le sirve a nadie.
     hallados = {k: i for k, i in hallados.items()
-                if not es_vago(i["titulo"]) or re.search(r"\d", re.sub(r"\(\d+\)", "", i["titulo"]))}
+                if not es_vago(i["titulo"]) or len(i["resumen"] or "") > 60 or i.get("detalle_leido") and
+                len(conocidas.get(k, {}).get("resumen") or "") > 60}
     print(f"{uni['sigla']:<10} {len(hallados):>3} convocatorias, {len(vistas)} páginas, "
           f"{len(set(facebook))} Facebook", flush=True)
     # Más de 4 suelen ser enlaces a facultades o terceros: las primeras son las institucionales.

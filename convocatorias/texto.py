@@ -50,10 +50,15 @@ NO = re.compile(
     r"\b(?:re)?adecuacion\b|\bcotizacion(?:es)?\b|\bproveedor|\bestudio de mercado\b|\bfirma de convenio|\breconoce la\b|\bmarcha\b|\bparo\b|\bcabildo\b"
 )
 RESULTADO = re.compile(
-    r"\bsin convocatorias\b|\bninguna convocatoria\b|^expirad[oa]\b|\bbeneficiari[oa]s de\b|\bentrega de certificados\b|\btras destacar\b|"
+    r"\bsin convocatorias\b|\btodas nuestras convocatorias\b|\borden de servicio\b|\bposesion de\b|\bninguna convocatoria\b|^expirad[oa]\b|\bbeneficiari[oa]s de\b|\bentrega de certificados\b|\btras destacar\b|"
     r"\b(?:resultados?|nomina|lista) (?:finales? )?(?:de|del|oficial)\b|\bfelicita(?:mos|ciones)?\b|"
     r"\bconvocatoria (?:desierta|cerrada|anulada)"
 )
+
+
+def es_portada(url: str) -> bool:
+    """Un enlace a la página de inicio nunca es una convocatoria concreta."""
+    return bool(re.fullmatch(r"https?://[^/]+(?:/(?:inicio|home|index\.\w+)?/?)?", url))
 
 
 def descartada(texto: str) -> bool:
@@ -83,6 +88,16 @@ def es_vago(titulo: str) -> bool:
     return not [p for p in re.findall(r"[a-z]{4,}", norm(titulo)) if p not in VACIAS]
 
 
+def materia(texto: str) -> str | None:
+    """En las convocatorias docentes el título suele traer un código; la materia está en el documento."""
+    m = re.search(r"\bdocente (?:en|para|de) (?:la |las )?(?:asignatura|materia)s?(?: de)?:?\s+([^.,;:(|]{4,60})", texto, re.I)
+    if not m:
+        return None
+    t = re.split(r"\b(?:gesti[oó]n|sede|paralelo|sigla|para|con)\b", limpiar(m[1]), flags=re.I)[0].strip(" -–")
+    t = re.sub(r"\bl(l*)$", lambda x: "I" * len(x[0]), t)  # el OCR lee «II» como «ll»
+    return (re.sub(r"\bI+$", lambda x: x[0].upper(), t.capitalize(), flags=re.I) if t.isupper() or t[:4].isupper() else t) if len(t) >= 4 else None
+
+
 def titulo_desde(texto: str) -> str | None:
     """Saca del documento la frase que dice a qué se convoca."""
     m = re.search(r"\b(?:se\s+)?convoca(?:toria)?\b[^.;]{0,60}?\b(?:a|al|para|de)\s[^.;:]{20,140}", texto, re.I)
@@ -98,10 +113,10 @@ def titulo_desde(texto: str) -> str | None:
 CATEGORIAS = (
     ("auxiliares", r"\bauxiliar(?:es|ias?)?\b|\bayudantias?\b"),
     ("elecciones", r"\beleccion(?:es)?\b|\bclaustro\b|\bfrente (?:universitario|estudiantil)"),
-    ("docentes", r"\bdocentes?\b|\bcatedratic|\bprofesor|\btiempo horario\b|\bdth\b"),
+    ("docentes", r"\bdocentes?\b|\bdocencia\b|\bexamen de suficiencia\b|\bcatedratic|\bprofesor|\btiempo horario\b|\bdth\b"),
     ("becas", r"\bbecas?\b|\bbecari[oa]"),
     ("posgrado", r"\bpost?gra|\bmaestrias?\b|\bdiplomados?\b|\bdoctorado|\bespecialidad(?:es)?\b"),
-    ("admision", r"\badmision|\bingreso\b|\bpre ?-?universitario|\bprefacultativo|\bp\.?s\.?a\b|\bvestibular\b|\bsuficiencia\b|"
+    ("admision", r"\badmision|\bingreso\b|\bpre ?-?universitario|\bprefacultativo|\bp\.?s\.?a\b|\bvestibular\b|"
                  r"\bbachiller|\bsuficiencia academica|\binscripcion"),
     ("investigacion", r"\binvestigacion|\bproyectos concursables|\bferia cientifica|\barticulos cientificos"),
     ("personal", r"\badministrativ|\bconsultor|\bpersonal\b|\bcargo\b|\bvacancia|\bdirector"),
@@ -169,6 +184,9 @@ def plazo(texto: str, publicada: date | None = None) -> tuple[date | None, str |
         f = _fecha(m, ref)
         if not f or not ref - timedelta(days=60) <= f <= ref + timedelta(days=400):
             continue
+        sin_anio = not (m["a"] or m["a2"])
+        if sin_anio and not -60 <= (f - ref).days <= 150:  # el año se supuso: solo vale si queda cerca
+            continue
         fuerte, debil = CLAVE_FUERTE.search(cerca), CLAVE_DEBIL.search(cerca)
         tema = next((t.lastgroup for t in reversed(list(TEMA.finditer(antes)))), None)
         if EXPLICITA.search(cerca):
@@ -183,9 +201,10 @@ def plazo(texto: str, publicada: date | None = None) -> tuple[date | None, str |
     for candidatas in niveles:
         if candidatas:
             # Con varias etapas gana la última: es peor dar por cerrada una que sigue abierta.
-            f, m = max(candidatas, key=lambda x: x[0])
+            # Salvo si dice «fecha límite»: ahí la primera es la propia y las demás, de otras listadas abajo.
+            f, m = candidatas[0] if candidatas is niveles[0] else max(candidatas, key=lambda x: x[0])
             ini = max(0, m.start() - 110)
-            ini = texto.find(" ", ini) + 1 if ini else 0
+            ini = texto.find(" ", ini, m.start()) + 1 or m.start() if ini else 0
             return f, ("…" if ini else "") + texto[ini:m.end()].strip()
     return None, None
 
