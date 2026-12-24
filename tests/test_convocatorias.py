@@ -1,0 +1,133 @@
+import json
+import unittest
+from datetime import date, datetime, timedelta
+
+from bs4 import BeautifulSoup
+
+from convocatorias import combinar, facebook, modelo, web
+from convocatorias.texto import BOLIVIA, categoria, es_convocatoria, es_vieja, fecha_limite, hoy
+
+UNI = {"sigla": "UX", "nombre": "Universidad X", "departamento": "La Paz", "tipo": "publica",
+       "dominios": ["ux.edu.bo"], "web": []}
+
+
+class Texto(unittest.TestCase):
+    def test_filtro(self):
+        for t in ("Convocatoria docente 2026", "convocatoria_de_personal_docente", "Se convoca a concurso de méritos",
+                  "Beca alimentación gestión 2027", "Prueba de Suficiencia Académica", "PRE-UNIVERSITARIO 2027"):
+            self.assertTrue(es_convocatoria(t), t)
+        for t in ("Convocatoria a la selección boliviana de fútbol", "Resultados de la convocatoria docente",
+                  "Convocatoria ANPE adquisición de equipos", "Feliz Navidad"):
+            self.assertFalse(es_convocatoria(t), t)
+
+    def test_categoria(self):
+        self.assertEqual(categoria("Convocatoria auxiliares de docencia"), "auxiliares")
+        self.assertEqual(categoria("Convocatoria docente tiempo horario"), "docentes")
+        self.assertEqual(categoria("Beca comedor"), "becas")
+        self.assertEqual(categoria("Convocatoria 5/2026", "examen de ingreso"), "admision")
+
+    def test_fecha_limite(self):
+        ref = date(2026, 12, 20)
+        casos = {
+            "Recepción hasta el viernes 15 de enero de 2027": date(2027, 1, 15),
+            "Inscripciones del 5 al 20 de enero": date(2027, 1, 20),
+            "Fecha límite: 08/01/2027": date(2027, 1, 8),
+            "Publicado el 3 de diciembre de 2026": None,
+            "hasta el 31 de febrero de 2027": None,
+        }
+        for t, f in casos.items():
+            self.assertEqual(fecha_limite(t, ref), f, t)
+
+    def test_vieja(self):
+        self.assertTrue(es_vieja("Convocatoria 2019", None, None))
+        self.assertFalse(es_vieja(f"Convocatoria {hoy().year}", None, None))
+        self.assertFalse(es_vieja("Convocatoria 2019", None, hoy()))
+
+
+class Web(unittest.TestCase):
+    def test_html(self):
+        html = """<a href="/convocatorias">Convocatorias</a>
+        <div><h3>Convocatoria a concurso de méritos docentes</h3><a href="/a/doc.pdf">Descargar</a></div>
+        <a href="https://otro.com/x">Convocatoria docente en otro sitio web</a>
+        <a href="/n/1">Aniversario de la universidad este lunes</a>
+        <a href="https://www.facebook.com/sharer.php?u=x">f</a><a href="https://facebook.com/UXoficial/">f</a>
+        <a href="https://www.facebook.com/profile.php?id=1000123">f</a><a href="https://nofacebook.com/malo">f</a>"""
+        items, secciones, fb = web.leer_html(UNI, html, "https://www.ux.edu.bo/")
+        self.assertEqual([(i["titulo"], i["url"]) for i in items],
+                         [("Convocatoria a concurso de méritos docentes", "https://www.ux.edu.bo/a/doc.pdf")])
+        self.assertEqual(secciones, ["https://www.ux.edu.bo/convocatorias"])
+        self.assertEqual(fb, ["https://www.facebook.com/UXoficial", "https://www.facebook.com/1000123"])
+
+    def test_nombre_de_archivo(self):
+        a = BeautifulSoup('<a href="x"></a>', "html.parser").a
+        self.assertEqual(web.titulo_enlace(a, "https://usfx.bo/D/25_convocatoria_docente.pdf"), "25 convocatoria docente")
+
+    def test_noticias(self):
+        xml = """<rss><channel>
+        <item><title>Universidad X lanza convocatoria de becas - Diario</title><source url="a">Diario</source>
+        <link>https://n/1</link><pubDate>Tue, 22 Dec 2026 10:00:00 GMT</pubDate></item>
+        <item><title>Otra lanza convocatoria de becas - Diario</title><source url="a">Diario</source><link>l</link></item>
+        </channel></rss>""".encode()
+        items = web.noticias_rss(UNI, xml, ["Universidad X"])
+        self.assertEqual([i["titulo"] for i in items], ["Universidad X lanza convocatoria de becas"])
+        self.assertEqual(items[0]["publicada"], "2026-12-22")
+
+
+class Facebook(unittest.TestCase):
+    def setUp(self):
+        self.t = int(datetime.now(BOLIVIA).timestamp())
+
+    def test_pagina_y_texto_de_afiche(self):
+        historia = {"post_id": "9", "comet_sections": {
+            "content": {"story": {"message": {"text": "¡Buenos días!\nConvocatoria a auxiliares de docencia"},
+                                  "wwwURL": "https://www.facebook.com/ux/posts/pfbid1",
+                                  "media": {"accessibility_caption": "Puede ser una imagen de texto que dice 'Hasta el 15 de enero'"}}},
+            "metadata": [{"story": {"creation_time": self.t}}]}}
+        html = f'<script type="application/json">{json.dumps({"a": [historia]})}</script>'
+        posts = facebook.leer_pagina(html)
+        self.assertEqual(len(posts), 1)
+        c = facebook.a_convocatoria(UNI, "https://www.facebook.com/ux", posts[0])
+        self.assertEqual(c["titulo"], "Convocatoria a auxiliares de docencia")
+        self.assertEqual(c["categoria"], "auxiliares")
+        self.assertIn("Hasta el 15 de enero", c["resumen"])
+        self.assertTrue(c["url"].endswith("pfbid1"))
+        otra = facebook.a_convocatoria(UNI, "https://www.facebook.com/ux", {**posts[0], "url": "https://x/posts/pfbid2"})
+        self.assertEqual(c["id"], otra["id"])
+
+    def test_plugin(self):
+        html = f"""<div class="_4-u2 userContentWrapper"><a href="/ux/posts/1"><abbr data-utime="{self.t}">1h</abbr></a>
+        <div data-testid="post_message"><p>Beca comedor 2027: inscripciones abiertas</p></div></div>"""
+        posts = facebook.leer_plugin(html)
+        self.assertEqual(posts[0]["url"], "https://www.facebook.com/ux/posts/1")
+        self.assertEqual(posts[0]["publicada"], hoy())
+
+
+class Combinar(unittest.TestCase):
+    def fila(self, **k):
+        base = dict(titulo="Convocatoria a concurso de méritos para docentes 01", url="https://ux.edu.bo/1",
+                    origen="web", fuente="ux.edu.bo")
+        return modelo.crear(UNI, **{**base, **k})
+
+    def test_historial_y_duplicados(self):
+        ayer = (datetime.now(BOLIVIA) - timedelta(days=2)).isoformat(timespec="seconds")
+        ahora = datetime.now(BOLIVIA).isoformat(timespec="seconds")
+        limite = hoy() + timedelta(days=5)
+        a = self.fila(texto=f"hasta el {limite:%d/%m/%Y}")
+        previas = combinar.unir([], [a], ayer)
+        self.assertEqual((previas[0]["estado"], previas[0]["dias_restantes"]), ("abierta", 5))
+        fb = self.fila(origen="facebook", url="https://www.facebook.com/ux/posts/1")
+        filas = combinar.unir(previas, [self.fila(), fb], ahora)
+        self.assertEqual(len(filas), 1)
+        self.assertEqual(filas[0]["primera_vez"], ayer)
+        self.assertEqual(filas[0]["fecha_limite"], limite.isoformat())
+        self.assertEqual(filas[0]["tambien_en"], [fb["url"]])
+        self.assertFalse(filas[0]["nueva"])
+
+    def test_salud(self):
+        mala = modelo.salud(UNI, "f", "web", False, error="x")
+        s = combinar.unir_salud(combinar.unir_salud([], [mala]), [mala])
+        self.assertEqual(s[0]["fallas_seguidas"], 2)
+
+
+if __name__ == "__main__":
+    unittest.main()

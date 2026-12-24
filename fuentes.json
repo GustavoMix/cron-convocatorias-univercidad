@@ -1,0 +1,356 @@
+[
+  {
+    "sigla": "UMSA",
+    "nombre": "Universidad Mayor de San Andrés",
+    "departamento": "La Paz",
+    "tipo": "publica",
+    "web": [
+      "https://www.umsa.bo/",
+      "https://convocatorias.umsa.bo/",
+      "https://dipgis.umsa.bo/",
+      "https://posgradofment.umsa.bo/"
+    ],
+    "dominios": [
+      "umsa.bo"
+    ],
+    "facebook": []
+  },
+  {
+    "sigla": "UPEA",
+    "nombre": "Universidad Pública de El Alto",
+    "departamento": "La Paz",
+    "tipo": "publica",
+    "web": [
+      "https://www.upea.bo/"
+    ],
+    "dominios": [
+      "upea.bo",
+      "upea.edu.bo"
+    ],
+    "facebook": []
+  },
+  {
+    "sigla": "UMSS",
+    "nombre": "Universidad Mayor de San Simón",
+    "departamento": "Cochabamba",
+    "tipo": "publica",
+    "web": [
+      "https://www.umss.edu.bo/"
+    ],
+    "dominios": [
+      "umss.edu.bo",
+      "umss.edu"
+    ],
+    "facebook": []
+  },
+  {
+    "sigla": "UAGRM",
+    "nombre": "Universidad Autónoma Gabriel René Moreno",
+    "departamento": "Santa Cruz",
+    "tipo": "publica",
+    "web": [
+      "https://www.uagrm.edu.bo/"
+    ],
+    "dominios": [
+      "uagrm.edu.bo"
+    ],
+    "alias": [
+      "Gabriel René Moreno",
+      "UAGRM"
+    ],
+    "facebook": []
+  },
+  {
+    "sigla": "USFX",
+    "nombre": "Universidad San Francisco Xavier de Chuquisaca",
+    "departamento": "Chuquisaca",
+    "tipo": "publica",
+    "web": [
+      "https://usfx.bo/"
+    ],
+    "dominios": [
+      "usfx.bo",
+      "usfx.edu.bo"
+    ],
+    "alias": [
+      "San Francisco Xavier",
+      "USFX"
+    ],
+    "facebook": []
+  },
+  {
+    "sigla": "UTO",
+    "nombre": "Universidad Técnica de Oruro",
+    "departamento": "Oruro",
+    "tipo": "publica",
+    "web": [
+      "https://www.uto.edu.bo/"
+    ],
+    "dominios": [
+      "uto.edu.bo"
+    ],
+    "alias": [
+      "Universidad Técnica de Oruro"
+    ],
+    "facebook": []
+  },
+  {
+    "sigla": "UATF",
+    "nombre": "Universidad Autónoma Tomás Frías",
+    "departamento": "Potosí",
+    "tipo": "publica",
+    "web": [
+      "https://www.uatf.edu.bo/"
+    ],
+    "dominios": [
+      "uatf.edu.bo"
+    ],
+    "alias": [
+      "Tomás Frías",
+      "UATF"
+    ],
+    "facebook": []
+  },
+  {
+    "sigla": "UNSXX",
+    "nombre": "Universidad Nacional Siglo XX",
+    "departamento": "Potosí",
+    "tipo": "publica",
+    "web": [
+      "https://www.unsxx.edu.bo/"
+    ],
+    "dominios": [
+      "unsxx.edu.bo"
+    ],
+    "alias": [
+      "Universidad Nacional Siglo XX",
+      "UNSXX"
+    ],
+    "facebook": []
+  },
+  {
+    "sigla": "UAJMS",
+    "nombre": "Universidad Autónoma Juan Misael Saracho",
+    "departamento": "Tarija",
+    "tipo": "publica",
+    "web": [
+      "https://www.uajms.edu.bo/"
+    ],
+    "dominios": [
+      "uajms.edu.bo"
+    ],
+    "alias": [
+      "Juan Misael Saracho",
+      "UAJMS"
+    ],
+    "facebook": []
+  },
+  {
+    "sigla": "UABJB",
+    "nombre": "Universidad Autónoma del Beni José Ballivián",
+    "departamento": "Beni",
+    "tipo": "publica",
+    "web": [
+      "https://www.uabjb.edu.bo/"
+    ],
+    "dominios": [
+      "uabjb.edu.bo"
+    ],
+    "alias": [
+      "Universidad Autónoma del Beni",
+      "UABJB"
+    ],
+    "facebook": []
+  },
+  {
+    "sigla": "UAP",
+    "nombre": "Universidad Amazónica de Pando",
+    "departamento": "Pando",
+    "tipo": "publica",
+    "web": [
+      "https://www.uap.edu.bo/"
+    ],
+    "dominios": [
+      "uap.edu.bo"
+    ],
+    "alias": [
+      "Universidad Amazónica de Pando"
+    ],
+    "facebook": []
+  },
+  {
+    "sigla": "EMI",
+    "nombre": "Escuela Militar de Ingeniería",
+    "departamento": "Nacional",
+    "tipo": "publica",
+    "web": [
+      "https://www.emi.edu.bo/"
+    ],
+    "dominios": [
+      "emi.edu.bo"
+    ],
+    "alias": [
+      "Escuela Militar de Ingeniería"
+    ],
+    "facebook": []
+  },
+  {
+    "sigla": "UPEDAGOGICA",
+    "nombre": "Universidad Pedagógica",
+    "departamento": "Nacional",
+    "tipo": "publica",
+    "web": [
+      "https://upedagogica.edu.bo/"
+    ],
+    "dominios": [
+      "upedagogica.edu.bo"
+    ],
+    "alias": [
+      "Universidad Pedagógica"
+    ],
+    "facebook": []
+  },
+  {
+    "sigla": "UASB",
+    "nombre": "Universidad Andina Simón Bolívar",
+    "departamento": "Chuquisaca",
+    "tipo": "publica",
+    "web": [
+      "https://www.uasb.edu.bo/"
+    ],
+    "dominios": [
+      "uasb.edu.bo"
+    ],
+    "alias": [
+      "Universidad Andina Simón Bolívar"
+    ],
+    "facebook": []
+  },
+  {
+    "sigla": "UCB",
+    "nombre": "Universidad Católica Boliviana San Pablo",
+    "departamento": "Nacional",
+    "tipo": "privada",
+    "web": [
+      "https://www.ucb.edu.bo/",
+      "https://lpz.ucb.edu.bo/",
+      "https://cba.ucb.edu.bo/",
+      "https://ucb.edu.bo/sucre/"
+    ],
+    "dominios": [
+      "ucb.edu.bo"
+    ],
+    "alias": [
+      "Universidad Católica Boliviana"
+    ],
+    "facebook": []
+  },
+  {
+    "sigla": "USALESIANA",
+    "nombre": "Universidad Salesiana de Bolivia",
+    "departamento": "La Paz",
+    "tipo": "privada",
+    "web": [
+      "https://www.usalesiana.edu.bo/",
+      "https://www.usalesiana.edu.bo/principal/convocatoria"
+    ],
+    "dominios": [
+      "usalesiana.edu.bo"
+    ],
+    "alias": [
+      "Universidad Salesiana de Bolivia"
+    ],
+    "facebook": []
+  },
+  {
+    "sigla": "UNIVALLE",
+    "nombre": "Universidad Privada del Valle",
+    "departamento": "Nacional",
+    "tipo": "privada",
+    "web": [
+      "https://www.univalle.edu/"
+    ],
+    "dominios": [
+      "univalle.edu"
+    ],
+    "alias": [
+      "Universidad Privada del Valle",
+      "Univalle Bolivia"
+    ],
+    "facebook": []
+  },
+  {
+    "sigla": "UPB",
+    "nombre": "Universidad Privada Boliviana",
+    "departamento": "Nacional",
+    "tipo": "privada",
+    "web": [
+      "https://www.upb.edu/"
+    ],
+    "dominios": [
+      "upb.edu"
+    ],
+    "alias": [
+      "Universidad Privada Boliviana"
+    ],
+    "facebook": []
+  },
+  {
+    "sigla": "UPSA",
+    "nombre": "Universidad Privada de Santa Cruz de la Sierra",
+    "departamento": "Santa Cruz",
+    "tipo": "privada",
+    "web": [
+      "https://www.upsa.edu.bo/"
+    ],
+    "dominios": [
+      "upsa.edu.bo"
+    ],
+    "alias": [
+      "Universidad Privada de Santa Cruz"
+    ],
+    "facebook": []
+  },
+  {
+    "sigla": "UNIFRANZ",
+    "nombre": "Universidad Privada Franz Tamayo",
+    "departamento": "Nacional",
+    "tipo": "privada",
+    "web": [
+      "https://unifranz.edu.bo/"
+    ],
+    "dominios": [
+      "unifranz.edu.bo"
+    ],
+    "facebook": []
+  },
+  {
+    "sigla": "CEUB",
+    "nombre": "Comité Ejecutivo de la Universidad Boliviana",
+    "departamento": "Nacional",
+    "tipo": "publica",
+    "web": [
+      "https://www.ceub.edu.bo/"
+    ],
+    "dominios": [
+      "ceub.edu.bo"
+    ],
+    "facebook": []
+  },
+  {
+    "sigla": "MINEDU",
+    "nombre": "Ministerio de Educación de Bolivia",
+    "departamento": "Nacional",
+    "tipo": "gobierno",
+    "web": [
+      "https://www.minedu.gob.bo/"
+    ],
+    "dominios": [
+      "minedu.gob.bo"
+    ],
+    "alias": [
+      "Ministerio de Educación"
+    ],
+    "facebook": []
+  }
+]
