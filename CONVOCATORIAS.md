@@ -1,6 +1,6 @@
 # Convocatorias universitarias de Bolivia
 
-Actualizado: **2026-12-24 18:17** (hora de Bolivia) · 189 en total · 29 abiertas con fecha · 189 nuevas en 24 h
+Actualizado: **2026-12-24 23:21** (hora de Bolivia) · 190 en total · 30 abiertas con fecha · 190 nuevas en 24 h
 
 > La fecha límite se detecta automáticamente. Confírmala siempre en el enlace original.
 
@@ -9,6 +9,7 @@ Actualizado: **2026-12-24 18:17** (hora de Bolivia) · 189 en total · 29 abiert
 | Universidad | Convocatoria | Tipo | Cierra | Origen |
 |---|---|---|---|---|
 | UAGRM | 🆕 [CONVOCATORIA DOCENTE CUP 1/2027 FCA FacultadDeCienciasAgrícolas UAGRM](https://www.facebook.com/FacultadDeCienciasAgricolasOficial) | docentes | 2026-12-28 | facebook |
+| UAGRM | 🆕 [CONVOCATORIA DOCENTE CUP 1/2027 FCA FacultadDeCienciasAgrícolas UAGRM Ver más en Facebook react-mount-point-unstable](https://www.facebook.com/FacultadDeCienciasAgricolasOficial) | docentes | 2026-12-28 | facebook |
 | UAJMS | 🆕 [AMPLIAMOS LAS INSCRIPCIONES HASTA EL 30 DE DICIEMBRE.](https://www.facebook.com/UAJMS) | admision | 2026-12-30 | facebook |
 | UAJMS | 🆕 [AMPLIACIÓN DE INSCRIPCIONES AL CURSO PREUNIVERSITARIO 2027 🚀✨ Con el objetivo de brindar mayores oportunidades de acceso a la educ](https://www.facebook.com/uajms.fcyt) | admision | 2026-12-31 | facebook |
 | UAGRM | 🆕 [LA FICCT INFORMA: INSCRIPCIONES AL CUP I-2027 Y CANAL OFICIAL DE COMUNICACIÓN ESTUDIANTIL](https://www.uagrm.edu.bo/noticias/-2027-_bcf71a) | admision | 2027-01-07 | web |
@@ -121,14 +122,13 @@ Actualizado: **2026-12-24 18:17** (hora de Bolivia) · 189 en total · 29 abiert
 | UAJMS | 🆕 [CONVOCATORIA BECAS TRABAJO 2026](https://www.uajms.edu.bo/blog/convocatoria-becas-trabajo-2026/) | becas | — | web |
 | UTO | 🆕 [Ppresentación PME CRISCOS Convocatoria 52 y MARCA MERCO SUR](https://www.uto.edu.bo/ppresentacion-pme-criscos-convocatoria-52-y-marca-merco-sur/) | becas | — | web |
 
-<details><summary>Fuentes que no respondieron (7 de 85)</summary>
+<details><summary>Fuentes que no respondieron (6 de 85)</summary>
 
 - USALESIANA · https://www.facebook.com/UniversidadSalesianadeBolivia · Facebook pide iniciar sesión (5 seguidas)
 - CEUB · https://www.facebook.com/ceubbolivia · Facebook pide iniciar sesión (5 seguidas)
 - UASB · https://www.facebook.com/universidadandina.bolivar · Facebook pide iniciar sesión (5 seguidas)
-- UABJB · Google Noticias · HTTP 429 (1 seguidas)
-- UATF · https://www.uatf.edu.bo/ · ConnectionError: HTTPConnectionPool(host='www.uatf.edu.bo', port=80): Max retries exceeded with url: / (Caused by NewConnectionError("HTTPConnection(host='www.u (8 seguidas)
-- UNSXX · https://www.unsxx.edu.bo/ · ConnectionError: HTTPConnectionPool(host='www.unsxx.edu.bo', port=80): Max retries exceeded with url: / (Caused by NewConnectionError("HTTPConnection(host='www. (8 seguidas)
-- UPEA · https://www.upea.bo/ · ConnectTimeout: HTTPConnectionPool(host='www.upea.bo', port=80): Max retries exceeded with url: / (Caused by ConnectTimeoutError(\<HTTPConnection(host='www.upea. (8 seguidas)
+- UATF · https://www.uatf.edu.bo/ · ConnectionError: HTTPConnectionPool(host='www.uatf.edu.bo', port=80): Max retries exceeded with url: / (Caused by NewConnectionError("HTTPConnection(host='www.u (9 seguidas)
+- UNSXX · https://www.unsxx.edu.bo/ · ConnectionError: HTTPConnectionPool(host='www.unsxx.edu.bo', port=80): Max retries exceeded with url: / (Caused by NewConnectionError("HTTPConnection(host='www. (9 seguidas)
+- UPEA · https://www.upea.bo/ · ConnectTimeout: HTTPConnectionPool(host='www.upea.bo', port=80): Max retries exceeded with url: / (Caused by ConnectTimeoutError(\<HTTPConnection(host='www.upea. (9 seguidas)
 
 </details>
