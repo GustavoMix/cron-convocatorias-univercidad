@@ -1,6 +1,6 @@
 # Convocatorias universitarias de Bolivia
 
-Actualizado: **2026-12-25 13:48** (hora de Bolivia) · 190 en total · 30 abiertas con fecha · 2 nuevas en 24 h
+Actualizado: **2026-12-25 17:22** (hora de Bolivia) · 190 en total · 31 abiertas con fecha · 2 nuevas en 24 h
 
 > La fecha límite se detecta automáticamente. Confírmala siempre en el enlace original.
 
@@ -29,6 +29,7 @@ Actualizado: **2026-12-25 13:48** (hora de Bolivia) · 190 en total · 30 abiert
 | USFX | [CONVOCATORIA EXAMEN DE ADMISIÓN GESTIÓN 2027-1/2027 UMRPSFXCH.](https://usfx.bo/2026/12/09/convocatoria-examen-de-admision-gestion-2027-1-2027-umrpsfxch/) | admision | 2027-01-26 | web |
 | UTO | [CONVOCATORIA CURSO VESTIBULAR Y EXAMEN DE INGRESO FNI – I/2027](https://www.uto.edu.bo/convocatoria-50/) | admision | 2027-01-26 | web |
 | UTO | [CONVOCATORIA CURSO VESTIBULAR 2027](https://www.uto.edu.bo/wp-content/uploads/2026/11/CONVOCATORIA-CURSO-VESTIBULAR-2027.docx) | admision | 2027-01-26 | web |
+| UTO | [Afiche convocatoria 2027 2](https://www.uto.edu.bo/wp-content/uploads/2026/11/afiche-convocatoria-2027-2.jpeg) | admision | 2027-01-27 | web |
 | UTO | [CONV EXAMEN DE INGRESO DIRECTO – FDCPS CARRERA CIENCIA POLITICA Y GESTION PUBLICA – GESTION 2027](https://www.uto.edu.bo/convocatoria-95/) | admision | 2027-01-28 | web |
 | UTO | [CONV EXAMEN DE INGRESO DIRECTO – FDCPS CARRERA DE PSICOLOGIA – GESTION 2027](https://www.uto.edu.bo/convocatoria-93/) | admision | 2027-01-28 | web |
 | UTO | [CONV EXAMEN DE INGRESO DIRECTO – FDCPS CARRERA DE PSICOLOGIA – PROFESIONALES/EGRESADOS 2027](https://www.uto.edu.bo/convocatoria-96/) | admision | 2027-01-28 | web |
@@ -97,7 +98,6 @@ Actualizado: **2026-12-25 13:48** (hora de Bolivia) · 190 en total · 30 abiert
 | MINEDU | [Ministerio de Educación inicia los exámenes de competencia para la institucionalización de cargos del sistema educativo](https://news.google.com/rss/articles/CBMi1AFBVV95cUxOTDNnN1l6MXoyVU8wb2Y1NU1kR1hGaVhIVll2djdRemk5SG5rc1pNbnBKV1JENGMzMTBfeHhBUFNtdVN5Nm11SnlySUhGMTlObXhlajhkQ0xtc3c5ZWZnc25IeXdYbFZVb2xPaFNzQjExM1YxOUZ4cWVmYjB5enV0UUphRVVVc0RFeDh0ZHdVSXVQQ2RjWXBXODZzUmRtNWtXSzNxM1RYaVBUMmlZQW9jMk9BeE1SeWFNMk91c3JVMjdJOTdlbk90aVFlSFB4WjMyX0w1RQ?oc=5) | otras | — | noticias |
 | UTO | [CONVOCATORIA admision especial](https://www.uto.edu.bo/wp-content/uploads/2026/11/CONVOCATORIA-admision-especial.pdf) | admision | — | web |
 | UTO | [CONVOCATORIAS ADMISION ESPECIAL 2027 – MERITO OLIMPIADAS FNI Y MERITO DEPORTIVO](https://www.uto.edu.bo/convocatoria-49/) | admision | — | web |
-| UTO | [Afiche convocatoria 2027 2](https://www.uto.edu.bo/wp-content/uploads/2026/11/afiche-convocatoria-2027-2.jpeg) | otras | — | web |
 | UTO | [Afiche convocatoria 2027 1](https://www.uto.edu.bo/wp-content/uploads/2026/11/afiche-convocatoria-2027-1.jpeg) | otras | — | web |
 | UNSXX | [¡INSCRIPCIONES ABIERTAS!](https://www.facebook.com/postgrado.unsxx) | admision | — | facebook |
 | UAJMS | [UAJMS inicia su proceso de admisiones para la gestión 2027](https://news.google.com/rss/articles/CBMingFBVV95cUxQTHlCaUx1VXlEYm52dDk2d05mWXI4TG4zWXN3R3dhUkFUcXhNTWRBY3dwV1lta3FJVFpMeVM0LVIyaU9kVnRTS2owblhwcXk5cG5FeEJmY2RPTlk1VFBGNzg2LUNseVNNTXpMVXV5WVNVMjRTSjFyeTNGMGVYMTFfeWhyY3NuWmV6MEpDWEVKVEc4YjFVQlQ4UDNLdnRwZw?oc=5) | admision | — | noticias |
@@ -122,13 +122,14 @@ Actualizado: **2026-12-25 13:48** (hora de Bolivia) · 190 en total · 30 abiert
 | UAJMS | [CONVOCATORIA BECAS TRABAJO 2026](https://www.uajms.edu.bo/blog/convocatoria-becas-trabajo-2026/) | becas | — | web |
 | UTO | [Ppresentación PME CRISCOS Convocatoria 52 y MARCA MERCO SUR](https://www.uto.edu.bo/ppresentacion-pme-criscos-convocatoria-52-y-marca-merco-sur/) | becas | — | web |
 
-<details><summary>Fuentes que no respondieron (6 de 85)</summary>
+<details><summary>Fuentes que no respondieron (7 de 85)</summary>
 
 - USALESIANA · https://www.facebook.com/UniversidadSalesianadeBolivia · Facebook pide iniciar sesión (5 seguidas)
 - CEUB · https://www.facebook.com/ceubbolivia · Facebook pide iniciar sesión (5 seguidas)
 - UASB · https://www.facebook.com/universidadandina.bolivar · Facebook pide iniciar sesión (5 seguidas)
-- UATF · https://www.uatf.edu.bo/ · ConnectionError: HTTPConnectionPool(host='www.uatf.edu.bo', port=80): Max retries exceeded with url: / (Caused by NewConnectionError("HTTPConnection(host='www.u (11 seguidas)
-- UNSXX · https://www.unsxx.edu.bo/ · ConnectionError: HTTPConnectionPool(host='www.unsxx.edu.bo', port=80): Max retries exceeded with url: / (Caused by NewConnectionError("HTTPConnection(host='www. (11 seguidas)
-- UPEA · https://www.upea.bo/ · ConnectTimeout: HTTPConnectionPool(host='www.upea.bo', port=80): Max retries exceeded with url: / (Caused by ConnectTimeoutError(\<HTTPConnection(host='www.upea. (11 seguidas)
+- EMI · Google Noticias · HTTP 429 (1 seguidas)
+- UATF · https://www.uatf.edu.bo/ · ConnectionError: HTTPConnectionPool(host='www.uatf.edu.bo', port=80): Max retries exceeded with url: / (Caused by NewConnectionError("HTTPConnection(host='www.u (12 seguidas)
+- UNSXX · https://www.unsxx.edu.bo/ · ConnectionError: HTTPConnectionPool(host='www.unsxx.edu.bo', port=80): Max retries exceeded with url: / (Caused by NewConnectionError("HTTPConnection(host='www. (12 seguidas)
+- UPEA · https://www.upea.bo/ · ConnectTimeout: HTTPConnectionPool(host='www.upea.bo', port=80): Max retries exceeded with url: / (Caused by ConnectTimeoutError(\<HTTPConnection(host='www.upea. (12 seguidas)
 
 </details>
