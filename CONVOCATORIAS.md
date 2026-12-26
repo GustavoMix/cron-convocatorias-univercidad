@@ -1,6 +1,6 @@
 # Convocatorias universitarias de Bolivia
 
-Actualizado: **2026-12-25 23:16** (hora de Bolivia) · 190 en total · 31 abiertas con fecha · 1 nuevas en 24 h
+Actualizado: **2026-12-26 02:33** (hora de Bolivia) · 190 en total · 31 abiertas con fecha · 0 nuevas en 24 h
 
 > La fecha límite se detecta automáticamente. Confírmala siempre en el enlace original.
 
@@ -8,8 +8,8 @@ Actualizado: **2026-12-25 23:16** (hora de Bolivia) · 190 en total · 31 abiert
 
 | Universidad | Convocatoria | Tipo | Cierra | Origen |
 |---|---|---|---|---|
+| UAGRM | [CONVOCATORIA DOCENTE CUP 1/2027 FCA FacultadDeCienciasAgrícolas UAGRM Ver más en Facebook react-mount-point-unstable](https://www.facebook.com/FacultadDeCienciasAgricolasOficial) | docentes | 2026-12-28 | facebook |
 | UAGRM | [CONVOCATORIA DOCENTE CUP 1/2027 FCA FacultadDeCienciasAgrícolas UAGRM](https://www.facebook.com/FacultadDeCienciasAgricolasOficial) | docentes | 2026-12-28 | facebook |
-| UAGRM | 🆕 [CONVOCATORIA DOCENTE CUP 1/2027 FCA FacultadDeCienciasAgrícolas UAGRM Ver más en Facebook react-mount-point-unstable](https://www.facebook.com/FacultadDeCienciasAgricolasOficial) | docentes | 2026-12-28 | facebook |
 | UAJMS | [AMPLIAMOS LAS INSCRIPCIONES HASTA EL 30 DE DICIEMBRE.](https://www.facebook.com/UAJMS) | admision | 2026-12-30 | facebook |
 | UAJMS | [AMPLIACIÓN DE INSCRIPCIONES AL CURSO PREUNIVERSITARIO 2027 🚀✨ Con el objetivo de brindar mayores oportunidades de acceso a la educ](https://www.facebook.com/uajms.fcyt) | admision | 2026-12-31 | facebook |
 | UAGRM | [LA FICCT INFORMA: INSCRIPCIONES AL CUP I-2027 Y CANAL OFICIAL DE COMUNICACIÓN ESTUDIANTIL](https://www.uagrm.edu.bo/noticias/-2027-_bcf71a) | admision | 2027-01-07 | web |
@@ -44,6 +44,7 @@ Actualizado: **2026-12-25 23:16** (hora de Bolivia) · 190 en total · 31 abiert
 
 | Universidad | Convocatoria | Tipo | Cierra | Origen |
 |---|---|---|---|---|
+| EMI | [Prepárate para la Prueba de Suficiencia Académica (PSA) de este 5 de enero en EMI Trópico.](https://www.facebook.com/emiuat) | admision | — | facebook |
 | UTO | [Estadística II: CONV. EXAMEN DE SUFICIENCIA – FCEFA B10330/3D3 – GESTION 2027](https://www.uto.edu.bo/convocatoria-67/) | docentes | — | web |
 | UMSA | [CONVOCATORIA INTERNA N° 04/2026 COORDINADOR: -MAESTRÍA EN MEDICINA FORENSE -DIPLOMADO EN CIENCIAS FORENSES](https://posgradofment.umsa.bo/wp-content/uploads/conv20264.pdf) | posgrado | — | web |
 | UMSA | [CONVOCATORIA INTERNA N° 01/2026 COORDINADOR: -DIPLOMADO EN EMERGENCIAS Y URGENCIAS MÉDICAS](https://posgradofment.umsa.bo/wp-content/uploads/conv20261.pdf) | posgrado | — | web |
@@ -73,12 +74,11 @@ Actualizado: **2026-12-25 23:16** (hora de Bolivia) · 190 en total · 31 abiert
 | UTO | [Comunicación Integral del Marketing: CONV. EXAMEN DE SUFICIENCIA – FCEFA ADM DE EMPRESAS-MARKETING Y PUBLICIDAD – D26416/4D1 – GES](https://www.uto.edu.bo/convocatoria-83/) | docentes | — | web |
 | MINEDU | [ARTÍCULO 1.- (APROBACIÓN). Aprobar la convocatoria del primer (1er) concurso nacional de proyectos transformadores "Nuestro centro](https://www.minedu.gob.bo/index.php?option=com_content&view=article&id=8537&catid=192&Itemid=712) | otras | — | web |
 | UMSS | [Convocatoria Abierta 2026 – Becas Google Career Launchpad](https://www.umss.edu.bo/convocatoria-abierta-2026-becas-google-career-launchpad/) | becas | — | web |
-| EMI | [Prepárate para la Prueba de Suficiencia Académica (PSA) de este 5 de enero en EMI Trópico.](https://www.facebook.com/emiuat) | admision | — | facebook |
 | UMSA | [Se prevé arrancar el curso prefacultativo en febrero y consolidar la carrera en el segundo semestre.](https://www.facebook.com/UMSAinformacion) | admision | — | facebook |
-| USFX | [¡CONVOCATORIA DOCENTE EXTRAORDINARIO 2027!](https://www.facebook.com/FranciscoXavierCh) | docentes | — | facebook |
 | UNIVALLE | [Con la Beca Traspaso puedes convalidar tu avance académico y acceder hasta un 20% de descuento para seguir tu carrera en Univalle.](https://www.facebook.com/UnivalleBolivia) | becas | — | facebook |
 | EMI | [La Escuela Militar de Ingeniería – Unidad Académica del Trópico convoca a los bachilleres a rendir el Examen de Admisión PSA (Prue](https://www.facebook.com/emiuat) | admision | — | facebook |
 | UAGRM | [INSCRIPCIONES ABIERTAS CUP I-2027 FACULTAD DE CIENCIAS AGRÍCOLAS FacultadDeCienciasAgrícolas UAGRM](https://www.facebook.com/FacultadDeCienciasAgricolasOficial) | admision | — | facebook |
+| USFX | [¡CONVOCATORIA DOCENTE EXTRAORDINARIO 2027!](https://www.facebook.com/FranciscoXavierCh) | docentes | — | facebook |
 | EMI | [¡INSCRIPCIONES ABIERTAS – CURSOS PREU INTENSIVOS GESTIÓN I-2027!](https://www.facebook.com/emiuat) | admision | — | facebook |
 | UPB | [Con la Beca Julio León Prado, la UPB ofrece becas completas a estudiantes destacados de colegios fiscales y de convenio de toda Bo](https://www.facebook.com/UPBoficial) | becas | — | facebook |
 | UATF | [COMUNICADO - DIRECCION DE SERVICIOS ACADEMICOS](https://www.facebook.com/UniversidadAutonomaTomasFrias) | admision | — | facebook |
@@ -127,9 +127,9 @@ Actualizado: **2026-12-25 23:16** (hora de Bolivia) · 190 en total · 31 abiert
 - USALESIANA · https://www.facebook.com/UniversidadSalesianadeBolivia · Facebook pide iniciar sesión (5 seguidas)
 - CEUB · https://www.facebook.com/ceubbolivia · Facebook pide iniciar sesión (5 seguidas)
 - UASB · https://www.facebook.com/universidadandina.bolivar · Facebook pide iniciar sesión (5 seguidas)
-- UNIFRANZ · https://unifranz.edu.bo/ · HTTP 403 (1 seguidas)
-- UATF · https://www.uatf.edu.bo/ · ConnectionError: HTTPConnectionPool(host='www.uatf.edu.bo', port=80): Max retries exceeded with url: / (Caused by NewConnectionError("HTTPConnection(host='www.u (13 seguidas)
-- UNSXX · https://www.unsxx.edu.bo/ · ConnectionError: HTTPConnectionPool(host='www.unsxx.edu.bo', port=80): Max retries exceeded with url: / (Caused by NewConnectionError("HTTPConnection(host='www. (13 seguidas)
-- UPEA · https://www.upea.bo/ · ConnectTimeout: HTTPConnectionPool(host='www.upea.bo', port=80): Max retries exceeded with url: / (Caused by ConnectTimeoutError(\<HTTPConnection(host='www.upea. (13 seguidas)
+- UNIFRANZ · https://unifranz.edu.bo/ · HTTP 403 (2 seguidas)
+- UATF · https://www.uatf.edu.bo/ · ConnectionError: HTTPConnectionPool(host='www.uatf.edu.bo', port=80): Max retries exceeded with url: / (Caused by NewConnectionError("HTTPConnection(host='www.u (14 seguidas)
+- UNSXX · https://www.unsxx.edu.bo/ · ConnectionError: HTTPConnectionPool(host='www.unsxx.edu.bo', port=80): Max retries exceeded with url: / (Caused by NewConnectionError("HTTPConnection(host='www. (14 seguidas)
+- UPEA · https://www.upea.bo/ · ConnectTimeout: HTTPConnectionPool(host='www.upea.bo', port=80): Max retries exceeded with url: / (Caused by ConnectTimeoutError(\<HTTPConnection(host='www.upea. (14 seguidas)
 
 </details>
