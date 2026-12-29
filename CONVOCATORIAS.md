@@ -1,6 +1,6 @@
 # Convocatorias universitarias de Bolivia
 
-Actualizado: **2026-12-28 17:37** (hora de Bolivia) · 196 en total · 32 abiertas con fecha · 3 nuevas en 24 h
+Actualizado: **2026-12-28 21:23** (hora de Bolivia) · 197 en total · 33 abiertas con fecha · 4 nuevas en 24 h
 
 > La fecha límite se detecta automáticamente. Confírmala siempre en el enlace original.
 
@@ -17,6 +17,7 @@ Actualizado: **2026-12-28 17:37** (hora de Bolivia) · 196 en total · 32 abiert
 | UMSA | [Prueba de Suficiencia Académica Facultad de Ciencias Económicas y Financieras P.S.A. - CARRERA DE ECONOMÍA, ADMINISTRACIÓN DE EMPR](https://convocatorias.umsa.bo/convocatorias-vigentes/-/asset_publisher/qfkIadLzQGwG/content/p-s-a-carrera-de-economia-administracion-de-empresas-y-contaduria-publica) | admision | 2027-01-14 | web |
 | UTO | [La Dirección de Posgrado de la Universidad Técnica de Oruro (UTO) abre su convocatoria de inscripciones para profesionales que bus](https://www.facebook.com/posgrado.uto) | posgrado | 2027-01-15 | facebook |
 | USFX | [Convocatoria Bachilleres1](https://usfx.bo/wp-content/uploads/2026/12/Convocatoria-Bachilleres1.jpeg) | admision | 2027-01-15 | web |
+| UNIVALLE | 🆕 [Graduados y profesionales de UNIVALLE pueden postular a las Becas Victor Hugo para estudiar un año en la Universidad de Marie et L](https://www.facebook.com/UnivalleBolivia) | becas | 2027-01-18 | facebook |
 | UMSA | [Prueba de Suficiencia Académica Facultad de Ciencias Sociales Gestión I/2027 CONVOCATORIA No 02/2027 - PRUEBA DE SUFICIENCIA ACADÉ](https://convocatorias.umsa.bo/convocatorias-vigentes/-/asset_publisher/qfkIadLzQGwG/content/convocatoria-n-02-2027-prueba-de-suficiencia-academica-p-s-a-modalidad-presencial-primer-semestre-admision-academica-2027) | admision | 2027-01-18 | web |
 | UMSA | [Prueba de Suficiencia Académica Facultad de Arquitectura, Artes Diseño y Urbanismo Gestión I/2027 P.S.A. - CARRERAS DE ARQUITECTUR](https://convocatorias.umsa.bo/convocatorias-vigentes/-/asset_publisher/qfkIadLzQGwG/content/p-s-a-carreras-de-arquitectura-artes-plasticas-y-diseno-grafico) | admision | 2027-01-19 | web |
 | UTO | [CONVOCATORIAS DE ADMISION ESPECIAL 2027 – EXCELENCIA ACADEMICA Y MERITO ACADEMICO](https://www.uto.edu.bo/convocatoria-48/) | admision | 2027-01-19 | web |
@@ -48,8 +49,8 @@ Actualizado: **2026-12-28 17:37** (hora de Bolivia) · 196 en total · 32 abiert
 | USALESIANA | 🆕 [Se acaba el año y te recordamos que son los últimos días para aprovechar la Beca Amigo Salesiano en la USB Cochabamba ⏳🚨.](https://www.facebook.com/USalesianaCOCHABAMBA) | becas | — | facebook |
 | UCB | 🆕 [¡Bienvenidos a La Cato Talks Admisiones 2027!](https://www.facebook.com/ucbcochabamba) | admision | — | facebook |
 | UCB | [¡Inscripciones Abiertas Admisiones 1/2027!](https://www.facebook.com/ucbcochabamba) | admision | — | facebook |
-| UCB | [Las inscripciones a las Admisiones 1/2027 están abiertas.](https://www.facebook.com/ucbcochabamba) | admision | — | facebook |
 | UNIFRANZ | [Inscripciones abiertas 1/2027: https://unifranz.edu.bo/carreras/comunicacion-y-periodismo-digital/ Cambia tu forma de aprender.](https://www.facebook.com/unifranz.edu) | admision | — | facebook |
+| UCB | [Las inscripciones a las Admisiones 1/2027 están abiertas.](https://www.facebook.com/ucbcochabamba) | admision | — | facebook |
 | UTO | [Estadística II: CONV. EXAMEN DE SUFICIENCIA – FCEFA B10330/3D3 – GESTION 2027](https://www.uto.edu.bo/convocatoria-67/) | docentes | — | web |
 | UMSA | [CONVOCATORIA INTERNA N° 04/2026 COORDINADOR: -MAESTRÍA EN MEDICINA FORENSE -DIPLOMADO EN CIENCIAS FORENSES](https://posgradofment.umsa.bo/wp-content/uploads/conv20264.pdf) | posgrado | — | web |
 | UMSA | [CONVOCATORIA INTERNA N° 01/2026 COORDINADOR: -DIPLOMADO EN EMERGENCIAS Y URGENCIAS MÉDICAS](https://posgradofment.umsa.bo/wp-content/uploads/conv20261.pdf) | posgrado | — | web |
@@ -128,17 +129,22 @@ Actualizado: **2026-12-28 17:37** (hora de Bolivia) · 196 en total · 32 abiert
 | UAJMS | [CONVOCATORIA BECAS TRABAJO 2026](https://www.uajms.edu.bo/blog/convocatoria-becas-trabajo-2026/) | becas | — | web |
 | UTO | [Ppresentación PME CRISCOS Convocatoria 52 y MARCA MERCO SUR](https://www.uto.edu.bo/ppresentacion-pme-criscos-convocatoria-52-y-marca-merco-sur/) | becas | — | web |
 
-<details><summary>Fuentes que no respondieron (10 de 85)</summary>
+<details><summary>Fuentes que no respondieron (15 de 85)</summary>
 
 - USALESIANA · https://www.facebook.com/UniversidadSalesianadeBolivia · Facebook pide iniciar sesión (5 seguidas)
 - CEUB · https://www.facebook.com/ceubbolivia · Facebook pide iniciar sesión (5 seguidas)
 - UASB · https://www.facebook.com/universidadandina.bolivar · Facebook pide iniciar sesión (5 seguidas)
-- UMSA · https://convocatorias.umsa.bo/ · ReadTimeout: HTTPSConnectionPool(host='convocatorias.umsa.bo', port=443): Read timed out. (read timeout=12) (1 seguidas)
-- UNIFRANZ · https://unifranz.edu.bo/ · HTTP 403 (11 seguidas)
-- UATF · https://www.uatf.edu.bo/ · ConnectionError: HTTPConnectionPool(host='www.uatf.edu.bo', port=80): Max retries exceeded with url: / (Caused by NewConnectionError("HTTPConnection(host='www.u (23 seguidas)
-- UMSA · https://www.umsa.bo/ · ReadTimeout: HTTPSConnectionPool(host='www.umsa.bo', port=443): Read timed out. (read timeout=12) (1 seguidas)
-- UMSS · https://www.umss.edu.bo/ · ConnectionError: HTTPConnectionPool(host='www.umss.edu.bo', port=80): Max retries exceeded with url: / (Caused by NameResolutionError("HTTPConnection(host='www. (1 seguidas)
-- UNSXX · https://www.unsxx.edu.bo/ · ConnectionError: HTTPConnectionPool(host='www.unsxx.edu.bo', port=80): Max retries exceeded with url: / (Caused by NewConnectionError("HTTPConnection(host='www. (23 seguidas)
-- UPEA · https://www.upea.bo/ · ConnectTimeout: HTTPConnectionPool(host='www.upea.bo', port=80): Max retries exceeded with url: / (Caused by ConnectTimeoutError(\<HTTPConnection(host='www.upea. (23 seguidas)
+- UMSS · Google Noticias · HTTP 429 (1 seguidas)
+- UPB · Google Noticias · HTTP 429 (1 seguidas)
+- UTO · Google Noticias · HTTP 429 (1 seguidas)
+- UMSA · https://convocatorias.umsa.bo/ · ConnectionError: HTTPConnectionPool(host='convocatorias.umsa.bo', port=80): Max retries exceeded with url: / (Caused by NewConnectionError("HTTPConnection(host= (2 seguidas)
+- UMSA · https://dipgis.umsa.bo/ · ConnectTimeout: HTTPConnectionPool(host='dipgis.umsa.bo', port=80): Max retries exceeded with url: / (Caused by ConnectTimeoutError(\<HTTPConnection(host='dipgis (1 seguidas)
+- UNIFRANZ · https://unifranz.edu.bo/ · HTTP 403 (12 seguidas)
+- UAP · https://www.uap.edu.bo/ · HTTP 401 (1 seguidas)
+- UATF · https://www.uatf.edu.bo/ · ConnectionError: HTTPConnectionPool(host='www.uatf.edu.bo', port=80): Max retries exceeded with url: / (Caused by NewConnectionError("HTTPConnection(host='www.u (24 seguidas)
+- UMSA · https://www.umsa.bo/ · ConnectionError: HTTPConnectionPool(host='www.umsa.bo', port=80): Max retries exceeded with url: / (Caused by NewConnectionError("HTTPConnection(host='www.umsa. (2 seguidas)
+- UMSS · https://www.umss.edu.bo/ · ReadTimeout: HTTPSConnectionPool(host='www.umss.edu.bo', port=443): Read timed out. (read timeout=25) (2 seguidas)
+- UNSXX · https://www.unsxx.edu.bo/ · ConnectionError: HTTPConnectionPool(host='www.unsxx.edu.bo', port=80): Max retries exceeded with url: / (Caused by NewConnectionError("HTTPConnection(host='www. (24 seguidas)
+- UPEA · https://www.upea.bo/ · ConnectTimeout: HTTPConnectionPool(host='www.upea.bo', port=80): Max retries exceeded with url: / (Caused by ConnectTimeoutError(\<HTTPConnection(host='www.upea. (24 seguidas)
 
 </details>
