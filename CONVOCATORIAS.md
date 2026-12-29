@@ -1,6 +1,6 @@
 # Convocatorias universitarias de Bolivia
 
-Actualizado: **2026-12-29 14:52** (hora de Bolivia) · 202 en total · 34 abiertas con fecha · 9 nuevas en 24 h
+Actualizado: **2026-12-29 18:15** (hora de Bolivia) · 205 en total · 34 abiertas con fecha · 9 nuevas en 24 h
 
 > La fecha límite se detecta automáticamente. Confírmala siempre en el enlace original.
 
@@ -26,12 +26,12 @@ Actualizado: **2026-12-29 14:52** (hora de Bolivia) · 202 en total · 34 abiert
 | UMSA | 🆕 [Prueba de Suficiencia Académica Facultad de Ciencias Puras y Naturales Gestión I/2027 2DO. P.S.A. - CARRERAS DE BIOLOGÍA, CIENCIAS](https://convocatorias.umsa.bo/convocatorias-vigentes/-/asset_publisher/qfkIadLzQGwG/content/2do-p-s-a-carreras-de-biologia-ciencias-quimicas-estadistica-fisica-informatica-matematica-y-programa-de-ciencia-y-tecnologia-de-la-energia) | admision | 2027-01-26 | web |
 | UTO | [CONV EXAMEN DE INGRESO DIRECTO BAJO LA MODALIDAD DE EXAMEN ESCRITO Y CURSO DE ORIENTACIÓN – GESTIÓN 2027 F.D.C.P.S.](https://www.uto.edu.bo/convocatoria-98/) | admision | 2027-01-26 | web |
 | UTO | [CONV EXAMEN DE INGRESO DIRECTO BAJO LA MODALIDAD DE EXAMEN ESCRITO Y CURSO DE ORIENTACIÓN – GESTIÓN 2027](https://www.uto.edu.bo/convocatoria-97/) | admision | 2027-01-26 | web |
-| UTO | [La Facultad Nacional de Ingeniería lanza sus convocatorias de admisión para el semestre 1/2027](https://www.uto.edu.bo/la-facultad-nacional-de-ingenieria-lanza-sus-convocatorias-de-admision-para-el-semestre-1-2027/) | admision | 2027-01-26 | web |
 | USFX | [CONVOCATORIA EXAMEN DE ADMISIÓN GESTIÓN 2027-1/2027 UMRPSFXCH.](https://usfx.bo/2026/12/09/convocatoria-examen-de-admision-gestion-2027-1-2027-umrpsfxch/) | admision | 2027-01-26 | web |
 | UTO | [CONVOCATORIA CURSO VESTIBULAR Y EXAMEN DE INGRESO FNI – I/2027](https://www.uto.edu.bo/convocatoria-50/) | admision | 2027-01-26 | web |
 | UTO | [CONVOCATORIA CURSO VESTIBULAR 2027](https://www.uto.edu.bo/wp-content/uploads/2026/11/CONVOCATORIA-CURSO-VESTIBULAR-2027.docx) | admision | 2027-01-26 | web |
+| UTO | [La Facultad Nacional de Ingeniería lanza sus convocatorias de admisión para el semestre 1/2027](https://www.uto.edu.bo/la-facultad-nacional-de-ingenieria-lanza-sus-convocatorias-de-admision-para-el-semestre-1-2027/) | admision | 2027-01-26 | web |
 | UTO | [Afiche convocatoria 2027 2](https://www.uto.edu.bo/wp-content/uploads/2026/11/afiche-convocatoria-2027-2.jpeg) | admision | 2027-01-27 | web |
-| UCB | 🆕 [Inscríbete al Preuniversitario de Medicina de la Cato y prepárate para dar el siguiente paso.](https://www.facebook.com/UCB.BOLIVIA) | admision | 2027-01-28 | facebook |
+| UCB | [Inscríbete al Preuniversitario de Medicina de la Cato y prepárate para dar el siguiente paso.](https://www.facebook.com/UCB.BOLIVIA) | admision | 2027-01-28 | facebook |
 | UTO | [CONV EXAMEN DE INGRESO DIRECTO – FDCPS CARRERA CIENCIA POLITICA Y GESTION PUBLICA – GESTION 2027](https://www.uto.edu.bo/convocatoria-95/) | admision | 2027-01-28 | web |
 | UTO | [CONV EXAMEN DE INGRESO DIRECTO – FDCPS CARRERA DE PSICOLOGIA – GESTION 2027](https://www.uto.edu.bo/convocatoria-93/) | admision | 2027-01-28 | web |
 | UTO | [CONV EXAMEN DE INGRESO DIRECTO – FDCPS CARRERA DE PSICOLOGIA – PROFESIONALES/EGRESADOS 2027](https://www.uto.edu.bo/convocatoria-96/) | admision | 2027-01-28 | web |
@@ -48,8 +48,11 @@ Actualizado: **2026-12-29 14:52** (hora de Bolivia) · 202 en total · 34 abiert
 | Universidad | Convocatoria | Tipo | Cierra | Origen |
 |---|---|---|---|---|
 | UAGRM | 🆕 [Vicerrectorado UAGRM CONVOCATORIA OFICIAL – ADMISIÓN ESPECIAL DE BACHILLERES DESTACADOS \| GESTIÓN 2027 ¡La espera terminó!](https://www.facebook.com/facultadintegraldelnorte) | admision | — | facebook |
-| USALESIANA | 🆕 [Se acaba el año y te recordamos que son los últimos días para aprovechar la Beca Amigo Salesiano en la USB Cochabamba ⏳🚨.](https://www.facebook.com/USalesianaCOCHABAMBA) | becas | — | facebook |
-| UCB | 🆕 [¡Bienvenidos a La Cato Talks Admisiones 2027!](https://www.facebook.com/ucbcochabamba) | admision | — | facebook |
+| UTO | 🆕 [Cadena Coral Bolivia FACULTAD TÉCNICA DE LA UTO CONVOCA AL EXAMEN DIRECTO PARA LA CARRERA DE MANTENIMIENTO DE EQUIPO PESADO 🚜🎓⚙️✨ ](https://www.facebook.com/FacultadTecnicaOficialUTO) | becas | — | facebook |
+| UCB | 🆕 [Ella es Briana Elizabeth Andia Jiménez, Bachiller del Colegio Pedro Poveda, ganadora de la Beca Bachiller con el Medallero Diamant](https://www.facebook.com/ucbcochabamba) | becas | — | facebook |
+| EMI | 🆕 [Curso Preuniversitario Intensivo.](https://www.facebook.com/EMICbbaBO) | admision | — | facebook |
+| USALESIANA | [Se acaba el año y te recordamos que son los últimos días para aprovechar la Beca Amigo Salesiano en la USB Cochabamba ⏳🚨.](https://www.facebook.com/USalesianaCOCHABAMBA) | becas | — | facebook |
+| UCB | [¡Bienvenidos a La Cato Talks Admisiones 2027!](https://www.facebook.com/ucbcochabamba) | admision | — | facebook |
 | UCB | [¡Inscripciones Abiertas Admisiones 1/2027!](https://www.facebook.com/ucbcochabamba) | admision | — | facebook |
 | UCB | [Las inscripciones a las Admisiones 1/2027 están abiertas.](https://www.facebook.com/ucbcochabamba) | admision | — | facebook |
 | UNIFRANZ | [Inscripciones abiertas 1/2027: https://unifranz.edu.bo/carreras/comunicacion-y-periodismo-digital/ Cambia tu forma de aprender.](https://www.facebook.com/unifranz.edu) | admision | — | facebook |
@@ -132,17 +135,15 @@ Actualizado: **2026-12-29 14:52** (hora de Bolivia) · 202 en total · 34 abiert
 | UAJMS | [CONVOCATORIA BECAS TRABAJO 2026](https://www.uajms.edu.bo/blog/convocatoria-becas-trabajo-2026/) | becas | — | web |
 | UTO | [Ppresentación PME CRISCOS Convocatoria 52 y MARCA MERCO SUR](https://www.uto.edu.bo/ppresentacion-pme-criscos-convocatoria-52-y-marca-merco-sur/) | becas | — | web |
 
-<details><summary>Fuentes que no respondieron (10 de 85)</summary>
+<details><summary>Fuentes que no respondieron (8 de 85)</summary>
 
 - USALESIANA · https://www.facebook.com/UniversidadSalesianadeBolivia · Facebook pide iniciar sesión (5 seguidas)
 - CEUB · https://www.facebook.com/ceubbolivia · Facebook pide iniciar sesión (5 seguidas)
 - UASB · https://www.facebook.com/universidadandina.bolivar · Facebook pide iniciar sesión (5 seguidas)
-- UAJMS · Google Noticias · HTTP 429 (1 seguidas)
-- UAP · Google Noticias · HTTP 429 (1 seguidas)
-- UNSXX · Google Noticias · HTTP 429 (1 seguidas)
-- UNIFRANZ · https://unifranz.edu.bo/ · HTTP 403 (14 seguidas)
-- UATF · https://www.uatf.edu.bo/ · ConnectionError: HTTPConnectionPool(host='www.uatf.edu.bo', port=80): Max retries exceeded with url: / (Caused by NewConnectionError("HTTPConnection(host='www.u (26 seguidas)
-- UNSXX · https://www.unsxx.edu.bo/ · ConnectionError: HTTPConnectionPool(host='www.unsxx.edu.bo', port=80): Max retries exceeded with url: / (Caused by NewConnectionError("HTTPConnection(host='www. (26 seguidas)
-- UPEA · https://www.upea.bo/ · ConnectTimeout: HTTPConnectionPool(host='www.upea.bo', port=80): Max retries exceeded with url: / (Caused by ConnectTimeoutError(\<HTTPConnection(host='www.upea. (26 seguidas)
+- UNIFRANZ · https://unifranz.edu.bo/ · HTTP 403 (15 seguidas)
+- UATF · https://www.uatf.edu.bo/ · ConnectionError: HTTPConnectionPool(host='www.uatf.edu.bo', port=80): Max retries exceeded with url: / (Caused by NewConnectionError("HTTPConnection(host='www.u (27 seguidas)
+- UMSS · https://www.umss.edu.bo/ · ReadTimeout: HTTPSConnectionPool(host='www.umss.edu.bo', port=443): Read timed out. (read timeout=25) (1 seguidas)
+- UNSXX · https://www.unsxx.edu.bo/ · ConnectionError: HTTPConnectionPool(host='www.unsxx.edu.bo', port=80): Max retries exceeded with url: / (Caused by NewConnectionError("HTTPConnection(host='www. (27 seguidas)
+- UPEA · https://www.upea.bo/ · ConnectTimeout: HTTPConnectionPool(host='www.upea.bo', port=80): Max retries exceeded with url: / (Caused by ConnectTimeoutError(\<HTTPConnection(host='www.upea. (27 seguidas)
 
 </details>
