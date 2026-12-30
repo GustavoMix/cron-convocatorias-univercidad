@@ -1,6 +1,6 @@
 # Convocatorias universitarias de Bolivia
 
-Actualizado: **2026-12-29 23:42** (hora de Bolivia) · 207 en total · 35 abiertas con fecha · 10 nuevas en 24 h
+Actualizado: **2026-12-30 03:05** (hora de Bolivia) · 207 en total · 35 abiertas con fecha · 9 nuevas en 24 h
 
 > La fecha límite se detecta automáticamente. Confírmala siempre en el enlace original.
 
@@ -48,16 +48,17 @@ Actualizado: **2026-12-29 23:42** (hora de Bolivia) · 207 en total · 35 abiert
 
 | Universidad | Convocatoria | Tipo | Cierra | Origen |
 |---|---|---|---|---|
+| USALESIANA | [Se acaba el año y te recordamos que son los últimos días para aprovechar la Beca Amigo Salesiano en la USB Cochabamba ⏳🚨.](https://www.facebook.com/USalesianaCOCHABAMBA) | becas | — | facebook |
+| UCB | [¡Bienvenidos a La Cato Talks Admisiones 2027!](https://www.facebook.com/ucbcochabamba) | admision | — | facebook |
 | UAGRM | 🆕 [Vicerrectorado UAGRM CONVOCATORIA OFICIAL – ADMISIÓN ESPECIAL DE BACHILLERES DESTACADOS \| GESTIÓN 2027 ¡La espera terminó!](https://www.facebook.com/facultadintegraldelnorte) | admision | — | facebook |
 | UTO | 🆕 [Cadena Coral Bolivia FACULTAD TÉCNICA DE LA UTO CONVOCA AL EXAMEN DIRECTO PARA LA CARRERA DE MANTENIMIENTO DE EQUIPO PESADO 🚜🎓⚙️✨ ](https://www.facebook.com/FacultadTecnicaOficialUTO) | becas | — | facebook |
 | UCB | 🆕 [Ella es Briana Elizabeth Andia Jiménez, Bachiller del Colegio Pedro Poveda, ganadora de la Beca Bachiller con el Medallero Diamant](https://www.facebook.com/ucbcochabamba) | becas | — | facebook |
 | EMI | 🆕 [Curso Preuniversitario Intensivo.](https://www.facebook.com/EMICbbaBO) | admision | — | facebook |
 | UAGRM | 🆕 [UAGRM: Los 15 mejores bachilleres tienen ingreso directo; estas son las áreas disponibles](https://news.google.com/rss/articles/CBMisAFBVV95cUxOcGhQZG40YkxKdDZpcFlyZndCTE10dUdCWEluY2dyTTRMTVhmTUNNbjF3VU9NOUkxeDc1RWc4RGcxZmc1YWhac3lUT2FvbmRFbmptOWNyLVFWQ3hVbG9oS05CeHU4WkkyYTBGd2hlZkV2WVNtQmRGSmtUaTZyb0Z1WFZWSDRJM0NpLUV6dHlTNWw0YzZLdllvUk0tWmtOajRacTFTRHJOakphdEtycUJ3Qg?oc=5) | admision | — | noticias |
-| USALESIANA | [Se acaba el año y te recordamos que son los últimos días para aprovechar la Beca Amigo Salesiano en la USB Cochabamba ⏳🚨.](https://www.facebook.com/USalesianaCOCHABAMBA) | becas | — | facebook |
-| UCB | [¡Bienvenidos a La Cato Talks Admisiones 2027!](https://www.facebook.com/ucbcochabamba) | admision | — | facebook |
 | UCB | [¡Inscripciones Abiertas Admisiones 1/2027!](https://www.facebook.com/ucbcochabamba) | admision | — | facebook |
 | UCB | [Las inscripciones a las Admisiones 1/2027 están abiertas.](https://www.facebook.com/ucbcochabamba) | admision | — | facebook |
 | UNIFRANZ | [Inscripciones abiertas 1/2027: https://unifranz.edu.bo/carreras/comunicacion-y-periodismo-digital/ Cambia tu forma de aprender.](https://www.facebook.com/unifranz.edu) | admision | — | facebook |
+| EMI | [Prepárate para la Prueba de Suficiencia Académica (PSA) de este 5 de enero en EMI Trópico.](https://www.facebook.com/emiuat) | admision | — | facebook |
 | UTO | [Estadística II: CONV. EXAMEN DE SUFICIENCIA – FCEFA B10330/3D3 – GESTION 2027](https://www.uto.edu.bo/convocatoria-67/) | docentes | — | web |
 | UMSA | [CONVOCATORIA INTERNA N° 04/2026 COORDINADOR: -MAESTRÍA EN MEDICINA FORENSE -DIPLOMADO EN CIENCIAS FORENSES](https://posgradofment.umsa.bo/wp-content/uploads/conv20264.pdf) | posgrado | — | web |
 | UMSA | [CONVOCATORIA INTERNA N° 01/2026 COORDINADOR: -DIPLOMADO EN EMERGENCIAS Y URGENCIAS MÉDICAS](https://posgradofment.umsa.bo/wp-content/uploads/conv20261.pdf) | posgrado | — | web |
@@ -88,7 +89,6 @@ Actualizado: **2026-12-29 23:42** (hora de Bolivia) · 207 en total · 35 abiert
 | MINEDU | [ARTÍCULO 1.- (APROBACIÓN). Aprobar la convocatoria del primer (1er) concurso nacional de proyectos transformadores "Nuestro centro](https://www.minedu.gob.bo/index.php?option=com_content&view=article&id=8537&catid=192&Itemid=712) | otras | — | web |
 | UMSS | [Convocatoria Abierta 2026 – Becas Google Career Launchpad](https://www.umss.edu.bo/convocatoria-abierta-2026-becas-google-career-launchpad/) | becas | — | web |
 | UMSA | [Se prevé arrancar el curso prefacultativo en febrero y consolidar la carrera en el segundo semestre.](https://www.facebook.com/UMSAinformacion) | admision | — | facebook |
-| EMI | [Prepárate para la Prueba de Suficiencia Académica (PSA) de este 5 de enero en EMI Trópico.](https://www.facebook.com/emiuat) | admision | — | facebook |
 | UNIVALLE | [Con la Beca Traspaso puedes convalidar tu avance académico y acceder hasta un 20% de descuento para seguir tu carrera en Univalle.](https://www.facebook.com/UnivalleBolivia) | becas | — | facebook |
 | EMI | [La Escuela Militar de Ingeniería – Unidad Académica del Trópico convoca a los bachilleres a rendir el Examen de Admisión PSA (Prue](https://www.facebook.com/emiuat) | admision | — | facebook |
 | USFX | [¡CONVOCATORIA DOCENTE EXTRAORDINARIO 2027!](https://www.facebook.com/FranciscoXavierCh) | docentes | — | facebook |
@@ -128,7 +128,7 @@ Actualizado: **2026-12-29 23:42** (hora de Bolivia) · 207 en total · 35 abiert
 | UTO | [Las facultades de la UTO programan convocatorias de admisión docente y alistan cursos preuniversitarios para bachilleres](https://www.uto.edu.bo/las-facultades-de-la-uto-programan-convocatorias-de-admision-docente-y-alistan-cursos-preuniversitarios-para-bachilleres/) | docentes | — | web |
 | UCB | [Presentación de la Convocatoria del Doctorado en Ciencias Transdiciplinares](https://lpz.ucb.edu.bo/presentacion-de-la-convocatoria-del-doctorado-en-ciencias-transdiciplinares/) | posgrado | — | web |
 | UCB | [Convocatoria FUNCTEC 2026](https://lpz.ucb.edu.bo/wp-content/uploads/2026/10/Convocatoria-FUNCTEC-2026.pdf) | otras | — | web |
-| UMSS | 🆕 [Portada Convocatoria Abierta 2026 – Becas Google Career Launchpad](https://www.umss.edu.bo/wp-content/uploads/2026/09/portada-Convocatoria-Abierta-2026-–-Becas-Google-Career-Launchpad.webp) | becas | — | web |
+| UMSS | [Portada Convocatoria Abierta 2026 – Becas Google Career Launchpad](https://www.umss.edu.bo/wp-content/uploads/2026/09/portada-Convocatoria-Abierta-2026-–-Becas-Google-Career-Launchpad.webp) | becas | — | web |
 | UAJMS | [CONVOCATORIA VIDEOS](https://www.uajms.edu.bo/wp-content/uploads/2026/09/CONVOCATORIA-VIDEOS-2.pdf) | otras | — | web |
 | UAJMS | [CONVOCATORIA VIDEOS](https://www.uajms.edu.bo/wp-content/uploads/2026/09/CONVOCATORIA-VIDEOS-1.pdf) | otras | — | web |
 | UAJMS | [CONVOCATORIA VIDEOS EST](https://www.uajms.edu.bo/wp-content/uploads/2026/09/CONVOCATORIA-VIDEOS-EST.pdf) | otras | — | web |
@@ -137,16 +137,15 @@ Actualizado: **2026-12-29 23:42** (hora de Bolivia) · 207 en total · 35 abiert
 | UAJMS | [CONVOCATORIA BECAS TRABAJO 2026](https://www.uajms.edu.bo/blog/convocatoria-becas-trabajo-2026/) | becas | — | web |
 | UTO | [Ppresentación PME CRISCOS Convocatoria 52 y MARCA MERCO SUR](https://www.uto.edu.bo/ppresentacion-pme-criscos-convocatoria-52-y-marca-merco-sur/) | becas | — | web |
 
-<details><summary>Fuentes que no respondieron (9 de 85)</summary>
+<details><summary>Fuentes que no respondieron (8 de 85)</summary>
 
 - USALESIANA · https://www.facebook.com/UniversidadSalesianadeBolivia · Facebook pide iniciar sesión (5 seguidas)
 - CEUB · https://www.facebook.com/ceubbolivia · Facebook pide iniciar sesión (5 seguidas)
 - UASB · https://www.facebook.com/universidadandina.bolivar · Facebook pide iniciar sesión (5 seguidas)
-- MINEDU · Google Noticias · HTTP 429 (1 seguidas)
-- UAJMS · Google Noticias · HTTP 429 (1 seguidas)
-- UNIFRANZ · https://unifranz.edu.bo/ · HTTP 403 (16 seguidas)
-- UATF · https://www.uatf.edu.bo/ · ConnectionError: HTTPConnectionPool(host='www.uatf.edu.bo', port=80): Max retries exceeded with url: / (Caused by NewConnectionError("HTTPConnection(host='www.u (28 seguidas)
-- UNSXX · https://www.unsxx.edu.bo/ · ConnectionError: HTTPConnectionPool(host='www.unsxx.edu.bo', port=80): Max retries exceeded with url: / (Caused by NewConnectionError("HTTPConnection(host='www. (28 seguidas)
-- UPEA · https://www.upea.bo/ · ConnectTimeout: HTTPConnectionPool(host='www.upea.bo', port=80): Max retries exceeded with url: / (Caused by ConnectTimeoutError(\<HTTPConnection(host='www.upea. (28 seguidas)
+- EMI · Google Noticias · HTTP 429 (1 seguidas)
+- UNIFRANZ · https://unifranz.edu.bo/ · HTTP 403 (17 seguidas)
+- UATF · https://www.uatf.edu.bo/ · ConnectionError: HTTPConnectionPool(host='www.uatf.edu.bo', port=80): Max retries exceeded with url: / (Caused by NewConnectionError("HTTPConnection(host='www.u (29 seguidas)
+- UNSXX · https://www.unsxx.edu.bo/ · ConnectionError: HTTPConnectionPool(host='www.unsxx.edu.bo', port=80): Max retries exceeded with url: / (Caused by NewConnectionError("HTTPConnection(host='www. (29 seguidas)
+- UPEA · https://www.upea.bo/ · ConnectTimeout: HTTPConnectionPool(host='www.upea.bo', port=80): Max retries exceeded with url: / (Caused by ConnectTimeoutError(\<HTTPConnection(host='www.upea. (29 seguidas)
 
 </details>
