@@ -1,6 +1,6 @@
 # Convocatorias universitarias de Bolivia
 
-Actualizado: **2026-12-30 03:05** (hora de Bolivia) · 207 en total · 35 abiertas con fecha · 9 nuevas en 24 h
+Actualizado: **2026-12-30 14:32** (hora de Bolivia) · 217 en total · 43 abiertas con fecha · 19 nuevas en 24 h
 
 > La fecha límite se detecta automáticamente. Confírmala siempre en el enlace original.
 
@@ -11,6 +11,7 @@ Actualizado: **2026-12-30 03:05** (hora de Bolivia) · 207 en total · 35 abiert
 | UAJMS | [AMPLIAMOS LAS INSCRIPCIONES HASTA EL 30 DE DICIEMBRE.](https://www.facebook.com/UAJMS) | admision | 2026-12-30 | facebook |
 | UAJMS | [AMPLIACIÓN DE INSCRIPCIONES AL CURSO PREUNIVERSITARIO 2027 🚀✨ Con el objetivo de brindar mayores oportunidades de acceso a la educ](https://www.facebook.com/uajms.fcyt) | admision | 2026-12-31 | facebook |
 | UAGRM | [LA FICCT INFORMA: INSCRIPCIONES AL CUP I-2027 Y CANAL OFICIAL DE COMUNICACIÓN ESTUDIANTIL](https://www.uagrm.edu.bo/noticias/-2027-_bcf71a) | admision | 2027-01-07 | web |
+| EMI | 🆕 [Fansdestacados](https://www.facebook.com/EMICbbaBO) | personal | 2027-01-08 | facebook |
 | EMI | 🆕 [Fansdestacados](https://www.facebook.com/EMICbbaBO) | personal | 2027-01-08 | facebook |
 | UCB | [Convocatoria de Becas Internas y Apoyos Institucionales 1-2027](https://cba.ucb.edu.bo/convocatoria-de-becas-internas-y-apoyos-institucionales-1-2027/) | becas | 2027-01-08 | web |
 | UAGRM | 🆕 [PROCESO DE INSCRIPCIONES CUP I-2027 FACULTAD DE CIENCIAS AGRÍCOLAS 🔗 Preinscríbete aquí: https://admision.uagrm.edu.bo/ FacultadDe](https://www.facebook.com/FacultadDeCienciasAgricolasOficial) | admision | 2027-01-08 | facebook |
@@ -24,6 +25,8 @@ Actualizado: **2026-12-30 03:05** (hora de Bolivia) · 207 en total · 35 abiert
 | UTO | [CONV. EXAMEN INGRESO DIRECTO – FAU ORURO – GESTION 2027](https://www.uto.edu.bo/convocatoria-92/) | admision | 2027-01-22 | web |
 | UMSA | [Prueba de Suficiencia Académica Facultad de Tecnología P.S.A. - CARRERA DE AERONÁUTICA, CONSTRUCCIONES CIVILES, ELECTRICIDAD INDUS](https://convocatorias.umsa.bo/convocatorias-vigentes/-/asset_publisher/qfkIadLzQGwG/content/p-s-a-carrera-de-aeronautica-construcciones-civiles-electricidad-industrial-electronica-y-telecomunicaciones-electromecanica-geodesia-topografia-y-geo) | admision | 2027-01-23 | web |
 | UMSA | [Prueba de Suficiencia Académica Facultad de Ciencias Geológicas Gestión I/2027 CONVOCATORIA N° 005/2026 (SEGUNDA CONVOCATORIA) - P](https://convocatorias.umsa.bo/convocatorias-vigentes/-/asset_publisher/qfkIadLzQGwG/content/convocatoria-n-005-2026-segunda-convocatoria-prueba-de-suficiencia-academica-p-s-a-modalidad-virtual-primer-semestre-admision-academica-2027) | admision | 2027-01-24 | web |
+| UTO | 🆕 [SEGUNDA CONV. ADMISION ESPECIAL POR MERITO ACADEMICO FNI I-2027 – GANADORES OLIMPIADAS CIENCIA Y TECNOLOGIA](https://www.uto.edu.bo/convocatoria-108/) | admision | 2027-01-25 | web |
+| UTO | 🆕 [CONV. EXAMEN DE INGRESO FCEFA – SEDE CENTRAL – GESTION 2027](https://www.uto.edu.bo/convocatoria-99/) | admision | 2027-01-26 | web |
 | UMSA | 🆕 [Prueba de Suficiencia Académica Facultad de Ciencias Puras y Naturales Gestión I/2027 2DO. P.S.A. - CARRERAS DE BIOLOGÍA, CIENCIAS](https://convocatorias.umsa.bo/convocatorias-vigentes/-/asset_publisher/qfkIadLzQGwG/content/2do-p-s-a-carreras-de-biologia-ciencias-quimicas-estadistica-fisica-informatica-matematica-y-programa-de-ciencia-y-tecnologia-de-la-energia) | admision | 2027-01-26 | web |
 | UTO | [CONV EXAMEN DE INGRESO DIRECTO BAJO LA MODALIDAD DE EXAMEN ESCRITO Y CURSO DE ORIENTACIÓN – GESTIÓN 2027 F.D.C.P.S.](https://www.uto.edu.bo/convocatoria-98/) | admision | 2027-01-26 | web |
 | UTO | [CONV EXAMEN DE INGRESO DIRECTO BAJO LA MODALIDAD DE EXAMEN ESCRITO Y CURSO DE ORIENTACIÓN – GESTIÓN 2027](https://www.uto.edu.bo/convocatoria-97/) | admision | 2027-01-26 | web |
@@ -32,6 +35,11 @@ Actualizado: **2026-12-30 03:05** (hora de Bolivia) · 207 en total · 35 abiert
 | UTO | [CONVOCATORIA CURSO VESTIBULAR 2027](https://www.uto.edu.bo/wp-content/uploads/2026/11/CONVOCATORIA-CURSO-VESTIBULAR-2027.docx) | admision | 2027-01-26 | web |
 | UTO | [La Facultad Nacional de Ingeniería lanza sus convocatorias de admisión para el semestre 1/2027](https://www.uto.edu.bo/la-facultad-nacional-de-ingenieria-lanza-sus-convocatorias-de-admision-para-el-semestre-1-2027/) | admision | 2027-01-26 | web |
 | UTO | [Afiche convocatoria 2027 2](https://www.uto.edu.bo/wp-content/uploads/2026/11/afiche-convocatoria-2027-2.jpeg) | admision | 2027-01-27 | web |
+| UTO | 🆕 [CONV. EXAMEN DE INGRESO DIRECTO – FDCPS CARRERA DE PSICOLOGIA – PROFESIONALES/EGRESADOS GESTION 2027](https://www.uto.edu.bo/convocatoria-104/) | admision | 2027-01-28 | web |
+| UTO | 🆕 [CONV EXAMEN INGRESO DIRECTO – FDCPS CARRERA DE CIENCIA POLITICA Y GESTION PUBLICA – GESTION 2027](https://www.uto.edu.bo/convocatoria-107/) | admision | 2027-01-28 | web |
+| UTO | 🆕 [CONV EXAMEN INGRESO DIRECTO – FDCPS CARRERA PSICOLOGIA – BACHILLERES GESTION 2027](https://www.uto.edu.bo/convocatoria-105/) | admision | 2027-01-28 | web |
+| UTO | 🆕 [CONV. EXAMEN INGRESO DIRECTO – FCS ODONTOLOGIA – ATENCION TEMPRANA Y EDUCACION INFANTIL (NUTRICION Y DIETETICA) – GESTION 2027](https://www.uto.edu.bo/convocatoria-103/) | admision | 2027-01-28 | web |
+| UTO | 🆕 [CONV EXAMEN INGRESO DIRECTO – FDCPS CARRERA DE TRABAJO SOCIAL – GESTION 2027](https://www.uto.edu.bo/convocatoria-106/) | admision | 2027-01-28 | web |
 | UCB | [Inscríbete al Preuniversitario de Medicina de la Cato y prepárate para dar el siguiente paso.](https://www.facebook.com/UCB.BOLIVIA) | admision | 2027-01-28 | facebook |
 | UTO | [CONV EXAMEN DE INGRESO DIRECTO – FDCPS CARRERA CIENCIA POLITICA Y GESTION PUBLICA – GESTION 2027](https://www.uto.edu.bo/convocatoria-95/) | admision | 2027-01-28 | web |
 | UTO | [CONV EXAMEN DE INGRESO DIRECTO – FDCPS CARRERA DE PSICOLOGIA – GESTION 2027](https://www.uto.edu.bo/convocatoria-93/) | admision | 2027-01-28 | web |
@@ -48,6 +56,8 @@ Actualizado: **2026-12-30 03:05** (hora de Bolivia) · 207 en total · 35 abiert
 
 | Universidad | Convocatoria | Tipo | Cierra | Origen |
 |---|---|---|---|---|
+| UTO | 🆕 [CONV. EXAMEN INGRESO DIRECTO – FDCPS CARRERA DERECHO – GESTION 2027](https://www.uto.edu.bo/convocatoria-102/) | admision | — | web |
+| UNIFRANZ | 🆕 [Inscripciones abiertas I-2027.](https://www.facebook.com/unifranz.edu) | admision | — | facebook |
 | USALESIANA | [Se acaba el año y te recordamos que son los últimos días para aprovechar la Beca Amigo Salesiano en la USB Cochabamba ⏳🚨.](https://www.facebook.com/USalesianaCOCHABAMBA) | becas | — | facebook |
 | UCB | [¡Bienvenidos a La Cato Talks Admisiones 2027!](https://www.facebook.com/ucbcochabamba) | admision | — | facebook |
 | UAGRM | 🆕 [Vicerrectorado UAGRM CONVOCATORIA OFICIAL – ADMISIÓN ESPECIAL DE BACHILLERES DESTACADOS \| GESTIÓN 2027 ¡La espera terminó!](https://www.facebook.com/facultadintegraldelnorte) | admision | — | facebook |
@@ -142,10 +152,10 @@ Actualizado: **2026-12-30 03:05** (hora de Bolivia) · 207 en total · 35 abiert
 - USALESIANA · https://www.facebook.com/UniversidadSalesianadeBolivia · Facebook pide iniciar sesión (5 seguidas)
 - CEUB · https://www.facebook.com/ceubbolivia · Facebook pide iniciar sesión (5 seguidas)
 - UASB · https://www.facebook.com/universidadandina.bolivar · Facebook pide iniciar sesión (5 seguidas)
-- EMI · Google Noticias · HTTP 429 (1 seguidas)
-- UNIFRANZ · https://unifranz.edu.bo/ · HTTP 403 (17 seguidas)
-- UATF · https://www.uatf.edu.bo/ · ConnectionError: HTTPConnectionPool(host='www.uatf.edu.bo', port=80): Max retries exceeded with url: / (Caused by NewConnectionError("HTTPConnection(host='www.u (29 seguidas)
-- UNSXX · https://www.unsxx.edu.bo/ · ConnectionError: HTTPConnectionPool(host='www.unsxx.edu.bo', port=80): Max retries exceeded with url: / (Caused by NewConnectionError("HTTPConnection(host='www. (29 seguidas)
-- UPEA · https://www.upea.bo/ · ConnectTimeout: HTTPConnectionPool(host='www.upea.bo', port=80): Max retries exceeded with url: / (Caused by ConnectTimeoutError(\<HTTPConnection(host='www.upea. (29 seguidas)
+- MINEDU · Google Noticias · HTTP 429 (1 seguidas)
+- UNIFRANZ · https://unifranz.edu.bo/ · HTTP 403 (18 seguidas)
+- UATF · https://www.uatf.edu.bo/ · ConnectionError: HTTPConnectionPool(host='www.uatf.edu.bo', port=80): Max retries exceeded with url: / (Caused by NewConnectionError("HTTPConnection(host='www.u (30 seguidas)
+- UNSXX · https://www.unsxx.edu.bo/ · ConnectionError: HTTPConnectionPool(host='www.unsxx.edu.bo', port=80): Max retries exceeded with url: / (Caused by NewConnectionError("HTTPConnection(host='www. (30 seguidas)
+- UPEA · https://www.upea.bo/ · ConnectTimeout: HTTPConnectionPool(host='www.upea.bo', port=80): Max retries exceeded with url: / (Caused by ConnectTimeoutError(\<HTTPConnection(host='www.upea. (30 seguidas)
 
 </details>
