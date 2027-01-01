@@ -1,6 +1,6 @@
 # Convocatorias universitarias de Bolivia
 
-Actualizado: **2027-01-01 00:00** (hora de Bolivia) · 222 en total · 41 abiertas con fecha · 4 nuevas en 24 h
+Actualizado: **2027-01-01 03:34** (hora de Bolivia) · 223 en total · 41 abiertas con fecha · 5 nuevas en 24 h
 
 > La fecha límite se detecta automáticamente. Confírmala siempre en el enlace original.
 
@@ -58,13 +58,13 @@ Actualizado: **2027-01-01 00:00** (hora de Bolivia) · 222 en total · 41 abiert
 | USFX | 🆕 [Erick Mita Arancibia, realizó una visita a los estudiantes que participan del Curso Preuniversitario.](https://www.facebook.com/FranciscoXavierCh) | admision | — | facebook |
 | EMI | 🆕 [Preuniversitario Intensivo: inicia este 04 de enero.](https://www.facebook.com/emiuat) | admision | — | facebook |
 | UTO | [CONV. EXAMEN INGRESO DIRECTO – FDCPS CARRERA DERECHO – GESTION 2027](https://www.uto.edu.bo/convocatoria-102/) | admision | — | web |
+| UTO | [Cadena Coral Bolivia FACULTAD TÉCNICA DE LA UTO CONVOCA AL EXAMEN DIRECTO PARA LA CARRERA DE MANTENIMIENTO DE EQUIPO PESADO 🚜🎓⚙️✨ ](https://www.facebook.com/FacultadTecnicaOficialUTO) | becas | — | facebook |
+| UCB | [Ella es Briana Elizabeth Andia Jiménez, Bachiller del Colegio Pedro Poveda, ganadora de la Beca Bachiller con el Medallero Diamant](https://www.facebook.com/ucbcochabamba) | becas | — | facebook |
+| EMI | [Curso Preuniversitario Intensivo.](https://www.facebook.com/EMICbbaBO) | admision | — | facebook |
 | UNIFRANZ | [Inscripciones abiertas I-2027.](https://www.facebook.com/unifranz.edu) | admision | — | facebook |
 | USALESIANA | [Se acaba el año y te recordamos que son los últimos días para aprovechar la Beca Amigo Salesiano en la USB Cochabamba ⏳🚨.](https://www.facebook.com/USalesianaCOCHABAMBA) | becas | — | facebook |
 | UCB | [¡Bienvenidos a La Cato Talks Admisiones 2027!](https://www.facebook.com/ucbcochabamba) | admision | — | facebook |
 | UAGRM | [Vicerrectorado UAGRM CONVOCATORIA OFICIAL – ADMISIÓN ESPECIAL DE BACHILLERES DESTACADOS \| GESTIÓN 2027 ¡La espera terminó!](https://www.facebook.com/facultadintegraldelnorte) | admision | — | facebook |
-| UTO | [Cadena Coral Bolivia FACULTAD TÉCNICA DE LA UTO CONVOCA AL EXAMEN DIRECTO PARA LA CARRERA DE MANTENIMIENTO DE EQUIPO PESADO 🚜🎓⚙️✨ ](https://www.facebook.com/FacultadTecnicaOficialUTO) | becas | — | facebook |
-| UCB | [Ella es Briana Elizabeth Andia Jiménez, Bachiller del Colegio Pedro Poveda, ganadora de la Beca Bachiller con el Medallero Diamant](https://www.facebook.com/ucbcochabamba) | becas | — | facebook |
-| EMI | [Curso Preuniversitario Intensivo.](https://www.facebook.com/EMICbbaBO) | admision | — | facebook |
 | UAGRM | [Vicerrectorado UAGRM Dec 23 CONVOCATORIA OFICIAL – ADMISIÓN ESPECIAL DE BACHILLERES DESTACADOS \| GESTIÓN 2027 ¡La espera terminó!](https://www.facebook.com/facultadintegraldelnorte) | admision | — | facebook |
 | UAGRM | [UAGRM: Los 15 mejores bachilleres tienen ingreso directo; estas son las áreas disponibles](https://news.google.com/rss/articles/CBMisAFBVV95cUxOcGhQZG40YkxKdDZpcFlyZndCTE10dUdCWEluY2dyTTRMTVhmTUNNbjF3VU9NOUkxeDc1RWc4RGcxZmc1YWhac3lUT2FvbmRFbmptOWNyLVFWQ3hVbG9oS05CeHU4WkkyYTBGd2hlZkV2WVNtQmRGSmtUaTZyb0Z1WFZWSDRJM0NpLUV6dHlTNWw0YzZLdllvUk0tWmtOajRacTFTRHJOakphdEtycUJ3Qg?oc=5) | admision | — | noticias |
 | UCB | [¡Inscripciones Abiertas Admisiones 1/2027!](https://www.facebook.com/ucbcochabamba) | admision | — | facebook |
@@ -107,6 +107,7 @@ Actualizado: **2027-01-01 00:00** (hora de Bolivia) · 222 en total · 41 abiert
 | UAGRM | [INSCRIPCIONES ABIERTAS CUP I-2027 FACULTAD DE CIENCIAS AGRÍCOLAS FacultadDeCienciasAgrícolas UAGRM](https://www.facebook.com/FacultadDeCienciasAgricolasOficial) | admision | — | facebook |
 | EMI | [¡INSCRIPCIONES ABIERTAS – CURSOS PREU INTENSIVOS GESTIÓN I-2027!](https://www.facebook.com/emiuat) | admision | — | facebook |
 | UAGRM | 🆕 [INSCRIPCIONES ABIERTAS CUP I-2027 FACULTAD DE CIENCIAS AGRÍCOLAS FacultadDeCienciasAgrícolas UAGRM Ver más en Facebook react-mount](https://www.facebook.com/FacultadDeCienciasAgricolasOficial) | admision | — | facebook |
+| UMSA | 🆕 [Diputada Vargas denuncia filtración del examen de admisión de la UMSA y pide una investigación](https://news.google.com/rss/articles/CBMi4AFBVV95cUxQUXFOV0Z1YVptY1doZWRWSF9rQVVUbUFLR3RvRWFVdHdXMUpkaERuRlJQRUdVX0duU1p5dWdtSWI0VlVoS29BcVo5a1ZvckdZUXQxMkJJN2h6VUZYdzQyaVlobnRKb0luZFdyOGZrdnY1RGl6RnpoX2NHd2hZZS03bUpjYXZCQ1BiRXh3SV9XOUE3aENBbE1lakdGRTl3OUduekF6UFZtMWthc0QtTm1rNW9YbGhRN09FRzlZd2NxbW9jWmdIUHVtVm85Z2VnczdtdlFVYnR3QnZKNGI4WDFSVQ?oc=5) | admision | — | noticias |
 | UPB | [Con la Beca Julio León Prado, la UPB ofrece becas completas a estudiantes destacados de colegios fiscales y de convenio de toda Bo](https://www.facebook.com/UPBoficial) | becas | — | facebook |
 | UATF | [COMUNICADO - DIRECCION DE SERVICIOS ACADEMICOS](https://www.facebook.com/UniversidadAutonomaTomasFrias) | admision | — | facebook |
 | UMSA | [UMSA ABRE CUPOS DE INGRESO DIRECTO PARA BACHILLERES DE PROVINCIAS PACEÑAS](https://news.google.com/rss/articles/CBMiuwFBVV95cUxORFM2OW1KaDZKeGFfTUF2TDBvX2pzSDNIcTJlWWp1ZE5NWUJHeGc5RFBPV1ozVnpYdzBpYTZ1VEVIRmxoby1FTk1IaGFHT045RzhRdnd1dTk0cnhESnhJUjRMLXpWY1RvOG5vZTd5S18tYmlxOTBYMWM1U0tqOHdxZ0lGZkg2TUVKY2hWR1lsS3dnbnhkMDBwc3dLVmZQYUFOVnVtRUFuNFh1aUk2WmY0anZSRjlWN0hLaTJV?oc=5) | admision | — | noticias |
@@ -150,18 +151,15 @@ Actualizado: **2027-01-01 00:00** (hora de Bolivia) · 222 en total · 41 abiert
 | UAJMS | [CONVOCATORIA BECAS TRABAJO 2026](https://www.uajms.edu.bo/blog/convocatoria-becas-trabajo-2026/) | becas | — | web |
 | UTO | [Ppresentación PME CRISCOS Convocatoria 52 y MARCA MERCO SUR](https://www.uto.edu.bo/ppresentacion-pme-criscos-convocatoria-52-y-marca-merco-sur/) | becas | — | web |
 
-<details><summary>Fuentes que no respondieron (11 de 85)</summary>
+<details><summary>Fuentes que no respondieron (8 de 85)</summary>
 
 - USALESIANA · https://www.facebook.com/UniversidadSalesianadeBolivia · Facebook pide iniciar sesión (6 seguidas)
 - CEUB · https://www.facebook.com/ceubbolivia · Facebook pide iniciar sesión (6 seguidas)
 - UASB · https://www.facebook.com/universidadandina.bolivar · Facebook pide iniciar sesión (6 seguidas)
-- UMSA · https://convocatorias.umsa.bo/ · ConnectionError: HTTPConnectionPool(host='convocatorias.umsa.bo', port=80): Max retries exceeded with url: / (Caused by NewConnectionError("HTTPConnection(host= (1 seguidas)
-- UMSA · https://dipgis.umsa.bo/ · ConnectTimeout: HTTPConnectionPool(host='dipgis.umsa.bo', port=80): Max retries exceeded with url: / (Caused by ConnectTimeoutError(\<HTTPConnection(host='dipgis (1 seguidas)
-- UNIFRANZ · https://unifranz.edu.bo/ · HTTP 403 (24 seguidas)
-- UATF · https://www.uatf.edu.bo/ · ConnectionError: HTTPConnectionPool(host='www.uatf.edu.bo', port=80): Max retries exceeded with url: / (Caused by NewConnectionError("HTTPConnection(host='www.u (36 seguidas)
-- UMSA · https://www.umsa.bo/ · ConnectionError: HTTPConnectionPool(host='www.umsa.bo', port=80): Max retries exceeded with url: / (Caused by NewConnectionError("HTTPConnection(host='www.umsa. (1 seguidas)
-- UMSS · https://www.umss.edu.bo/ · SSLError: HTTPSConnectionPool(host='www.umss.edu.bo', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '\[SSL: CERTIFI (2 seguidas)
-- UNSXX · https://www.unsxx.edu.bo/ · ConnectionError: HTTPConnectionPool(host='www.unsxx.edu.bo', port=80): Max retries exceeded with url: / (Caused by NameResolutionError("HTTPConnection(host='www (36 seguidas)
-- UPEA · https://www.upea.bo/ · ConnectTimeout: HTTPConnectionPool(host='www.upea.bo', port=80): Max retries exceeded with url: / (Caused by ConnectTimeoutError(\<HTTPConnection(host='www.upea. (36 seguidas)
+- UNIFRANZ · https://unifranz.edu.bo/ · HTTP 403 (25 seguidas)
+- UATF · https://www.uatf.edu.bo/ · ConnectionError: HTTPConnectionPool(host='www.uatf.edu.bo', port=80): Max retries exceeded with url: / (Caused by NewConnectionError("HTTPConnection(host='www.u (37 seguidas)
+- UMSS · https://www.umss.edu.bo/ · SSLError: HTTPSConnectionPool(host='www.umss.edu.bo', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '\[SSL: CERTIFI (3 seguidas)
+- UNSXX · https://www.unsxx.edu.bo/ · ConnectionError: HTTPConnectionPool(host='www.unsxx.edu.bo', port=80): Max retries exceeded with url: / (Caused by NameResolutionError("HTTPConnection(host='www (37 seguidas)
+- UPEA · https://www.upea.bo/ · ConnectTimeout: HTTPConnectionPool(host='www.upea.bo', port=80): Max retries exceeded with url: / (Caused by ConnectTimeoutError(\<HTTPConnection(host='www.upea. (37 seguidas)
 
 </details>
