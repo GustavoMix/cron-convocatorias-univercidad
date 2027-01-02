@@ -1,6 +1,6 @@
 # Convocatorias universitarias de Bolivia
 
-Actualizado: **2027-01-01 18:13** (hora de Bolivia) · 226 en total · 42 abiertas con fecha · 6 nuevas en 24 h
+Actualizado: **2027-01-01 23:40** (hora de Bolivia) · 226 en total · 42 abiertas con fecha · 6 nuevas en 24 h
 
 > La fecha límite se detecta automáticamente. Confírmala siempre en el enlace original.
 
@@ -10,8 +10,8 @@ Actualizado: **2027-01-01 18:13** (hora de Bolivia) · 226 en total · 42 abiert
 |---|---|---|---|---|
 | UAGRM | [LA FICCT INFORMA: INSCRIPCIONES AL CUP I-2027 Y CANAL OFICIAL DE COMUNICACIÓN ESTUDIANTIL](https://www.uagrm.edu.bo/noticias/-2027-_bcf71a) | admision | 2027-01-07 | web |
 | EMI | [Fansdestacados](https://www.facebook.com/EMICbbaBO) | personal | 2027-01-08 | facebook |
-| EMI | 🆕 [Fansdestacados Ver más en Facebook react-mount-point-unstable](https://www.facebook.com/EMICbbaBO) | personal | 2027-01-08 | facebook |
 | EMI | [Fansdestacados](https://www.facebook.com/EMICbbaBO) | personal | 2027-01-08 | facebook |
+| EMI | 🆕 [Fansdestacados Ver más en Facebook react-mount-point-unstable](https://www.facebook.com/EMICbbaBO) | personal | 2027-01-08 | facebook |
 | UCB | [Convocatoria de Becas Internas y Apoyos Institucionales 1-2027](https://cba.ucb.edu.bo/convocatoria-de-becas-internas-y-apoyos-institucionales-1-2027/) | becas | 2027-01-08 | web |
 | UAGRM | [PROCESO DE INSCRIPCIONES CUP I-2027 FACULTAD DE CIENCIAS AGRÍCOLAS 🔗 Preinscríbete aquí: https://admision.uagrm.edu.bo/ FacultadDe](https://www.facebook.com/FacultadDeCienciasAgricolasOficial) | admision | 2027-01-08 | facebook |
 | UMSA | [Prueba de Suficiencia Académica Facultad de Ciencias Económicas y Financieras P.S.A. - CARRERA DE ECONOMÍA, ADMINISTRACIÓN DE EMPR](https://convocatorias.umsa.bo/convocatorias-vigentes/-/asset_publisher/qfkIadLzQGwG/content/p-s-a-carrera-de-economia-administracion-de-empresas-y-contaduria-publica) | admision | 2027-01-14 | web |
@@ -154,16 +154,15 @@ Actualizado: **2027-01-01 18:13** (hora de Bolivia) · 226 en total · 42 abiert
 | UAJMS | [CONVOCATORIA BECAS TRABAJO 2026](https://www.uajms.edu.bo/blog/convocatoria-becas-trabajo-2026/) | becas | — | web |
 | UTO | [Ppresentación PME CRISCOS Convocatoria 52 y MARCA MERCO SUR](https://www.uto.edu.bo/ppresentacion-pme-criscos-convocatoria-52-y-marca-merco-sur/) | becas | — | web |
 
-<details><summary>Fuentes que no respondieron (9 de 85)</summary>
+<details><summary>Fuentes que no respondieron (8 de 85)</summary>
 
 - USALESIANA · https://www.facebook.com/UniversidadSalesianadeBolivia · Facebook pide iniciar sesión (6 seguidas)
 - CEUB · https://www.facebook.com/ceubbolivia · Facebook pide iniciar sesión (6 seguidas)
 - UASB · https://www.facebook.com/universidadandina.bolivar · Facebook pide iniciar sesión (6 seguidas)
-- UATF · Google Noticias · HTTP 429 (1 seguidas)
-- UNIFRANZ · https://unifranz.edu.bo/ · HTTP 403 (27 seguidas)
-- UATF · https://www.uatf.edu.bo/ · ConnectionError: HTTPConnectionPool(host='www.uatf.edu.bo', port=80): Max retries exceeded with url: / (Caused by NewConnectionError("HTTPConnection(host='www.u (39 seguidas)
-- UMSS · https://www.umss.edu.bo/ · SSLError: HTTPSConnectionPool(host='www.umss.edu.bo', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '\[SSL: CERTIFI (5 seguidas)
-- UNSXX · https://www.unsxx.edu.bo/ · ConnectionError: HTTPConnectionPool(host='www.unsxx.edu.bo', port=80): Max retries exceeded with url: / (Caused by NameResolutionError("HTTPConnection(host='www (39 seguidas)
-- UPEA · https://www.upea.bo/ · ConnectTimeout: HTTPConnectionPool(host='www.upea.bo', port=80): Max retries exceeded with url: / (Caused by ConnectTimeoutError(\<HTTPConnection(host='www.upea. (39 seguidas)
+- UNIFRANZ · https://unifranz.edu.bo/ · HTTP 403 (28 seguidas)
+- UATF · https://www.uatf.edu.bo/ · ConnectionError: HTTPConnectionPool(host='www.uatf.edu.bo', port=80): Max retries exceeded with url: / (Caused by NewConnectionError("HTTPConnection(host='www.u (40 seguidas)
+- UMSS · https://www.umss.edu.bo/ · SSLError: HTTPSConnectionPool(host='www.umss.edu.bo', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '\[SSL: CERTIFI (6 seguidas)
+- UNSXX · https://www.unsxx.edu.bo/ · ConnectionError: HTTPConnectionPool(host='www.unsxx.edu.bo', port=80): Max retries exceeded with url: / (Caused by NameResolutionError("HTTPConnection(host='www (40 seguidas)
+- UPEA · https://www.upea.bo/ · ConnectTimeout: HTTPConnectionPool(host='www.upea.bo', port=80): Max retries exceeded with url: / (Caused by ConnectTimeoutError(\<HTTPConnection(host='www.upea. (40 seguidas)
 
 </details>
